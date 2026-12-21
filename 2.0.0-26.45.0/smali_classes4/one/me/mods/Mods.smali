@@ -12191,8 +12191,109 @@
     return-void
 .end method
 
+
+.method public static styleChangelogText(Landroid/view/View;J)V
+    .registers 9
+
+    const-wide/16 v0, 0x40a
+
+    cmp-long v0, p1, v0
+
+    if-nez v0, :cond_normal
+
+    const v0, 0x7f090699
+
+    invoke-virtual {p0, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_changelog_title
+
+    check-cast v0, Landroid/widget/TextView;
+
+    const/16 v1, 0x32
+
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setMaxLines(I)V
+
+    const/4 v1, 0x0
+
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setEllipsize(Landroid/text/TextUtils$TruncateAt;)V
+
+    invoke-virtual {v0}, Landroid/widget/TextView;->getText()Ljava/lang/CharSequence;
+
+    move-result-object v1
+
+    new-instance v2, Landroid/text/SpannableString;
+
+    invoke-direct {v2, v1}, Landroid/text/SpannableString;-><init>(Ljava/lang/CharSequence;)V
+
+    const v1, 0x7f0906a4
+
+    invoke-virtual {p0, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v1
+
+    check-cast v1, Landroid/widget/TextView;
+
+    invoke-virtual {v1}, Landroid/widget/TextView;->getCurrentTextColor()I
+
+    move-result v1
+
+    new-instance v3, Landroid/text/style/ForegroundColorSpan;
+
+    invoke-direct {v3, v1}, Landroid/text/style/ForegroundColorSpan;-><init>(I)V
+
+    invoke-virtual {v2}, Landroid/text/SpannableString;->length()I
+
+    move-result v4
+
+    const/4 v1, 0x0
+
+    const/16 v5, 0x21
+
+    invoke-virtual {v2, v3, v1, v4, v5}, Landroid/text/SpannableString;->setSpan(Ljava/lang/Object;III)V
+
+    invoke-virtual {v0, v2}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    :cond_changelog_title
+    const v0, 0x7f0906a4
+
+    invoke-virtual {p0, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_done
+
+    const/16 v1, 0x8
+
+    invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
+
+    return-void
+
+    :cond_normal
+    const v0, 0x7f090699
+
+    invoke-virtual {p0, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_done
+
+    check-cast v0, Landroid/widget/TextView;
+
+    const/4 v1, 0x3
+
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setMaxLines(I)V
+
+    :cond_done
+    return-void
+.end method
+
+
 .method public static styleModCardIfNeeded(Landroid/view/View;J)V
     .registers 15
+
+    invoke-static {p0, p1, p2}, Lone/me/mods/Mods;->styleChangelogText(Landroid/view/View;J)V
 
     .line 2027
     const/4 v0, 0x0

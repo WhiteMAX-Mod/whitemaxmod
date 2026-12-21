@@ -395,6 +395,58 @@
     return-void
 .end method
 
+.method private addChangelog(Ljava/util/ArrayList;Landroid/content/Context;)V
+    .registers 16
+
+    invoke-static {p2}, Lone/me/mods/Mods;->isChangelogHidden(Landroid/content/Context;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_changelog_entry
+
+    return-void
+
+    :cond_changelog_entry
+    move-object v1, p0
+
+    const/16 v2, 0x46
+
+    const-string v3, "\u0421\u043f\u0438\u0441\u043e\u043a \u0438\u0437\u043c\u0435\u043d\u0435\u043d\u0438\u0439 v2.0.0"
+
+    const-wide/16 v4, 0x408
+
+    invoke-direct {v1, v4, v5, v2, v3}, Lone/me/mods/ModSettingsScreen;->makeHeader(JILjava/lang/String;)Lj7j;
+
+    move-result-object v0
+
+    invoke-virtual {p1, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    move-object v1, p0
+
+    move-object v2, p2
+
+    const-wide/16 v3, 0x40a
+
+    const/16 v5, 0x46
+
+    const-string v6, ""
+
+    sget-object v7, Lone/me/mods/ModHeaderView;->CHANGELOG_TEXT:Ljava/lang/String;
+
+    const-string v8, "wm_ic_none"
+
+    const/4 v9, 0x0
+
+    invoke-direct/range {v1 .. v9}, Lone/me/mods/ModSettingsScreen;->makeItem(Landroid/content/Context;JILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Lone/me/settings/core/SettingsItem$EndViewType;)Lz9j;
+
+    move-result-object v1
+
+    invoke-virtual {p1, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    return-void
+.end method
+
+
 .method private refreshItems()V
     .registers 16
 
@@ -423,6 +475,8 @@
     new-instance v0, Ljava/util/ArrayList;
 
     invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    invoke-direct {p0, v0, v2}, Lone/me/mods/ModSettingsScreen;->addChangelog(Ljava/util/ArrayList;Landroid/content/Context;)V
 
     .line 265
     invoke-static {}, Lone/me/mods/Mods;->isNoRead()Z
