@@ -2828,6 +2828,8 @@
     if-eqz v3, :cond_0
 
     iget-boolean v5, v0, Lnwm;->a:Z
+    invoke-static {v5}, Lone/me/mods/Mods;->overrideVideoCircleFrontCamera(Z)Z
+    move-result v5
 
     if-eqz v5, :cond_0
 

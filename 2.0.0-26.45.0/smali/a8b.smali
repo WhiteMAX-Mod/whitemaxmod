@@ -572,6 +572,13 @@
 
 .method public final d()Z
     .locals 2
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v0
+    if-nez v0, :wm_allow_z
+    const/4 v0, 0x0
+    return v0
+    :wm_allow_z
+
 
     iget-object p0, p0, La8b;->g:Lvsa;
 
@@ -610,6 +617,12 @@
 
 .method public final e(Ljava/lang/String;Ljava/util/Map;)V
     .locals 2
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v0
+    if-nez v0, :wm_allow_v
+    return-void
+    :wm_allow_v
+
 
     const-string v0, "ACTION"
 
@@ -622,6 +635,12 @@
 
 .method public final f(Ljava/lang/String;Ljava/util/Map;Lrko;)V
     .locals 3
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v0
+    if-nez v0, :wm_allow_v
+    return-void
+    :wm_allow_v
+
 
     new-instance v0, Ljhb;
 
@@ -690,6 +709,12 @@
 
 .method public final h(Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;Z)V
     .locals 22
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v0
+    if-nez v0, :wm_allow_v
+    return-void
+    :wm_allow_v
+
 
     move-object/from16 v1, p0
 
@@ -1490,6 +1515,13 @@
 
 .method public final k(Ljava/lang/String;Z)Z
     .locals 6
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v0
+    if-nez v0, :wm_allow_z
+    const/4 v0, 0x0
+    return v0
+    :wm_allow_z
+
 
     iget-object v0, p0, La8b;->m:Ljava/lang/String;
 

@@ -248,17 +248,17 @@
 жооп берүү"</string>
     <string name="call_incoming_apply_video_call_description">"Видео менен
 жооп берүү"</string>
-    <string name="call_incoming_audio_call">MAX кириш аудиочалуусу</string>
+    <string name="call_incoming_audio_call">WhiteMAX кириш аудиочалуусу</string>
     <string name="call_incoming_audio_call_for">%s үчүн чалуу</string>
-    <string name="call_incoming_audio_call_from_accessibility">%1$s колдонуучусунан MAX аудиочалуусу</string>
+    <string name="call_incoming_audio_call_from_accessibility">%1$s колдонуучусунан WhiteMAX аудиочалуусу</string>
     <string name="call_incoming_call_video_disable">Камераны өчүрүү</string>
     <string name="call_incoming_call_video_enable">Камераны күйгүзүү</string>
     <string name="call_incoming_cancel_call_description">Четке кагуу</string>
     <string name="call_incoming_from_organization">Уюмдан чалуу келди</string>
     <string name="call_incoming_reject_accessibility">Четке кагуу</string>
-    <string name="call_incoming_video_call">MAX кириш видеочалуусу</string>
+    <string name="call_incoming_video_call">WhiteMAX кириш видеочалуусу</string>
     <string name="call_incoming_video_call_for">%s үчүн видео чалуу</string>
-    <string name="call_incoming_video_call_from_accessibility">%1$s колдонуучусунан MAX видеочалуусу</string>
+    <string name="call_incoming_video_call_from_accessibility">%1$s колдонуучусунан WhiteMAX видеочалуусу</string>
     <string name="call_incoming_warning_not_contact">Байланыштарда жок</string>
     <string name="call_indicator_expand_accessibility">Активдүү чалууну чоңойтуу</string>
     <string name="call_indicator_unavailable_call">Чалуу ишке ашкан жок</string>
@@ -302,7 +302,7 @@
     <string name="call_main_speaker_share_screen">%s экранын көрсөтүп жатат</string>
     <string name="call_max_connect_failed_subtitle">Мобилдик тармактан чалып көрүңүз. Чалуунун баасы операторуңузга жараша болот</string>
     <string name="call_max_connect_failed_subtitle_ios">Уюлдук тармак аркылуу чалып көрүңүз</string>
-    <string name="call_max_connect_failed_title">MAX аркылуу байланышуу ишке ашкан жок</string>
+    <string name="call_max_connect_failed_title">WhiteMAX аркылуу байланышуу ишке ашкан жок</string>
     <string name="call_me_in_waiting_room">Сиз күтүү залындасыз</string>
     <string name="call_me_member">Сиз</string>
     <string name="call_members_accessibility">Чалуунун катышуучулары</string>
@@ -323,7 +323,7 @@
     <string name="call_notification_incoming_take_call">Жооп берүү</string>
     <string name="call_notification_incoming_text">Кирүүчү чалуу</string>
     <string name="call_notification_incoming_video_call">Кирүүчү видеочалуу</string>
-    <string name="call_notification_name_temp">MAX чалуусу</string>
+    <string name="call_notification_name_temp">WhiteMAX чалуусу</string>
     <string name="call_notification_ongoing_text">Учурдагы чалуу</string>
     <string name="call_notification_screening_text">Кирүүчү чалууну иргөө</string>
     <string name="call_opponent_connected_configuring_audio">"Маектеш кошулду.
@@ -940,8 +940,8 @@
     <string name="fake_boss_show_mutual_chats">Көрсөтүү</string>
     <string name="faq_title">Жардам</string>
     <string name="favorite_chats_limit_exceeded">Тандалмаларга %d ашпаган чат жана каналдарды гана кошууга болот</string>
-    <string name="feedback_subject">MAX Android кайтарым байланышы</string>
-    <string name="feedback_subject_auth" formatted="false">%s (#%s) колдонуучусунан MAX Android кайтарым байланышы</string>
+    <string name="feedback_subject">WhiteMAX Android кайтарым байланышы</string>
+    <string name="feedback_subject_auth" formatted="false">%s (#%s) колдонуучусунан WhiteMAX Android кайтарым байланышы</string>
     <string name="feedback_user_info" formatted="false">"колдонуучу: %s (#%s)
 "</string>
     <string name="file_deleted">Жүктөлүп алынган файл табылган жок</string>
@@ -974,7 +974,7 @@
     <string name="folder_personal">Жеке</string>
     <string name="folder_read_folder">Баарын окуу</string>
     <string name="force_update_subtitle">Бул версияда жазууга жана чалууга мүмкүн эмес. MAXты колдонууну улантуу үчүн колдонмону жаңыртыңыз</string>
-    <string name="force_update_title">MAX версияңыз эскирди</string>
+    <string name="force_update_title">WhiteMAX версияңыз эскирди</string>
     <string name="forward">Багыттоо</string>
     <string name="forward_message_hint">Билдирүү</string>
     <string name="forward_story_post_unavailable">Пост мындан ары жеткиликсиз</string>
@@ -1057,7 +1057,7 @@
     <string name="link_interceptor_warning_blocked_description">"Сайт может навредить вашему устройству
 
 %s"</string>
-    <string name="link_interceptor_warning_blocked_title">Сработала защита MAX</string>
+    <string name="link_interceptor_warning_blocked_title">Сработала защита WhiteMAX</string>
     <string name="link_interceptor_warning_cancel">Не переходить</string>
     <string name="link_interceptor_warning_open_description">"Убедитесь, что сайт вам знаком.
 Будьте внимательны, когда делитесь личной информацией
@@ -1281,13 +1281,13 @@
     <string name="oneme_background_wake_enabled">Вы включили работу в фоне — это поможет оставаться на связи</string>
     <string name="oneme_background_wake_energy_saving_blocks">Энергосбережение блокирует работу в фоне</string>
     <string name="oneme_background_wake_notification_subtitle">"Билдирүүлөрдү жана чалууларды алып турушуңуз үчүн
-MAX фондук режимде иштеп жатат"</string>
+WhiteMAX фондук режимде иштеп жатат"</string>
     <string name="oneme_background_wake_notification_title">MAXта кабарламалар күйгүзүлгөн</string>
     <string name="oneme_background_wake_sheet_button">Получать вовремя</string>
-    <string name="oneme_background_wake_sheet_description">MAX сможет доставлять сообщения и звонки в фоне даже при перебоях сети</string>
+    <string name="oneme_background_wake_sheet_description">WhiteMAX сможет доставлять сообщения и звонки в фоне даже при перебоях сети</string>
     <string name="oneme_background_wake_sheet_title">Кабарламаларды өз убагында алыңыз</string>
     <string name="oneme_background_wake_suggestion">Интернет үзгүлтүккө учураганда да байланышта болуңуз</string>
-    <string name="oneme_background_wake_suggestion_sticky_caption">MAX аларды фондук режимде жеткирет</string>
+    <string name="oneme_background_wake_suggestion_sticky_caption">WhiteMAX аларды фондук режимде жеткирет</string>
     <string name="oneme_background_wake_suggestion_sticky_title">Тармак үзгүлтүккө учураганда кабарламаларды күйгүзүңүз</string>
     <string name="oneme_bot_shortlink_action_share_link_text">"Шилтеме аркылуу ботту колдонуңуз: 
 %s"</string>
@@ -1615,7 +1615,7 @@ QR-код менен тастыктаңыз"</string>
     <string name="oneme_notifications_settings_chat_type_pin_reply_button">Только ответы и пины</string>
     <string name="oneme_notifications_settings_comments_button">Уведомлять об ответах на ваши комментарии</string>
     <string name="oneme_notifications_settings_comments_section_title">Комментарии</string>
-    <string name="oneme_notifications_settings_default_ringtone_title">Фирменный MAX</string>
+    <string name="oneme_notifications_settings_default_ringtone_title">Фирменный WhiteMAX</string>
     <string name="oneme_notifications_settings_dialog_enable_notifications_button">Включить уведомления</string>
     <string name="oneme_notifications_settings_dialog_settings_button">Личные чаты</string>
     <string name="oneme_notifications_settings_dialog_toolbar_title">Личные чаты</string>
@@ -1639,7 +1639,7 @@ QR-код менен тастыктаңыз"</string>
     <string name="oneme_notifications_settings_other_toolbar_title">Прочие уведомления</string>
     <string name="oneme_notifications_settings_reset_settings_button">Сбросить настройки</string>
     <string name="oneme_notifications_settings_show_content_button">Показывать содержимое в системных уведомлениях</string>
-    <string name="oneme_notifications_settings_show_on_lock_screen_description">Звонки могут не приходить, когда MAX свёрнут</string>
+    <string name="oneme_notifications_settings_show_on_lock_screen_description">Звонки могут не приходить, когда WhiteMAX свёрнут</string>
     <string name="oneme_notifications_settings_show_on_lock_screen_title">Экран блокировки</string>
     <string name="oneme_notifications_settings_system_default_ringtone_title">Как в системе</string>
     <string name="oneme_notifications_settings_toolbar_title">Уведомления</string>
@@ -1895,7 +1895,7 @@ QR-код менен тастыктаңыз"</string>
     <string name="oneme_settings_iar_time_condition">InAppReviewдө акыркы кыйроолорду жана сын-пикирлерди текшерүүнү өчүрүү</string>
     <string name="oneme_settings_item_language">Колдонмо тили</string>
     <string name="oneme_settings_link_copied_snackbar_title">Сиз профилдин шилтемесин көчүрүп алдыңыз</string>
-    <string name="oneme_settings_max_for_business">Бизнес үчүн MAX</string>
+    <string name="oneme_settings_max_for_business">Бизнес үчүн WhiteMAX</string>
     <string name="oneme_settings_media_action_always">Всегда</string>
     <string name="oneme_settings_media_action_dont_load">Не загружать</string>
     <string name="oneme_settings_media_action_never">Никогда</string>
@@ -2017,7 +2017,7 @@ QR-код менен тастыктаңыз"</string>
     <string name="oneme_settings_ringtone_custom_section_wrong_duration">Файлдын узактыгы 15 мүнөттөн ашпашы керек</string>
     <string name="oneme_settings_ringtone_custom_section_wrong_format">Файлдын бул түрү колдоого алынбайт</string>
     <string name="oneme_settings_ringtone_custom_section_wrong_size">Файлдын салмагы 50 МБ ашпашы керек</string>
-    <string name="oneme_settings_ringtone_default_section">Фирмалык MAX</string>
+    <string name="oneme_settings_ringtone_default_section">Фирмалык WhiteMAX</string>
     <string name="oneme_settings_ringtone_low_volume_level">Рингтондорду угуу үчүн үндү катуулатыңыз</string>
     <string name="oneme_settings_ringtone_system_permission_description">Рингтон тутумдагыдай болушу үчүн</string>
     <string name="oneme_settings_ringtone_system_permission_title">Файлдарга кирүүгө уруксат бериңиз</string>
@@ -2091,7 +2091,7 @@ QR-код менен тастыктаңыз"</string>
     <string name="oneme_settings_twofa_error_passwords_equals">Пароли не совпадают, попробуйте ещё раз</string>
     <string name="oneme_settings_twofa_forget_password_action">Забыли пароль?</string>
     <string name="oneme_settings_twofa_lost_email_action">Нет доступа к почте?</string>
-    <string name="oneme_settings_twofa_onboarding_description">Дополнительный пароль для каждого нового входа в MAX. Установите его, чтобы ещё сильнее защитить профиль</string>
+    <string name="oneme_settings_twofa_onboarding_description">Дополнительный пароль для каждого нового входа в WhiteMAX. Установите его, чтобы ещё сильнее защитить профиль</string>
     <string name="oneme_settings_twofa_onboarding_set_password">Установить пароль</string>
     <string name="oneme_settings_twofa_onboarding_success_description">"Теперь для входа в профиль каждый раз нужно вводить пароль и код из СМС.
 Для безопасности завершили все ваши сессии, кроме текущей"</string>
@@ -2224,7 +2224,7 @@ QR-код менен тастыктаңыз"</string>
     <string name="oneme_stories_viewer_reply_sent">Отправили сообщение</string>
     <string name="oneme_stories_viewer_reply_show">Посмотреть</string>
     <string name="oneme_stories_viewer_retry_publish">Повторить загрузку</string>
-    <string name="oneme_stories_viewer_unsupported_message">Обновите MAX, чтобы увидеть эту историю и пользоваться новейшими функциями приложения</string>
+    <string name="oneme_stories_viewer_unsupported_message">Обновите WhiteMAX, чтобы увидеть эту историю и пользоваться новейшими функциями приложения</string>
     <string name="oneme_stories_views_bottom_sheet_no_views_placeholder">Пока нет просмотров</string>
     <string name="oneme_stories_views_bottom_sheet_title">Просмотры</string>
     <string name="oneme_stories_views_reactions_bottom_sheet_title">Реакции и просмотры</string>
@@ -2266,10 +2266,10 @@ QR-код менен тастыктаңыз"</string>
     <string name="pdf_viewer_search_previous_match">Мурунку дал келүү</string>
     <string name="pdf_viewer_selection_search">Издөө</string>
     <string name="pdf_viewer_share">Бөлүшүү</string>
-    <string name="permission_detail_dialog_subtitile">Жөндөөлөрдөн MAX колдонмосун тандап, эки которгучту күйгүзүңүз</string>
+    <string name="permission_detail_dialog_subtitile">Жөндөөлөрдөн WhiteMAX колдонмосун тандап, эки которгучту күйгүзүңүз</string>
     <string name="permission_detail_dialog_title">Жөндөөлөрдөн микрофонго жана камерага кирүүгө уруксат бериңиз</string>
     <string name="permission_fsi_request">Бөгөттөлгөн экранга кирүүгө уруксат бериңиз</string>
-    <string name="permission_fsi_request_rationale">Бул жөндөөсүз, кимдир бирөө сизге MAX аркылуу чалганда, кирүүчү чалууну көрө албайсыз</string>
+    <string name="permission_fsi_request_rationale">Бул жөндөөсүз, кимдир бирөө сизге WhiteMAX аркылуу чалганда, кирүүчү чалууну көрө албайсыз</string>
     <string name="permission_request_ignore_battery_optimizations">"Муну оңдоо үчүн жөндөөлөргө өтүп,
 «Уруксат берүү» баскычын басыңыз"</string>
     <string name="permission_request_ignore_battery_optimizations_huawei">"Муну оңдоо үчүн жөндөөлөргө өтүп,
@@ -2280,10 +2280,10 @@ QR-код менен тастыктаңыз"</string>
 кабарламаларды бөгөттөшү мүмкүн"</string>
     <string name="permission_request_ignore_battery_optimizations_xiaomi">"Муну оңдоо үчүн жөндөөлөргө өтүп,
 «Чектөөсүз» дегенди тандаңыз"</string>
-    <string name="permission_show_on_lock_screen_request">MAX кичирейтилип турганда чалууларды көрсөтүүгө уруксат бериңиз</string>
+    <string name="permission_show_on_lock_screen_request">WhiteMAX кичирейтилип турганда чалууларды көрсөтүүгө уруксат бериңиз</string>
     <string name="permission_show_on_lock_screen_request_rationale">"«Экранды бөгөттөөнү»,
 андан кийин «Ар дайым уруксат берүүнү» тандаңыз"</string>
-    <string name="permission_system_fsi_request">MAX чалууларын толук экранда көрсөтүүгө уруксат бериңиз</string>
+    <string name="permission_system_fsi_request">WhiteMAX чалууларын толук экранда көрсөтүүгө уруксат бериңиз</string>
     <string name="permission_system_fsi_request_rationale">«Бул колдонмо үчүн толук экрандуу кабарламаларга уруксат берүү» баскычын басыңыз</string>
     <string name="permissions_allow_access">Кирүүгө уруксат берүү</string>
     <string name="permissions_audio_calls_request">Сиз чалууларды аткара аласыз жана үн билдирүүлөрүн жаздыра аласыз</string>
@@ -2661,8 +2661,8 @@ QR-код менен тастыктаңыз"</string>
     <string name="profile_notifications_disable_4_hour">4 саатка</string>
     <string name="profile_notifications_disable_forever">Дайыма</string>
     <string name="profile_phone_number_action_copy">Номерди көчүрүү</string>
-    <string name="profile_phone_number_action_tt_video_call">MAX аркылуу видеочалуу</string>
-    <string name="profile_phone_number_action_tt_voice_call">MAX аркылуу чалуу</string>
+    <string name="profile_phone_number_action_tt_video_call">WhiteMAX аркылуу видеочалуу</string>
+    <string name="profile_phone_number_action_tt_voice_call">WhiteMAX аркылуу чалуу</string>
     <string name="profile_phone_number_action_voice_call">Телефон аркылуу чалуу</string>
     <string name="profile_section_item_action_button_all_members">Бардык катышуучулар</string>
     <string name="profile_section_item_action_invite_by_link">Шилтеме аркылуу чакыруу</string>
@@ -2745,7 +2745,7 @@ QR-код менен тастыктаңыз"</string>
     <string name="settings_devices_finished_all">Выйти на всех устройствах, кроме этого</string>
     <string name="settings_devices_header_description">"Входите на новых устройствах
 и управляйте сессиями"</string>
-    <string name="settings_devices_header_title">Устройства с MAX</string>
+    <string name="settings_devices_header_title">Устройства с WhiteMAX</string>
     <string name="settings_devices_login_success">Продолжите на новом устройстве</string>
     <string name="settings_devices_not_login_qr_error">Этот QR-код не для входа</string>
     <string name="settings_devices_qr_scan_btn">Войти по QR-коду</string>
@@ -2803,7 +2803,7 @@ QR-код менен тастыктаңыз"</string>
     <string name="to_save">Сактоо</string>
     <string name="too_many_attempt">Аракеттер өтө көп</string>
     <string name="try_again">Кайра аракет кылып көрүңүз</string>
-    <string name="tt_app_name">MAX</string>
+    <string name="tt_app_name">WhiteMAX</string>
     <string name="tt_at">%2$s %1$s</string>
     <string name="tt_audio">аудио билдирүү</string>
     <string name="tt_bot_control_welcome_message">Сиз бот менен сүйлөшүп баштадыңыз</string>

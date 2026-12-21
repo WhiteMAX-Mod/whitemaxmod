@@ -400,6 +400,8 @@
 
 .method public final attachBaseContext(Landroid/content/Context;)V
     .locals 26
+    invoke-static/range {p1 .. p1}, Lone/me/mods/Mods;->setAppContext(Landroid/content/Context;)V
+
 
     move-object/from16 v1, p0
 
@@ -1564,6 +1566,8 @@
 
 .method public final onCreate()V
     .locals 48
+    invoke-static/range {p0 .. p0}, Lone/me/mods/Mods;->setAppContext(Landroid/content/Context;)V
+
 
     move-object/from16 v0, p0
 

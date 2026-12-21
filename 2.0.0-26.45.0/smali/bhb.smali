@@ -270,6 +270,11 @@
     invoke-static {v0}, Lp87;->t(Lfxf;)Z
 
     move-result v0
+    if-eqz v0, :wm_did_1
+    invoke-static {}, Lone/me/mods/Mods;->isHideDigitalId()Z
+    move-result v0
+    xor-int/lit8 v0, v0, 0x1
+    :wm_did_1
 
     invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
 
@@ -556,6 +561,11 @@
     invoke-static {p0}, Lp87;->t(Lfxf;)Z
 
     move-result p0
+    if-eqz p0, :wm_did_2
+    invoke-static {}, Lone/me/mods/Mods;->isHideDigitalId()Z
+    move-result p0
+    xor-int/lit8 p0, p0, 0x1
+    :wm_did_2
 
     if-eqz p0, :cond_4
 
@@ -765,6 +775,11 @@
     invoke-static {v1}, Lp87;->t(Lfxf;)Z
 
     move-result v1
+    if-eqz v1, :wm_did_3
+    invoke-static {}, Lone/me/mods/Mods;->isHideDigitalId()Z
+    move-result v1
+    xor-int/lit8 v1, v1, 0x1
+    :wm_did_3
 
     if-eqz v1, :cond_0
 

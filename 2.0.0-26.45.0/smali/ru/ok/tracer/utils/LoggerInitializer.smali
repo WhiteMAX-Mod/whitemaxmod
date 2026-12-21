@@ -56,7 +56,14 @@
 .end method
 
 .method public final b(Landroid/content/Context;)Ljava/lang/Object;
-    .locals 0
+    .locals 1
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v0
+    if-nez v0, :wm_allow_o
+    const/4 v0, 0x0
+    return-object v0
+    :wm_allow_o
+
 
     :try_start_0
     instance-of p0, p1, Lone/me/android/OneMeApplication;

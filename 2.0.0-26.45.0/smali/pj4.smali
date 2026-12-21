@@ -671,6 +671,8 @@
     invoke-virtual {v1, v3}, Lnq3;->q(Z)V
 
     iget-object v3, p1, Lr54;->l:Ljava/lang/String;
+    invoke-static {p1, v3}, Lone/me/mods/Mods;->formatChatListTimeFromModel(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/String;
+    move-result-object v3
 
     invoke-virtual {v1, v3}, Lnq3;->v(Ljava/lang/CharSequence;)V
 
@@ -908,6 +910,8 @@
     check-cast v4, Lnq3;
 
     iget-object v5, p1, Lr54;->l:Ljava/lang/String;
+    invoke-static {p1, v5}, Lone/me/mods/Mods;->formatChatListTimeFromModel(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/String;
+    move-result-object v5
 
     invoke-virtual {v4, v5}, Lnq3;->v(Ljava/lang/CharSequence;)V
 

@@ -1043,6 +1043,8 @@
     invoke-static {v1, v2, v0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
     :goto_4
+    const-string p0, "192F5939A3469AC2B75071E213B00AA80014D1EC"
+
     const-string v0, "X-Android-Cert"
 
     invoke-virtual {p1, v0, p0}, Ljava/net/URLConnection;->addRequestProperty(Ljava/lang/String;Ljava/lang/String;)V

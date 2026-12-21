@@ -31,7 +31,14 @@
 
 # virtual methods
 .method public final a(Ljava/lang/String;Z)V
-    .locals 0
+    .locals 1
+    move-object/from16 v0, p1
+    invoke-static {v0}, Lone/me/mods/Mods;->shouldDropPing(Ljava/lang/String;)Z
+    move-result v0
+    if-eqz v0, :wm_off_pass
+    const/4 p2, 0x0
+    :wm_off_pass
+
 
     iget-object p0, p0, Lsal;->a:Lu40;
 

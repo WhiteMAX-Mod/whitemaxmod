@@ -1465,6 +1465,12 @@
 # virtual methods
 .method public final G(Lkdo;)V
     .locals 33
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v0
+    if-nez v0, :wm_allow_v
+    return-void
+    :wm_allow_v
+
 
     move-object/from16 v2, p0
 
@@ -3759,6 +3765,12 @@
 
 .method public final i0()V
     .locals 3
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v0
+    if-nez v0, :wm_allow_v
+    return-void
+    :wm_allow_v
+
 
     iget-boolean v0, p0, Ln87;->r:Z
 

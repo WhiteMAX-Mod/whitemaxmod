@@ -9378,7 +9378,7 @@
 
     const/4 v1, 0x1
 
-    invoke-virtual {v0, v1}, Landroid/net/NetworkCapabilities;->hasTransport(I)Z
+    invoke-static {v0, v1}, Lone/me/mods/Mods;->safeHasTransport(Landroid/net/NetworkCapabilities;I)Z
 
     move-result v1
 
@@ -9386,7 +9386,7 @@
 
     const/4 v1, 0x3
 
-    invoke-virtual {v0, v1}, Landroid/net/NetworkCapabilities;->hasTransport(I)Z
+    invoke-static {v0, v1}, Lone/me/mods/Mods;->safeHasTransport(Landroid/net/NetworkCapabilities;I)Z
 
     move-result v1
 
@@ -9399,7 +9399,7 @@
     :cond_1
     const/4 v1, 0x2
 
-    invoke-virtual {v0, v1}, Landroid/net/NetworkCapabilities;->hasTransport(I)Z
+    invoke-static {v0, v1}, Lone/me/mods/Mods;->safeHasTransport(Landroid/net/NetworkCapabilities;I)Z
 
     move-result v2
 
@@ -9412,7 +9412,7 @@
     :cond_2
     const/4 v2, 0x4
 
-    invoke-virtual {v0, v2}, Landroid/net/NetworkCapabilities;->hasTransport(I)Z
+    invoke-static {v0, v2}, Lone/me/mods/Mods;->safeHasTransport(Landroid/net/NetworkCapabilities;I)Z
 
     move-result v2
 
@@ -9425,7 +9425,7 @@
     :cond_3
     const/4 v2, 0x0
 
-    invoke-virtual {v0, v2}, Landroid/net/NetworkCapabilities;->hasTransport(I)Z
+    invoke-static {v0, v2}, Lone/me/mods/Mods;->safeHasTransport(Landroid/net/NetworkCapabilities;I)Z
 
     move-result v0
 

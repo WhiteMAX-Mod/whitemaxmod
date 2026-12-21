@@ -125,6 +125,12 @@
 
 .method public static e()V
     .locals 2
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v0
+    if-nez v0, :wm_allow_v
+    return-void
+    :wm_allow_v
+
 
     sget-object v0, Lh35;->h:Ljava/util/concurrent/ConcurrentHashMap;
 
@@ -272,7 +278,13 @@
 
 # virtual methods
 .method public final a(Lru/ok/android/onelog/OneLogItem;)V
-    .locals 0
+    .locals 1
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v0
+    if-nez v0, :wm_allow_v
+    return-void
+    :wm_allow_v
+
 
     invoke-virtual {p0}, Lh35;->g()Ly3o;
 
@@ -285,6 +297,12 @@
 
 .method public final c(Ljava/lang/String;)V
     .locals 1
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v0
+    if-nez v0, :wm_allow_v
+    return-void
+    :wm_allow_v
+
 
     new-instance v0, Ljava/io/File;
 
@@ -309,7 +327,13 @@
 .end method
 
 .method public final flush()V
-    .locals 0
+    .locals 1
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v0
+    if-nez v0, :wm_allow_v
+    return-void
+    :wm_allow_v
+
 
     invoke-virtual {p0}, Lh35;->g()Ly3o;
 
@@ -381,6 +405,12 @@
 
 .method public final h(Lru/ok/android/onelog/OneLogTrigger;)V
     .locals 7
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v0
+    if-nez v0, :wm_allow_v
+    return-void
+    :wm_allow_v
+
 
     iget-object v0, p0, Lh35;->d:Lg35;
 

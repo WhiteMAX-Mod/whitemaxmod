@@ -72,6 +72,13 @@
 # virtual methods
 .method public final a(Ljava/lang/String;Ljy5;)Ljava/lang/Object;
     .locals 7
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v0
+    if-nez v0, :wm_allow_s
+    sget-object v0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+    return-object v0
+    :wm_allow_s
+
 
     instance-of v0, p2, Lpgm;
 
@@ -225,6 +232,13 @@
 
 .method public final b(ILjy5;)Ljava/lang/Object;
     .locals 8
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v0
+    if-nez v0, :wm_allow_s
+    sget-object v0, Lw5m;->a:Lw5m;
+    return-object v0
+    :wm_allow_s
+
 
     sget-object v0, Lw5m;->a:Lw5m;
 
@@ -618,6 +632,13 @@
 
 .method public final c(Lop9;ILjy5;)Ljava/lang/Object;
     .locals 6
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v0
+    if-nez v0, :wm_allow_s
+    sget-object v0, Lw5m;->a:Lw5m;
+    return-object v0
+    :wm_allow_s
+
 
     instance-of v0, p3, Lrgm;
 

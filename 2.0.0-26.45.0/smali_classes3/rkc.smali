@@ -2832,7 +2832,11 @@
 
     invoke-direct {v9, v4, v6}, Liih;-><init>(Lone/me/sdk/messagewrite/recordcontrols/RecordControlType;Lone/me/sdk/textsource/TextSource;)V
 
+    invoke-static {v4}, Lone/me/mods/Mods;->onHoldToRecordTap(Ljava/lang/Object;)Z
+    move-result v4
+    if-nez v4, :wm_hold_skip
     invoke-virtual {v3, v9}, Lwt7;->e(Ljava/lang/Object;)V
+    :wm_hold_skip
 
     iget-object v3, v0, Ldjh;->w:Lwt7;
 

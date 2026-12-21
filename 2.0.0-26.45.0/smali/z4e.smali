@@ -64,7 +64,13 @@
 
 # virtual methods
 .method public final a(Lru/ok/android/onelog/OneLogItem;)V
-    .locals 0
+    .locals 1
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v0
+    if-nez v0, :wm_allow_v
+    return-void
+    :wm_allow_v
+
 
     invoke-virtual {p1}, Lru/ok/android/onelog/OneLogItem;->b()Ljava/lang/String;
 
@@ -137,7 +143,13 @@
 .end method
 
 .method public final flush()V
-    .locals 0
+    .locals 1
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v0
+    if-nez v0, :wm_allow_v
+    return-void
+    :wm_allow_v
+
 
     invoke-static {}, Lh35;->e()V
 

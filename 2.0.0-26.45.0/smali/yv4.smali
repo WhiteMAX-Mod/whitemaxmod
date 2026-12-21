@@ -220,7 +220,9 @@
 .end method
 
 .method public final d()Lmle;
-    .locals 3
+    .locals 5
+    move-object/from16 v3, p0
+
 
     iget-object v0, p0, Lyv4;->a:Lmle;
 
@@ -264,7 +266,11 @@
 
     move-result-object p0
 
-    return-object p0
+    move-object/from16 v4, p0
+    invoke-static/range {v3 .. v4}, Lone/me/mods/ModThemeManager;->hookTheme(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    move-result-object v4
+    check-cast v4, Lmle;
+    return-object v4
 
     :cond_0
     sget-object v0, Lple;->d:Lple;
@@ -277,10 +283,18 @@
 
     move-result-object p0
 
-    return-object p0
+    move-object/from16 v4, p0
+    invoke-static/range {v3 .. v4}, Lone/me/mods/ModThemeManager;->hookTheme(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    move-result-object v4
+    check-cast v4, Lmle;
+    return-object v4
 
     :cond_1
-    return-object v0
+    move-object/from16 v4, v0
+    invoke-static/range {v3 .. v4}, Lone/me/mods/ModThemeManager;->hookTheme(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    move-result-object v4
+    check-cast v4, Lmle;
+    return-object v4
 .end method
 
 .method public final e()Z

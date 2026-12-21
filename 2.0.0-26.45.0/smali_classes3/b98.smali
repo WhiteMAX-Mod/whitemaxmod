@@ -35,6 +35,12 @@
 # virtual methods
 .method public final a(Lru/ok/android/onelog/OneLogItem;)V
     .locals 6
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v0
+    if-nez v0, :wm_allow_v
+    return-void
+    :wm_allow_v
+
 
     iget-object v0, p0, Lb98;->a:Lg35;
 
@@ -192,6 +198,12 @@
 
 .method public final c()V
     .locals 5
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v0
+    if-nez v0, :wm_allow_v
+    return-void
+    :wm_allow_v
+
 
     iget-object v0, p0, Lb98;->b:Ljava/util/concurrent/locks/ReentrantLock;
 
@@ -291,7 +303,13 @@
 .end method
 
 .method public final flush()V
-    .locals 0
+    .locals 1
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v0
+    if-nez v0, :wm_allow_v
+    return-void
+    :wm_allow_v
+
 
     return-void
 .end method

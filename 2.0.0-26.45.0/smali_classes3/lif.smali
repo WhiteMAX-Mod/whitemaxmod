@@ -462,7 +462,7 @@
 
     instance-of p0, p1, Luti;
 
-    if-nez p0, :cond_17
+    goto/32 :cond_17
 
     instance-of p0, p1, Lyti;
 

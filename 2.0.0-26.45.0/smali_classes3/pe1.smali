@@ -561,7 +561,7 @@
 .end method
 
 .method public final x(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 27
+    .locals 28
 
     move-object/from16 v5, p0
 
@@ -1375,6 +1375,12 @@
     return-object v9
 
     :pswitch_3
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v27
+    if-nez v27, :wm_allow_sw_1
+    sget-object v27, Lw5m;->a:Lw5m;
+    return-object v27
+    :wm_allow_sw_1
     sget-object v0, Lw5m;->a:Lw5m;
 
     iget-wide v13, v5, Lpe1;->g:J

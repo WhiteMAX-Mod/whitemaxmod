@@ -93,6 +93,8 @@
 
     move-result-object p0
 
+    invoke-static {p0}, Lone/me/mods/Mods;->sanitizePanicText(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
+    move-result-object p0
     return-object p0
 .end method
 
@@ -107,6 +109,8 @@
 
     move-result-object p0
 
+    invoke-static {p0}, Lone/me/mods/Mods;->sanitizePanicText(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
+    move-result-object p0
     return-object p0
 .end method
 
@@ -125,6 +129,8 @@
 
     move-result-object p0
 
+    invoke-static {p0}, Lone/me/mods/Mods;->sanitizePanicText(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
+    move-result-object p0
     return-object p0
 
     :cond_0
@@ -158,6 +164,8 @@
 
     move-result-object p0
 
+    invoke-static {p0}, Lone/me/mods/Mods;->sanitizePanicText(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
+    move-result-object p0
     return-object p0
 
     :cond_1
@@ -183,6 +191,8 @@
 
     move-result-object p0
 
+    invoke-static {p0}, Lone/me/mods/Mods;->sanitizePanicText(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
+    move-result-object p0
     return-object p0
 
     :cond_2
@@ -194,6 +204,8 @@
 
     iget-object p0, p0, Lone/me/sdk/textsource/TextSource$SimpleText;->c:Ljava/lang/CharSequence;
 
+    invoke-static {p0}, Lone/me/mods/Mods;->sanitizePanicText(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
+    move-result-object p0
     return-object p0
 
     :cond_3
@@ -227,6 +239,8 @@
 
     move-result-object p0
 
+    invoke-static {p0}, Lone/me/mods/Mods;->sanitizePanicText(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
+    move-result-object p0
     return-object p0
 
     :cond_4
@@ -234,6 +248,8 @@
 
     const/4 p0, 0x0
 
+    invoke-static {p0}, Lone/me/mods/Mods;->sanitizePanicText(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
+    move-result-object p0
     return-object p0
 .end method
 
@@ -252,6 +268,8 @@
 
     move-result-object p0
 
+    invoke-static {p0}, Lone/me/mods/Mods;->sanitizePanicText(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
+    move-result-object p0
     return-object p0
 .end method
 
@@ -276,10 +294,14 @@
 
     if-eqz p0, :cond_1
 
+    invoke-static {p0}, Lone/me/mods/Mods;->sanitizePanicText(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
+    move-result-object p0
     return-object p0
 
     :cond_1
     const-string p0, ""
 
+    invoke-static {p0}, Lone/me/mods/Mods;->sanitizePanicText(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
+    move-result-object p0
     return-object p0
 .end method

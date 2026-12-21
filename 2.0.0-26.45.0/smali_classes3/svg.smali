@@ -132,6 +132,13 @@
 # virtual methods
 .method public final a(Lone/me/promoted/model/CompositeBannerId;)Llvg;
     .locals 4
+    invoke-static {}, Lone/me/mods/Mods;->isAdBlockEnabled()Z
+    move-result v0
+    if-eqz v0, :wm_adb_pass
+    const/4 v0, 0x0
+    return-object v0
+    :wm_adb_pass
+
 
     iget-object p0, p0, Lsvg;->j:Ljava/util/concurrent/ConcurrentHashMap;
 
@@ -224,6 +231,13 @@
 
 .method public final c(JLone/me/promoted/model/CompositeBannerId;)Ljava/lang/String;
     .locals 2
+    invoke-static {}, Lone/me/mods/Mods;->isAdBlockEnabled()Z
+    move-result v0
+    if-eqz v0, :wm_adb_pass
+    const/4 v0, 0x0
+    return-object v0
+    :wm_adb_pass
+
 
     invoke-static {p1, p2}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
@@ -1647,6 +1661,14 @@
 
 .method public final f(JLjava/util/List;)Ljava/util/List;
     .locals 2
+    invoke-static {}, Lone/me/mods/Mods;->isAdBlockEnabled()Z
+    move-result v0
+    if-eqz v0, :wm_adb_pass
+    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
+    move-result-object v0
+    return-object v0
+    :wm_adb_pass
+
 
     new-instance v0, Lwmh;
 

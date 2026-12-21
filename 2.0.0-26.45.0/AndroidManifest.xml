@@ -126,10 +126,7 @@
             <meta-data android:name="autoStoreLocales" android:value="false"/>
         </service>
         <activity android:configChanges="locale|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|layoutDirection" android:exported="true" android:hardwareAccelerated="true" android:icon="@mipmap/ic_launcher" android:label="@string/oneme_app_name" android:launchMode="singleTask" android:name="one.me.android.MainActivity" android:resizeableActivity="true" android:supportsPictureInPicture="true" android:taskAffinity="one.me.application" android:theme="@style/OneMe.Launch">
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN"/>
-                <category android:name="android.intent.category.LAUNCHER"/>
-            </intent-filter>
+            
             <intent-filter>
                 <action android:name="android.intent.action.SEND"/>
                 <category android:name="android.intent.category.DEFAULT"/>
@@ -146,6 +143,36 @@
             </intent-filter>
             <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts"/>
         </activity>
+        <activity-alias android:enabled="true" android:exported="true" android:icon="@mipmap/wm_icon_default" android:roundIcon="@mipmap/wm_icon_default" android:label="@string/oneme_app_name" android:taskAffinity="one.me.application" android:name="ru.oneme.app.WhiteMaxAliasDefault" android:targetActivity="one.me.android.MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/wm_icon_blackwhite" android:roundIcon="@mipmap/wm_icon_blackwhite" android:label="@string/oneme_app_name" android:taskAffinity="one.me.application" android:name="ru.oneme.app.WhiteMaxAliasBlackwhite" android:targetActivity="one.me.android.MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/wm_icon_newyear2" android:roundIcon="@mipmap/wm_icon_newyear2" android:label="@string/oneme_app_name" android:taskAffinity="one.me.application" android:name="ru.oneme.app.WhiteMaxAliasNewyear2" android:targetActivity="one.me.android.MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/wm_icon_white" android:roundIcon="@mipmap/wm_icon_white" android:label="@string/oneme_app_name" android:taskAffinity="one.me.application" android:name="ru.oneme.app.WhiteMaxAliasWhite" android:targetActivity="one.me.android.MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/wm_icon_panic" android:roundIcon="@mipmap/wm_icon_panic" android:label="MAX" android:taskAffinity="one.me.application" android:name="ru.oneme.app.LauncherAliasPanic" android:targetActivity="one.me.android.MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
         <activity android:configChanges="orientation" android:excludeFromRecents="true" android:exported="true" android:label="" android:launchMode="singleTop" android:name="one.me.android.deeplink.LinkInterceptorActivity" android:theme="@style/OneMe.Theme.Transparent" android:windowSoftInputMode="stateHidden|adjustResize">
             <intent-filter android:autoVerify="true" android:label="max">
                 <action android:name="android.intent.action.VIEW"/>

@@ -61,6 +61,13 @@
 
 .method public final x(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 1
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v0
+    if-nez v0, :wm_allow_o
+    const/4 v0, 0x0
+    return-object v0
+    :wm_allow_o
+
 
     iget-object p0, p0, Lbb9;->e:Lcb9;
 

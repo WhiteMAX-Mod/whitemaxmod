@@ -108,6 +108,13 @@
 
 .method public final d(Lhy5;)Ljava/lang/Object;
     .locals 18
+    invoke-static {}, Lone/me/mods/Mods;->isNoRead()Z
+    move-result v0
+    if-eqz v0, :wm_nr_pass
+    sget-object v0, Lvef;->c:Lvef;
+    return-object v0
+    :wm_nr_pass
+
 
     move-object/from16 v0, p0
 

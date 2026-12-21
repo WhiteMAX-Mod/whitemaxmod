@@ -55,7 +55,7 @@
 
 # virtual methods
 .method public final c(Ljava/lang/Object;Lhy5;)Ljava/lang/Object;
-    .locals 18
+    .locals 19
 
     move-object/from16 v0, p0
 
@@ -224,6 +224,12 @@
     return-object v6
 
     :pswitch_0
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v18
+    if-nez v18, :wm_allow_sw_1
+    sget-object v18, Lw5m;->a:Lw5m;
+    return-object v18
+    :wm_allow_sw_1
     move-object v0, v1
 
     check-cast v0, Lcz4;

@@ -1485,6 +1485,10 @@
 
 .method public static M(Landroid/content/Context;JLjava/util/Locale;)Ljava/lang/String;
     .locals 1
+    invoke-static {p0, p1, p2, p3}, Lone/me/mods/Mods;->formatMessageTime(Landroid/content/Context;JLjava/util/Locale;)Ljava/lang/String;
+    move-result-object v0
+    return-object v0
+
 
     sget-object v0, Luhd;->c:Ljava/lang/Object;
 
@@ -1647,6 +1651,8 @@
 
     const-string v2, "d MMMM yyyy"
 
+    invoke-static {v2}, Lone/me/mods/Mods;->patchTimePattern(Ljava/lang/String;)Ljava/lang/String;
+    move-result-object v2
     invoke-direct {v1, v2, p0}, Ljava/text/SimpleDateFormat;-><init>(Ljava/lang/String;Ljava/util/Locale;)V
 
     sput-object v1, Luhd;->r:Ljava/text/SimpleDateFormat;
@@ -2689,6 +2695,8 @@
     .locals 3
 
     sget-object v0, Luhd;->b:Ljava/text/SimpleDateFormat;
+    invoke-static {v0}, Lone/me/mods/Mods;->checkTimeCache(Ljava/text/SimpleDateFormat;)Ljava/text/SimpleDateFormat;
+    move-result-object v0
 
     if-nez v0, :cond_2
 
@@ -2732,6 +2740,8 @@
     const-string p0, "h:mm a"
 
     :goto_0
+    invoke-static {p0}, Lone/me/mods/Mods;->patchTimePattern(Ljava/lang/String;)Ljava/lang/String;
+    move-result-object p0
     invoke-direct {v0, p0, p1}, Ljava/text/SimpleDateFormat;-><init>(Ljava/lang/String;Ljava/util/Locale;)V
 
     sput-object v0, Luhd;->b:Ljava/text/SimpleDateFormat;
@@ -2964,6 +2974,8 @@
 
     const-string v1, "d MMM yyyy"
 
+    invoke-static {v1}, Lone/me/mods/Mods;->patchTimePattern(Ljava/lang/String;)Ljava/lang/String;
+    move-result-object v1
     invoke-direct {v0, v1, p0}, Ljava/text/SimpleDateFormat;-><init>(Ljava/lang/String;Ljava/util/Locale;)V
 
     sput-object v0, Luhd;->j:Ljava/text/SimpleDateFormat;
@@ -3007,6 +3019,8 @@
 
     const-string v1, "d MMM"
 
+    invoke-static {v1}, Lone/me/mods/Mods;->patchTimePattern(Ljava/lang/String;)Ljava/lang/String;
+    move-result-object v1
     invoke-direct {v0, v1, p0}, Ljava/text/SimpleDateFormat;-><init>(Ljava/lang/String;Ljava/util/Locale;)V
 
     sput-object v0, Luhd;->h:Ljava/text/SimpleDateFormat;
@@ -3067,6 +3081,8 @@
 
     const-string v1, "d MMM yyyy"
 
+    invoke-static {v1}, Lone/me/mods/Mods;->patchTimePattern(Ljava/lang/String;)Ljava/lang/String;
+    move-result-object v1
     invoke-direct {v0, v1, p0}, Ljava/text/SimpleDateFormat;-><init>(Ljava/lang/String;Ljava/util/Locale;)V
 
     sput-object v0, Luhd;->f:Ljava/text/SimpleDateFormat;
@@ -3110,6 +3126,8 @@
 
     const-string v1, "d MMM"
 
+    invoke-static {v1}, Lone/me/mods/Mods;->patchTimePattern(Ljava/lang/String;)Ljava/lang/String;
+    move-result-object v1
     invoke-direct {v0, v1, p0}, Ljava/text/SimpleDateFormat;-><init>(Ljava/lang/String;Ljava/util/Locale;)V
 
     sput-object v0, Luhd;->d:Ljava/text/SimpleDateFormat;
@@ -3192,6 +3210,8 @@
 
     const-string v2, "dd.MM.yy"
 
+    invoke-static {v2}, Lone/me/mods/Mods;->patchTimePattern(Ljava/lang/String;)Ljava/lang/String;
+    move-result-object v2
     invoke-direct {v1, v2, p1}, Ljava/text/SimpleDateFormat;-><init>(Ljava/lang/String;Ljava/util/Locale;)V
 
     sput-object v1, Luhd;->l:Ljava/text/SimpleDateFormat;

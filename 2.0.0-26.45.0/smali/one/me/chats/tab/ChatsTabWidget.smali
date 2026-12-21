@@ -4556,7 +4556,9 @@
 .end method
 
 .method public final onViewCreated(Landroid/view/View;)V
-    .locals 27
+    .locals 28
+    move-object/from16 v27, p1
+
 
     move-object/from16 v2, p0
 
@@ -5650,6 +5652,7 @@
 
     if-nez v1, :cond_c
 
+    invoke-static/range {v27 .. v27}, Lone/me/mods/Mods;->watchSpherumFolderTabs(Landroid/view/View;)V
     return-void
 
     :cond_c
@@ -5657,6 +5660,7 @@
 
     invoke-virtual {v1, v6, v0, v2, v10}, Lb5p;->d(ILjava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
+    invoke-static/range {v27 .. v27}, Lone/me/mods/Mods;->watchSpherumFolderTabs(Landroid/view/View;)V
     return-void
 
     :cond_d
@@ -5676,6 +5680,7 @@
 
     invoke-static/range {v11 .. v18}, Lxcf;->h(Lxcf;Ljava/lang/String;ILjava/lang/String;ZLjava/lang/Long;Ljava/util/Map;I)V
 
+    invoke-static/range {v27 .. v27}, Lone/me/mods/Mods;->watchSpherumFolderTabs(Landroid/view/View;)V
     return-void
 .end method
 

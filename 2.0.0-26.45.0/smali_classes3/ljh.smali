@@ -796,7 +796,7 @@
 .end method
 
 .method public final x(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 10
+    .locals 11
 
     iget-byte v0, p0, Lljh;->e:B
 
@@ -1254,6 +1254,12 @@
     return-object p0
 
     :pswitch_5
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v10
+    if-nez v10, :wm_allow_sw_1
+    sget-object v10, Lw5m;->a:Lw5m;
+    return-object v10
+    :wm_allow_sw_1
     iget-object v0, p0, Lljh;->g:Ljava/lang/Object;
 
     check-cast v0, Ljava/lang/Throwable;
