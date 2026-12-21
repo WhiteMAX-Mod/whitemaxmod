@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set
+  xmlns:a="http://schemas.android.com/apk/res/android" xmlns:b="http://schemas.android.com/aapt">
+    <objectAnimator a:interpolator="@drawable/$camera_permission_avd__17" a:duration="129" a:startOffset="500" a:valueFrom="M-100,-100H100V100H-100ZM-8.275,-9.926L7.966,6.314C8.421,6.77,9.16,6.77,9.615,6.314C10.071,5.859,10.071,5.121,9.616,4.665L-6.625,-11.576C-7.081,-12.032,-7.819,-12.032,-8.275,-11.576C-8.731,-11.12,-8.731,-10.382,-8.275,-9.926Z" a:valueTo="M-100,-100H100V100H-100ZM7.966,6.314L7.966,6.314C8.421,6.77,9.16,6.77,9.615,6.314C10.071,5.859,10.071,5.121,9.616,4.665L9.616,4.665C9.161,4.209,8.422,4.209,7.967,4.665C7.511,5.12,7.511,5.858,7.966,6.314Z" a:valueType="pathType" a:propertyName="pathData" />
+    <objectAnimator a:interpolator="@drawable/$camera_permission_avd__18" a:duration="38" a:startOffset="629" a:valueFrom="M-100,-100H100V100H-100ZM7.966,6.314L7.966,6.314C8.421,6.77,9.16,6.77,9.615,6.314C10.071,5.859,10.071,5.121,9.616,4.665L9.616,4.665C9.161,4.209,8.422,4.209,7.967,4.665C7.511,5.12,7.511,5.858,7.966,6.314Z" a:valueTo="M-100,-100H100V100H-100ZM7.966,6.314L10.393,8.741C10.849,9.197,11.587,9.197,12.043,8.741C12.499,8.285,12.499,7.547,12.043,7.091L9.616,4.665C9.161,4.209,8.422,4.209,7.967,4.665C7.511,5.12,7.511,5.858,7.966,6.314Z" a:valueType="pathType" a:propertyName="pathData" />
+</set>

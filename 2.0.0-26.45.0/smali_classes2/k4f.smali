@@ -1,0 +1,406 @@
+.class public final Lk4f;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# instance fields
+.field public final a:Z
+
+.field public final b:I
+
+.field public final c:Z
+
+.field public final d:I
+
+.field public final e:I
+
+.field public final f:Z
+
+.field public final g:Lr6f;
+
+.field public final h:Z
+
+.field public final i:Z
+
+.field public final j:I
+
+
+# direct methods
+.method public constructor <init>(ZIZIIZLr6f;Z)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-boolean p1, p0, Lk4f;->a:Z
+
+    iput p2, p0, Lk4f;->b:I
+
+    iput-boolean p3, p0, Lk4f;->c:Z
+
+    iput p4, p0, Lk4f;->d:I
+
+    iput p5, p0, Lk4f;->e:I
+
+    iput-boolean p6, p0, Lk4f;->f:Z
+
+    iput-object p7, p0, Lk4f;->g:Lr6f;
+
+    iput-boolean p8, p0, Lk4f;->h:Z
+
+    const/4 p1, 0x1
+
+    if-eqz p7, :cond_0
+
+    move p3, p1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 p3, 0x0
+
+    :goto_0
+    iput-boolean p3, p0, Lk4f;->i:Z
+
+    invoke-static {p2}, Lo36;->E(I)I
+
+    move-result p2
+
+    if-eqz p2, :cond_2
+
+    if-ne p2, p1, :cond_1
+
+    move p4, p5
+
+    goto :goto_1
+
+    :cond_1
+    invoke-static {}, Llwh;->n()V
+
+    const/4 p0, 0x0
+
+    throw p0
+
+    :cond_2
+    :goto_1
+    iput p4, p0, Lk4f;->j:I
+
+    return-void
+.end method
+
+.method public static a(Lk4f;ZIZIIZLr6f;ZI)Lk4f;
+    .locals 9
+
+    move/from16 v0, p9
+
+    and-int/lit8 v1, v0, 0x1
+
+    if-eqz v1, :cond_0
+
+    iget-boolean p1, p0, Lk4f;->a:Z
+
+    :cond_0
+    move v1, p1
+
+    and-int/lit8 p1, v0, 0x2
+
+    if-eqz p1, :cond_1
+
+    iget p2, p0, Lk4f;->b:I
+
+    :cond_1
+    move v2, p2
+
+    and-int/lit8 p1, v0, 0x4
+
+    if-eqz p1, :cond_2
+
+    iget-boolean p3, p0, Lk4f;->c:Z
+
+    :cond_2
+    move v3, p3
+
+    and-int/lit8 p1, v0, 0x8
+
+    if-eqz p1, :cond_3
+
+    iget p4, p0, Lk4f;->d:I
+
+    :cond_3
+    move v4, p4
+
+    and-int/lit8 p1, v0, 0x10
+
+    if-eqz p1, :cond_4
+
+    iget p5, p0, Lk4f;->e:I
+
+    :cond_4
+    move v5, p5
+
+    and-int/lit8 p1, v0, 0x20
+
+    if-eqz p1, :cond_5
+
+    iget-boolean p6, p0, Lk4f;->f:Z
+
+    :cond_5
+    move v6, p6
+
+    and-int/lit8 p1, v0, 0x40
+
+    if-eqz p1, :cond_6
+
+    iget-object p1, p0, Lk4f;->g:Lr6f;
+
+    move-object v7, p1
+
+    goto :goto_0
+
+    :cond_6
+    move-object/from16 v7, p7
+
+    :goto_0
+    and-int/lit16 p1, v0, 0x80
+
+    if-eqz p1, :cond_7
+
+    iget-boolean p1, p0, Lk4f;->h:Z
+
+    move v8, p1
+
+    goto :goto_1
+
+    :cond_7
+    move/from16 v8, p8
+
+    :goto_1
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    new-instance v0, Lk4f;
+
+    invoke-direct/range {v0 .. v8}, Lk4f;-><init>(ZIZIIZLr6f;Z)V
+
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 2
+
+    if-eq p0, p1, :cond_1
+
+    instance-of v0, p1, Lk4f;
+
+    if-eqz v0, :cond_0
+
+    check-cast p1, Lk4f;
+
+    iget-boolean v0, p0, Lk4f;->a:Z
+
+    iget-boolean v1, p1, Lk4f;->a:Z
+
+    if-ne v0, v1, :cond_0
+
+    iget v0, p0, Lk4f;->b:I
+
+    iget v1, p1, Lk4f;->b:I
+
+    if-ne v0, v1, :cond_0
+
+    iget-boolean v0, p0, Lk4f;->c:Z
+
+    iget-boolean v1, p1, Lk4f;->c:Z
+
+    if-ne v0, v1, :cond_0
+
+    iget v0, p0, Lk4f;->d:I
+
+    iget v1, p1, Lk4f;->d:I
+
+    if-ne v0, v1, :cond_0
+
+    iget v0, p0, Lk4f;->e:I
+
+    iget v1, p1, Lk4f;->e:I
+
+    if-ne v0, v1, :cond_0
+
+    iget-boolean v0, p0, Lk4f;->f:Z
+
+    iget-boolean v1, p1, Lk4f;->f:Z
+
+    if-ne v0, v1, :cond_0
+
+    iget-object v0, p0, Lk4f;->g:Lr6f;
+
+    iget-object v1, p1, Lk4f;->g:Lr6f;
+
+    invoke-static {v0, v1}, Luhd;->h(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    iget-boolean p0, p0, Lk4f;->h:Z
+
+    iget-boolean p1, p1, Lk4f;->h:Z
+
+    if-eq p0, p1, :cond_1
+
+    :cond_0
+    const/4 p0, 0x0
+
+    return p0
+
+    :cond_1
+    const/4 p0, 0x1
+
+    return p0
+.end method
+
+.method public final hashCode()I
+    .locals 3
+
+    iget-boolean v0, p0, Lk4f;->a:Z
+
+    invoke-static {v0}, Ljava/lang/Boolean;->hashCode(Z)I
+
+    move-result v0
+
+    const/16 v1, 0x1f
+
+    mul-int/2addr v0, v1
+
+    iget v2, p0, Lk4f;->b:I
+
+    invoke-static {v2, v0, v1}, Lhlh;->z(III)I
+
+    move-result v0
+
+    iget-boolean v2, p0, Lk4f;->c:Z
+
+    invoke-static {v0, v1, v2}, Lhlh;->g(IIZ)I
+
+    move-result v0
+
+    iget v2, p0, Lk4f;->d:I
+
+    invoke-static {v2, v0, v1}, Lhlh;->f(III)I
+
+    move-result v0
+
+    iget v2, p0, Lk4f;->e:I
+
+    invoke-static {v2, v0, v1}, Lhlh;->f(III)I
+
+    move-result v0
+
+    iget-boolean v2, p0, Lk4f;->f:Z
+
+    invoke-static {v0, v1, v2}, Lhlh;->g(IIZ)I
+
+    move-result v0
+
+    iget-object v2, p0, Lk4f;->g:Lr6f;
+
+    if-nez v2, :cond_0
+
+    const/4 v2, 0x0
+
+    goto :goto_0
+
+    :cond_0
+    invoke-virtual {v2}, Ljava/lang/Object;->hashCode()I
+
+    move-result v2
+
+    :goto_0
+    add-int/2addr v0, v2
+
+    mul-int/2addr v0, v1
+
+    iget-boolean p0, p0, Lk4f;->h:Z
+
+    invoke-static {p0}, Ljava/lang/Boolean;->hashCode(Z)I
+
+    move-result p0
+
+    add-int/2addr p0, v0
+
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 5
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "State(isEditing="
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-boolean v1, p0, Lk4f;->a:Z
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string v1, ", tool="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v1, p0, Lk4f;->b:I
+
+    invoke-static {v1}, Lhue;->l(I)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v1, ", isNavigating="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-boolean v1, p0, Lk4f;->c:Z
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string v1, ", pencilColor="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v1, ", markerColor="
+
+    const-string v2, ", isColorPickerVisible="
+
+    iget v3, p0, Lk4f;->d:I
+
+    iget v4, p0, Lk4f;->e:I
+
+    invoke-static {v3, v4, v1, v2, v0}, Lo36;->w(IILjava/lang/String;Ljava/lang/String;Ljava/lang/StringBuilder;)V
+
+    iget-boolean v1, p0, Lk4f;->f:Z
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string v1, ", lastStroke="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v1, p0, Lk4f;->g:Lr6f;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v1, ", canRedo="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v1, ")"
+
+    iget-boolean p0, p0, Lk4f;->h:Z
+
+    invoke-static {v0, p0, v1}, Lo36;->q(Ljava/lang/StringBuilder;ZLjava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method

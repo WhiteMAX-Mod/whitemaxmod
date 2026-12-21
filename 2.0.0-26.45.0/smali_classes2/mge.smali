@@ -1,0 +1,496 @@
+.class public final synthetic Lmge;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Le09;
+
+
+# instance fields
+.field public final synthetic a:B
+
+.field public final synthetic b:Landroid/content/Context;
+
+.field public final synthetic c:Loge;
+
+
+# direct methods
+.method public synthetic constructor <init>(Landroid/content/Context;Loge;)V
+    .locals 1
+
+    .line 11
+    const/4 v0, 0x1
+
+    iput-byte v0, p0, Lmge;->a:B
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lmge;->b:Landroid/content/Context;
+
+    iput-object p2, p0, Lmge;->c:Loge;
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Loge;Landroid/content/Context;)V
+    .locals 1
+
+    const/4 v0, 0x0
+
+    iput-byte v0, p0, Lmge;->a:B
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lmge;->c:Loge;
+
+    iput-object p2, p0, Lmge;->b:Landroid/content/Context;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final d()Ljava/lang/Object;
+    .locals 13
+
+    iget-byte v0, p0, Lmge;->a:B
+
+    const/4 v1, 0x0
+
+    const/4 v2, 0x2
+
+    const/4 v3, 0x1
+
+    iget-object v4, p0, Lmge;->c:Loge;
+
+    iget-object p0, p0, Lmge;->b:Landroid/content/Context;
+
+    const/4 v5, 0x3
+
+    packed-switch v0, :pswitch_data_0
+
+    new-instance v0, Landroid/widget/ImageView;
+
+    invoke-direct {v0, p0}, Landroid/widget/ImageView;-><init>(Landroid/content/Context;)V
+
+    iget p0, v4, Loge;->v:I
+
+    invoke-static {p0}, Lo36;->E(I)I
+
+    move-result v6
+
+    if-eq v6, v2, :cond_1
+
+    if-eq v6, v5, :cond_0
+
+    invoke-static {}, Lcwh;->a()Landroid/content/res/Resources;
+
+    move-result-object v6
+
+    invoke-virtual {v6}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
+
+    move-result-object v6
+
+    iget v6, v6, Landroid/util/DisplayMetrics;->density:F
+
+    const/high16 v7, 0x41c00000    # 24.0f
+
+    mul-float/2addr v7, v6
+
+    invoke-static {v7}, Lrjj;->H(F)I
+
+    move-result v6
+
+    goto :goto_0
+
+    :cond_0
+    invoke-static {}, Lcwh;->a()Landroid/content/res/Resources;
+
+    move-result-object v6
+
+    invoke-virtual {v6}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
+
+    move-result-object v6
+
+    iget v6, v6, Landroid/util/DisplayMetrics;->density:F
+
+    const/high16 v7, 0x41e00000    # 28.0f
+
+    mul-float/2addr v7, v6
+
+    invoke-static {v7}, Lrjj;->H(F)I
+
+    move-result v6
+
+    goto :goto_0
+
+    :cond_1
+    invoke-static {}, Lcwh;->a()Landroid/content/res/Resources;
+
+    move-result-object v6
+
+    invoke-virtual {v6}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
+
+    move-result-object v6
+
+    iget v6, v6, Landroid/util/DisplayMetrics;->density:F
+
+    const/high16 v7, 0x42100000    # 36.0f
+
+    mul-float/2addr v7, v6
+
+    invoke-static {v7}, Lrjj;->H(F)I
+
+    move-result v6
+
+    :goto_0
+    invoke-static {p0}, Lo36;->E(I)I
+
+    move-result v7
+
+    const/high16 v8, 0x41400000    # 12.0f
+
+    if-eq v7, v2, :cond_3
+
+    if-eq v7, v5, :cond_2
+
+    invoke-static {}, Lcwh;->a()Landroid/content/res/Resources;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
+
+    move-result-object v2
+
+    iget v2, v2, Landroid/util/DisplayMetrics;->density:F
+
+    const/high16 v7, 0x41700000    # 15.0f
+
+    mul-float/2addr v7, v2
+
+    invoke-static {v7}, Lrjj;->H(F)I
+
+    move-result v2
+
+    goto :goto_1
+
+    :cond_2
+    invoke-static {}, Lcwh;->a()Landroid/content/res/Resources;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
+
+    move-result-object v2
+
+    iget v2, v2, Landroid/util/DisplayMetrics;->density:F
+
+    mul-float/2addr v2, v8
+
+    invoke-static {v2}, Lrjj;->H(F)I
+
+    move-result v2
+
+    goto :goto_1
+
+    :cond_3
+    invoke-static {}, Lcwh;->a()Landroid/content/res/Resources;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
+
+    move-result-object v2
+
+    iget v2, v2, Landroid/util/DisplayMetrics;->density:F
+
+    const/high16 v7, 0x41200000    # 10.0f
+
+    mul-float/2addr v7, v2
+
+    invoke-static {v7}, Lrjj;->H(F)I
+
+    move-result v2
+
+    :goto_1
+    if-ne p0, v5, :cond_4
+
+    invoke-static {}, Lcwh;->a()Landroid/content/res/Resources;
+
+    move-result-object v5
+
+    invoke-virtual {v5}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
+
+    move-result-object v5
+
+    iget v5, v5, Landroid/util/DisplayMetrics;->density:F
+
+    const/high16 v7, 0x40400000    # 3.0f
+
+    mul-float/2addr v7, v5
+
+    invoke-static {v7}, Lrjj;->H(F)I
+
+    move-result v5
+
+    goto :goto_2
+
+    :cond_4
+    invoke-static {}, Lcwh;->a()Landroid/content/res/Resources;
+
+    move-result-object v5
+
+    invoke-virtual {v5}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
+
+    move-result-object v5
+
+    iget v5, v5, Landroid/util/DisplayMetrics;->density:F
+
+    mul-float/2addr v8, v5
+
+    invoke-static {v8}, Lrjj;->H(F)I
+
+    move-result v5
+
+    :goto_2
+    const/4 v7, 0x4
+
+    if-eq p0, v7, :cond_5
+
+    move v1, v2
+
+    :cond_5
+    invoke-virtual {v0, v1, v5, v2, v5}, Landroid/view/View;->setPadding(IIII)V
+
+    new-instance v1, Landroid/view/ViewGroup$MarginLayoutParams;
+
+    shl-int/2addr v2, v3
+
+    add-int/2addr v2, v6
+
+    shl-int/2addr v5, v3
+
+    add-int/2addr v6, v5
+
+    invoke-direct {v1, v2, v6}, Landroid/view/ViewGroup$MarginLayoutParams;-><init>(II)V
+
+    invoke-virtual {v0, v1}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
+
+    sget-object v1, Landroid/widget/ImageView$ScaleType;->CENTER_INSIDE:Landroid/widget/ImageView$ScaleType;
+
+    invoke-virtual {v0, v1}, Landroid/widget/ImageView;->setScaleType(Landroid/widget/ImageView$ScaleType;)V
+
+    if-ne p0, v7, :cond_6
+
+    iget-object p0, v4, Loge;->q:Lvsa;
+
+    invoke-interface {p0}, Lvsa;->getValue()Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Landroid/graphics/drawable/LayerDrawable;
+
+    invoke-virtual {v0, p0}, Landroid/widget/ImageView;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
+
+    :cond_6
+    return-object v0
+
+    :pswitch_0
+    sget-object v6, Lyv4;->j:Lhd7;
+
+    :try_start_0
+    invoke-virtual {v6, p0}, Lhd7;->a(Landroid/content/Context;)Lyv4;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lyv4;->d()Lmle;
+
+    move-result-object v0
+
+    iget v7, v4, Loge;->i:I
+
+    invoke-static {v7, v0}, Lsg6;->S(ILmle;)[I
+
+    move-result-object p0
+    :try_end_0
+    .catch Ljava/lang/IllegalArgumentException; {:try_start_0 .. :try_end_0} :catch_0
+
+    goto :goto_4
+
+    :catch_0
+    :try_start_1
+    invoke-virtual {v6, p0}, Lhd7;->a(Landroid/content/Context;)Lyv4;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lyv4;->d()Lmle;
+
+    move-result-object v0
+
+    iget v7, v4, Loge;->i:I
+
+    invoke-static {v7, v0}, Lsg6;->T(ILmle;)I
+
+    move-result v0
+
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v0
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    goto :goto_3
+
+    :catchall_0
+    move-exception v0
+
+    new-instance v7, Lkyh;
+
+    invoke-direct {v7, v0}, Lkyh;-><init>(Ljava/lang/Throwable;)V
+
+    move-object v0, v7
+
+    :goto_3
+    nop
+
+    instance-of v7, v0, Lkyh;
+
+    if-eqz v7, :cond_7
+
+    const/4 v0, 0x0
+
+    :cond_7
+    check-cast v0, Ljava/lang/Integer;
+
+    if-eqz v0, :cond_8
+
+    invoke-virtual {v0}, Ljava/lang/Number;->intValue()I
+
+    move-result p0
+
+    new-array v0, v5, [I
+
+    aput p0, v0, v1
+
+    aput p0, v0, v3
+
+    aput p0, v0, v2
+
+    move-object p0, v0
+
+    goto :goto_4
+
+    :cond_8
+    invoke-virtual {v6, p0}, Lhd7;->a(Landroid/content/Context;)Lyv4;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Lyv4;->d()Lmle;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Lmle;->v()Lmrl;
+
+    move-result-object p0
+
+    iget-object p0, p0, Lmrl;->c:Ljava/lang/Object;
+
+    check-cast p0, Lqke;
+
+    iget-object p0, p0, Lqke;->a:[I
+
+    :goto_4
+    move-object v10, p0
+
+    invoke-virtual {v4}, Loge;->d()Landroid/widget/ImageView;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Landroid/view/View;->getLeft()I
+
+    move-result p0
+
+    int-to-float p0, p0
+
+    invoke-virtual {v4}, Loge;->d()Landroid/widget/ImageView;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
+
+    move-result v0
+
+    int-to-float v0, v0
+
+    const/high16 v1, 0x40000000    # 2.0f
+
+    div-float/2addr v0, v1
+
+    add-float v7, v0, p0
+
+    invoke-virtual {v4}, Loge;->d()Landroid/widget/ImageView;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Landroid/view/View;->getTop()I
+
+    move-result p0
+
+    int-to-float p0, p0
+
+    invoke-virtual {v4}, Loge;->d()Landroid/widget/ImageView;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
+
+    move-result v0
+
+    int-to-float v0, v0
+
+    div-float/2addr v0, v1
+
+    add-float v8, v0, p0
+
+    invoke-virtual {v4}, Landroid/view/View;->getMeasuredWidth()I
+
+    move-result p0
+
+    invoke-virtual {v4}, Landroid/view/View;->getMeasuredHeight()I
+
+    move-result v0
+
+    invoke-static {p0, v0}, Ljava/lang/Math;->max(II)I
+
+    move-result p0
+
+    int-to-float p0, p0
+
+    sub-float v9, p0, v7
+
+    new-array v11, v5, [F
+
+    fill-array-data v11, :array_0
+
+    new-instance v6, Landroid/graphics/RadialGradient;
+
+    sget-object v12, Landroid/graphics/Shader$TileMode;->CLAMP:Landroid/graphics/Shader$TileMode;
+
+    invoke-direct/range {v6 .. v12}, Landroid/graphics/RadialGradient;-><init>(FFF[I[FLandroid/graphics/Shader$TileMode;)V
+
+    return-object v6
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+
+    :array_0
+    .array-data 4
+        0x3d27ef9e    # 0.041f
+        0x3df5c28f    # 0.12f
+        0x3f095183    # 0.5364f
+    .end array-data
+.end method

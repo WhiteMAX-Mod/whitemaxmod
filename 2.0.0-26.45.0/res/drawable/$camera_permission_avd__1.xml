@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set
+  xmlns:a="http://schemas.android.com/apk/res/android" xmlns:b="http://schemas.android.com/aapt">
+    <objectAnimator a:interpolator="@drawable/$camera_permission_avd__2" a:duration="250" a:startOffset="250" a:pathData="M13.339,15.167L11.005,12.833" a:propertyXName="translateX" a:propertyYName="translateY" />
+    <objectAnimator a:interpolator="@drawable/$camera_permission_avd__3" a:duration="167" a:startOffset="500" a:pathData="M11.005,12.833L13.339,15.167" a:propertyXName="translateX" a:propertyYName="translateY" />
+</set>

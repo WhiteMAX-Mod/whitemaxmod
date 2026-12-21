@@ -1,0 +1,1478 @@
+.class public final Lfxm;
+.super Landroid/view/View;
+.source "SourceFile"
+
+# interfaces
+.implements Lcil;
+
+
+# static fields
+.field public static final synthetic A:[Ljqa;
+
+
+# instance fields
+.field public a:Lzxm;
+
+.field public b:Z
+
+.field public c:I
+
+.field public final d:Landroid/graphics/Paint;
+
+.field public e:I
+
+.field public f:Landroid/graphics/PorterDuffColorFilter;
+
+.field public final g:Lvsa;
+
+.field public final h:Landroid/graphics/Paint;
+
+.field public i:I
+
+.field public final j:Landroid/graphics/Paint;
+
+.field public final k:Lube;
+
+.field public l:F
+
+.field public m:Landroid/animation/ValueAnimator;
+
+.field public n:F
+
+.field public o:Z
+
+.field public p:Z
+
+.field public q:Ljava/lang/Float;
+
+.field public r:Landroid/animation/ValueAnimator;
+
+.field public s:F
+
+.field public t:F
+
+.field public u:Landroid/animation/ValueAnimator;
+
+.field public v:Z
+
+.field public final w:Landroid/graphics/RectF;
+
+.field public final x:Lvsa;
+
+.field public final y:Lvsa;
+
+.field public final z:Landroid/view/GestureDetector;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 4
+
+    new-instance v0, Lffd;
+
+    const-string v1, "isInPause"
+
+    const-string v2, "isInPause()Z"
+
+    const-class v3, Lfxm;
+
+    invoke-direct {v0, v3, v1, v2}, Lffd;-><init>(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;)V
+
+    const/4 v1, 0x1
+
+    new-array v1, v1, [Ljqa;
+
+    const/4 v2, 0x0
+
+    aput-object v0, v1, v2
+
+    sput-object v1, Lfxm;->A:[Ljqa;
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/content/Context;)V
+    .locals 5
+
+    invoke-direct {p0, p1}, Landroid/view/View;-><init>(Landroid/content/Context;)V
+
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, Lfxm;->b:Z
+
+    new-instance v1, Landroid/graphics/Paint;
+
+    invoke-direct {v1, v0}, Landroid/graphics/Paint;-><init>(I)V
+
+    sget-object v2, Landroid/graphics/Paint$Style;->STROKE:Landroid/graphics/Paint$Style;
+
+    invoke-virtual {v1, v2}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
+
+    invoke-static {}, Lcwh;->a()Landroid/content/res/Resources;
+
+    move-result-object v3
+
+    invoke-virtual {v3}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
+
+    move-result-object v3
+
+    iget v3, v3, Landroid/util/DisplayMetrics;->density:F
+
+    const/high16 v4, 0x40800000    # 4.0f
+
+    mul-float/2addr v3, v4
+
+    invoke-virtual {v1, v3}, Landroid/graphics/Paint;->setStrokeWidth(F)V
+
+    iput-object v1, p0, Lfxm;->d:Landroid/graphics/Paint;
+
+    new-instance v1, Lnom;
+
+    const/16 v3, 0x11
+
+    invoke-direct {v1, v3}, Lnom;-><init>(B)V
+
+    const/4 v3, 0x3
+
+    invoke-static {v3, v1}, Lsg6;->I(ILe09;)Lvsa;
+
+    move-result-object v1
+
+    iput-object v1, p0, Lfxm;->g:Lvsa;
+
+    new-instance v1, Landroid/graphics/Paint;
+
+    invoke-direct {v1, v0}, Landroid/graphics/Paint;-><init>(I)V
+
+    invoke-virtual {v1, v2}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
+
+    invoke-static {}, Lcwh;->a()Landroid/content/res/Resources;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
+
+    move-result-object v2
+
+    iget v2, v2, Landroid/util/DisplayMetrics;->density:F
+
+    mul-float/2addr v2, v4
+
+    invoke-virtual {v1, v2}, Landroid/graphics/Paint;->setStrokeWidth(F)V
+
+    sget-object v2, Landroid/graphics/Paint$Cap;->ROUND:Landroid/graphics/Paint$Cap;
+
+    invoke-virtual {v1, v2}, Landroid/graphics/Paint;->setStrokeCap(Landroid/graphics/Paint$Cap;)V
+
+    iput-object v1, p0, Lfxm;->h:Landroid/graphics/Paint;
+
+    new-instance v1, Landroid/graphics/Paint;
+
+    invoke-direct {v1, v0}, Landroid/graphics/Paint;-><init>(I)V
+
+    sget-object v0, Landroid/graphics/Paint$Style;->FILL:Landroid/graphics/Paint$Style;
+
+    invoke-virtual {v1, v0}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
+
+    iput-object v1, p0, Lfxm;->j:Landroid/graphics/Paint;
+
+    new-instance v0, Lube;
+
+    invoke-direct {v0, p0}, Lube;-><init>(Lfxm;)V
+
+    iput-object v0, p0, Lfxm;->k:Lube;
+
+    invoke-static {}, Lcwh;->a()Landroid/content/res/Resources;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
+
+    move-result-object v0
+
+    iget v0, v0, Landroid/util/DisplayMetrics;->density:F
+
+    mul-float/2addr v0, v4
+
+    iput v0, p0, Lfxm;->s:F
+
+    invoke-static {}, Lcwh;->a()Landroid/content/res/Resources;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
+
+    move-result-object v0
+
+    iget v0, v0, Landroid/util/DisplayMetrics;->density:F
+
+    const/high16 v1, 0x41800000    # 16.0f
+
+    mul-float/2addr v0, v1
+
+    iput v0, p0, Lfxm;->t:F
+
+    new-instance v0, Landroid/graphics/RectF;
+
+    invoke-direct {v0}, Landroid/graphics/RectF;-><init>()V
+
+    iput-object v0, p0, Lfxm;->w:Landroid/graphics/RectF;
+
+    new-instance v0, Lptb;
+
+    sget-object v1, Ld8;->a:Ld8;
+
+    sget-object v1, Lw3b;->b:Lw3b;
+
+    invoke-static {v1}, Ld8;->e(Lw3b;)Lofi;
+
+    move-result-object v1
+
+    const/4 v2, 0x5
+
+    invoke-direct {v0, v1, v2}, Lptb;-><init>(Lofi;B)V
+
+    invoke-virtual {v0}, Lie5;->getAccessor()Lh5;
+
+    move-result-object v0
+
+    const/16 v1, 0x402
+
+    invoke-virtual {v0, v1}, Lh5;->d(I)Lr7l;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lfxm;->x:Lvsa;
+
+    new-instance v1, Ldtl;
+
+    const/16 v2, 0xa
+
+    invoke-direct {v1, p0, p1, v2}, Ldtl;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+
+    invoke-static {v3, v1}, Lsg6;->I(ILe09;)Lvsa;
+
+    move-result-object v1
+
+    iput-object v1, p0, Lfxm;->y:Lvsa;
+
+    new-instance v2, Landroid/view/GestureDetector;
+
+    new-instance v3, Lfdb;
+
+    const/16 v4, 0x10
+
+    invoke-direct {v3, p0, v4}, Lfdb;-><init>(Ljava/lang/Object;B)V
+
+    invoke-direct {v2, p1, v3}, Landroid/view/GestureDetector;-><init>(Landroid/content/Context;Landroid/view/GestureDetector$OnGestureListener;)V
+
+    iput-object v2, p0, Lfxm;->z:Landroid/view/GestureDetector;
+
+    const/high16 p1, 0x40000000    # 2.0f
+
+    invoke-virtual {p0, p1}, Landroid/view/View;->setElevation(F)V
+
+    sget-object p1, Lyv4;->j:Lhd7;
+
+    invoke-virtual {p1, p0}, Lhd7;->b(Landroid/view/View;)Lmle;
+
+    move-result-object p1
+
+    invoke-virtual {p0, p1}, Lfxm;->onThemeChanged(Lmle;)V
+
+    invoke-virtual {p0}, Landroid/view/View;->isAttachedToWindow()Z
+
+    move-result p1
+
+    if-nez p1, :cond_1
+
+    invoke-interface {v1}, Lvsa;->a()Z
+
+    move-result p0
+
+    if-eqz p0, :cond_0
+
+    invoke-interface {v0}, Lvsa;->getValue()Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Lla1;
+
+    invoke-interface {v1}, Lvsa;->getValue()Ljava/lang/Object;
+
+    move-result-object p1
+
+    invoke-interface {p0, p1}, Lh5g;->c(Ljava/lang/Object;)V
+
+    :cond_0
+    return-void
+
+    :cond_1
+    new-instance p1, Lgk0;
+
+    const/16 v0, 0xf
+
+    invoke-direct {p1, p0, p0, v0}, Lgk0;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+
+    invoke-virtual {p0, p1}, Landroid/view/View;->addOnAttachStateChangeListener(Landroid/view/View$OnAttachStateChangeListener;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Z)V
+    .locals 8
+
+    iget-object v0, p0, Lfxm;->u:Landroid/animation/ValueAnimator;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0}, Landroid/animation/ValueAnimator;->cancel()V
+
+    :cond_0
+    iget v3, p0, Lfxm;->t:F
+
+    invoke-static {}, Lcwh;->a()Landroid/content/res/Resources;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
+
+    move-result-object v0
+
+    iget v0, v0, Landroid/util/DisplayMetrics;->density:F
+
+    if-eqz p1, :cond_1
+
+    const/high16 v1, 0x41400000    # 12.0f
+
+    :goto_0
+    mul-float/2addr v0, v1
+
+    move v4, v0
+
+    goto :goto_1
+
+    :cond_1
+    const/high16 v1, 0x41800000    # 16.0f
+
+    goto :goto_0
+
+    :goto_1
+    iget v5, p0, Lfxm;->s:F
+
+    if-eqz p1, :cond_2
+
+    invoke-static {}, Lcwh;->a()Landroid/content/res/Resources;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
+
+    move-result-object p1
+
+    iget p1, p1, Landroid/util/DisplayMetrics;->density:F
+
+    const/high16 v0, 0x40a00000    # 5.0f
+
+    mul-float/2addr p1, v0
+
+    :goto_2
+    move v6, p1
+
+    goto :goto_3
+
+    :cond_2
+    invoke-static {}, Lcwh;->a()Landroid/content/res/Resources;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
+
+    move-result-object p1
+
+    iget p1, p1, Landroid/util/DisplayMetrics;->density:F
+
+    const/high16 v0, 0x40800000    # 4.0f
+
+    mul-float/2addr p1, v0
+
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, Lfxm;->v:Z
+
+    goto :goto_2
+
+    :goto_3
+    const/4 p1, 0x2
+
+    new-array p1, p1, [F
+
+    fill-array-data p1, :array_0
+
+    invoke-static {p1}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
+
+    move-result-object p1
+
+    const-wide/16 v0, 0x64
+
+    invoke-virtual {p1, v0, v1}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
+
+    new-instance v0, Landroid/view/animation/AccelerateDecelerateInterpolator;
+
+    invoke-direct {v0}, Landroid/view/animation/AccelerateDecelerateInterpolator;-><init>()V
+
+    invoke-virtual {p1, v0}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
+
+    new-instance v1, Ly6h;
+
+    const/4 v7, 0x1
+
+    move-object v2, p0
+
+    invoke-direct/range {v1 .. v7}, Ly6h;-><init>(Landroid/view/View;FFFFB)V
+
+    invoke-virtual {p1, v1}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
+
+    new-instance p0, Lexm;
+
+    const/4 v0, 0x0
+
+    invoke-direct {p0, v2, v0}, Lexm;-><init>(Lfxm;B)V
+
+    invoke-virtual {p1, p0}, Landroid/animation/Animator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
+
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->start()V
+
+    iput-object p1, v2, Lfxm;->u:Landroid/animation/ValueAnimator;
+
+    return-void
+
+    nop
+
+    :array_0
+    .array-data 4
+        0x0
+        0x3f800000    # 1.0f
+    .end array-data
+.end method
+
+.method public final b(FF)J
+    .locals 5
+
+    const/high16 v0, 0x43b40000    # 360.0f
+
+    iget v1, p0, Lfxm;->l:F
+
+    mul-float/2addr v1, v0
+
+    const/high16 v0, 0x42c80000    # 100.0f
+
+    div-float/2addr v1, v0
+
+    const/high16 v0, 0x42b40000    # 90.0f
+
+    sub-float/2addr v1, v0
+
+    float-to-double v0, v1
+
+    invoke-static {v0, v1}, Ljava/lang/Math;->toRadians(D)D
+
+    move-result-wide v0
+
+    iget v2, p0, Lfxm;->n:F
+
+    invoke-static {v0, v1}, Ljava/lang/Math;->cos(D)D
+
+    move-result-wide v3
+
+    double-to-float v3, v3
+
+    mul-float/2addr v2, v3
+
+    add-float/2addr v2, p1
+
+    iget p0, p0, Lfxm;->n:F
+
+    invoke-static {v0, v1}, Ljava/lang/Math;->sin(D)D
+
+    move-result-wide v0
+
+    double-to-float p1, v0
+
+    mul-float/2addr p0, p1
+
+    add-float/2addr p0, p2
+
+    invoke-static {v2, p0}, Lai8;->a(FF)J
+
+    move-result-wide p0
+
+    return-wide p0
+.end method
+
+.method public final c(I)I
+    .locals 3
+
+    iget-object v0, p0, Lfxm;->r:Landroid/animation/ValueAnimator;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0}, Landroid/animation/ValueAnimator;->getAnimatedFraction()F
+
+    move-result v0
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x0
+
+    :goto_0
+    iget-object v1, p0, Lfxm;->r:Landroid/animation/ValueAnimator;
+
+    if-eqz v1, :cond_1
+
+    invoke-virtual {v1}, Landroid/animation/ValueAnimator;->isRunning()Z
+
+    move-result v1
+
+    const/4 v2, 0x1
+
+    if-ne v1, v2, :cond_1
+
+    invoke-virtual {p0}, Lfxm;->g()Z
+
+    move-result p0
+
+    if-eqz p0, :cond_1
+
+    int-to-float p0, p1
+
+    mul-float/2addr v0, p0
+
+    invoke-static {v0}, Lrjj;->H(F)I
+
+    move-result p0
+
+    return p0
+
+    :cond_1
+    int-to-float p0, p1
+
+    invoke-static {v0, p0, p1}, Lip5;->x(FFI)I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public final d()F
+    .locals 3
+
+    invoke-virtual {p0}, Landroid/view/View;->getWidth()I
+
+    move-result v0
+
+    invoke-virtual {p0}, Landroid/view/View;->getHeight()I
+
+    move-result v1
+
+    invoke-static {v0, v1}, Ljava/lang/Math;->min(II)I
+
+    move-result v0
+
+    invoke-virtual {p0}, Lfxm;->g()Z
+
+    move-result p0
+
+    const/high16 v1, 0x40000000    # 2.0f
+
+    if-eqz p0, :cond_0
+
+    invoke-static {}, Lcwh;->a()Landroid/content/res/Resources;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
+
+    move-result-object p0
+
+    iget p0, p0, Landroid/util/DisplayMetrics;->density:F
+
+    const/high16 v2, 0x41d80000    # 27.0f
+
+    mul-float/2addr v2, p0
+
+    invoke-static {v2}, Lrjj;->H(F)I
+
+    move-result p0
+
+    :goto_0
+    shl-int/lit8 p0, p0, 0x1
+
+    sub-int/2addr v0, p0
+
+    int-to-float p0, v0
+
+    div-float/2addr p0, v1
+
+    return p0
+
+    :cond_0
+    invoke-static {}, Lcwh;->a()Landroid/content/res/Resources;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
+
+    move-result-object p0
+
+    iget p0, p0, Landroid/util/DisplayMetrics;->density:F
+
+    const/high16 v2, 0x41000000    # 8.0f
+
+    mul-float/2addr v2, p0
+
+    invoke-static {v2}, Lrjj;->H(F)I
+
+    move-result p0
+
+    goto :goto_0
+.end method
+
+.method public final dispatchDraw(Landroid/graphics/Canvas;)V
+    .locals 11
+
+    invoke-virtual {p0}, Landroid/view/View;->getWidth()I
+
+    move-result v0
+
+    int-to-float v0, v0
+
+    const/high16 v1, 0x40000000    # 2.0f
+
+    div-float/2addr v0, v1
+
+    invoke-virtual {p0}, Landroid/view/View;->getHeight()I
+
+    move-result v2
+
+    int-to-float v2, v2
+
+    div-float/2addr v2, v1
+
+    iget-object v3, p0, Lfxm;->r:Landroid/animation/ValueAnimator;
+
+    const/4 v4, 0x1
+
+    if-eqz v3, :cond_0
+
+    invoke-virtual {v3}, Landroid/animation/ValueAnimator;->isRunning()Z
+
+    move-result v3
+
+    if-ne v3, v4, :cond_0
+
+    iget-boolean v3, p0, Lfxm;->v:Z
+
+    if-eqz v3, :cond_1
+
+    :cond_0
+    invoke-virtual {p0}, Lfxm;->g()Z
+
+    move-result v3
+
+    if-eqz v3, :cond_2
+
+    iget-boolean v3, p0, Lfxm;->o:Z
+
+    if-nez v3, :cond_2
+
+    :cond_1
+    iget v3, p0, Lfxm;->i:I
+
+    invoke-virtual {p0, v3}, Lfxm;->c(I)I
+
+    move-result v3
+
+    iget-object v10, p0, Lfxm;->j:Landroid/graphics/Paint;
+
+    invoke-virtual {v10, v3}, Landroid/graphics/Paint;->setAlpha(I)V
+
+    invoke-virtual {p1}, Landroid/graphics/Canvas;->getWidth()I
+
+    move-result v3
+
+    int-to-float v8, v3
+
+    invoke-virtual {p1}, Landroid/graphics/Canvas;->getHeight()I
+
+    move-result v3
+
+    int-to-float v9, v3
+
+    const/4 v6, 0x0
+
+    const/4 v7, 0x0
+
+    move-object v5, p1
+
+    invoke-virtual/range {v5 .. v10}, Landroid/graphics/Canvas;->drawOval(FFFFLandroid/graphics/Paint;)V
+
+    invoke-virtual {p0}, Lfxm;->f()Landroid/graphics/Paint;
+
+    move-result-object p1
+
+    iget v3, p0, Lfxm;->e:I
+
+    invoke-virtual {p0, v3}, Lfxm;->c(I)I
+
+    move-result v3
+
+    invoke-virtual {p1, v3}, Landroid/graphics/Paint;->setAlpha(I)V
+
+    invoke-static {}, Lcwh;->a()Landroid/content/res/Resources;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
+
+    move-result-object p1
+
+    iget p1, p1, Landroid/util/DisplayMetrics;->density:F
+
+    const/high16 v3, 0x42400000    # 48.0f
+
+    mul-float/2addr p1, v3
+
+    div-float/2addr p1, v1
+
+    sub-float v1, v0, p1
+
+    sub-float v3, v2, p1
+
+    add-float v6, v0, p1
+
+    add-float/2addr p1, v2
+
+    iget-object v7, p0, Lfxm;->w:Landroid/graphics/RectF;
+
+    invoke-virtual {v7, v1, v3, v6, p1}, Landroid/graphics/RectF;->set(FFFF)V
+
+    iget-object p1, p0, Lfxm;->y:Lvsa;
+
+    invoke-interface {p1}, Lvsa;->getValue()Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Landroid/graphics/Bitmap;
+
+    const/4 v1, 0x0
+
+    invoke-virtual {p0}, Lfxm;->f()Landroid/graphics/Paint;
+
+    move-result-object v3
+
+    invoke-virtual {v5, p1, v1, v7, v3}, Landroid/graphics/Canvas;->drawBitmap(Landroid/graphics/Bitmap;Landroid/graphics/Rect;Landroid/graphics/RectF;Landroid/graphics/Paint;)V
+
+    goto :goto_0
+
+    :cond_2
+    move-object v5, p1
+
+    :goto_0
+    iget-object p1, p0, Lfxm;->r:Landroid/animation/ValueAnimator;
+
+    if-eqz p1, :cond_3
+
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->isRunning()Z
+
+    move-result p1
+
+    if-eq p1, v4, :cond_4
+
+    :cond_3
+    invoke-virtual {p0}, Lfxm;->g()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_9
+
+    :cond_4
+    iget p1, p0, Lfxm;->c:I
+
+    invoke-virtual {p0, p1}, Lfxm;->c(I)I
+
+    move-result p1
+
+    iget-object v1, p0, Lfxm;->d:Landroid/graphics/Paint;
+
+    invoke-virtual {v1, p1}, Landroid/graphics/Paint;->setAlpha(I)V
+
+    iget p1, p0, Lfxm;->n:F
+
+    invoke-virtual {v5, v0, v2, p1, v1}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
+
+    invoke-virtual {p0, v5, v0, v2}, Lfxm;->e(Landroid/graphics/Canvas;FF)V
+
+    invoke-virtual {p0}, Lfxm;->f()Landroid/graphics/Paint;
+
+    move-result-object p1
+
+    iget v1, p0, Lfxm;->e:I
+
+    invoke-virtual {p0, v1}, Lfxm;->c(I)I
+
+    move-result v1
+
+    invoke-virtual {p1, v1}, Landroid/graphics/Paint;->setAlpha(I)V
+
+    invoke-virtual {p0, v0, v2}, Lfxm;->b(FF)J
+
+    move-result-wide v0
+
+    const/16 p1, 0x20
+
+    shr-long v2, v0, p1
+
+    long-to-int p1, v2
+
+    invoke-static {p1}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    move-result p1
+
+    const-wide v2, 0xffffffffL
+
+    and-long/2addr v0, v2
+
+    long-to-int v0, v0
+
+    invoke-static {v0}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    move-result v0
+
+    iget-object v1, p0, Lfxm;->r:Landroid/animation/ValueAnimator;
+
+    if-eqz v1, :cond_5
+
+    invoke-virtual {v1}, Landroid/animation/ValueAnimator;->getAnimatedFraction()F
+
+    move-result v1
+
+    goto :goto_1
+
+    :cond_5
+    const/4 v1, 0x0
+
+    :goto_1
+    iget-object v2, p0, Lfxm;->r:Landroid/animation/ValueAnimator;
+
+    if-eqz v2, :cond_6
+
+    invoke-virtual {v2}, Landroid/animation/ValueAnimator;->isRunning()Z
+
+    move-result v2
+
+    if-ne v2, v4, :cond_6
+
+    invoke-virtual {p0}, Lfxm;->g()Z
+
+    move-result v2
+
+    if-nez v2, :cond_7
+
+    :cond_6
+    const/4 v4, 0x0
+
+    :cond_7
+    iget v2, p0, Lfxm;->t:F
+
+    if-eqz v4, :cond_8
+
+    mul-float/2addr v1, v2
+
+    goto :goto_2
+
+    :cond_8
+    const/high16 v3, 0x3f800000    # 1.0f
+
+    sub-float/2addr v3, v1
+
+    mul-float v1, v3, v2
+
+    :goto_2
+    invoke-virtual {p0}, Lfxm;->f()Landroid/graphics/Paint;
+
+    move-result-object p0
+
+    invoke-virtual {v5, p1, v0, v1, p0}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
+
+    return-void
+
+    :cond_9
+    invoke-virtual {p0}, Lfxm;->g()Z
+
+    move-result p1
+
+    if-nez p1, :cond_a
+
+    invoke-virtual {p0, v5, v0, v2}, Lfxm;->e(Landroid/graphics/Canvas;FF)V
+
+    :cond_a
+    return-void
+.end method
+
+.method public final e(Landroid/graphics/Canvas;FF)V
+    .locals 8
+
+    const/high16 v0, 0x43b40000    # 360.0f
+
+    iget v1, p0, Lfxm;->l:F
+
+    mul-float/2addr v1, v0
+
+    const/high16 v0, 0x42c80000    # 100.0f
+
+    div-float v5, v1, v0
+
+    iget v0, p0, Lfxm;->n:F
+
+    sub-float v1, p2, v0
+
+    sub-float v2, p3, v0
+
+    add-float/2addr p2, v0
+
+    add-float/2addr p3, v0
+
+    iget-object v3, p0, Lfxm;->w:Landroid/graphics/RectF;
+
+    invoke-virtual {v3, v1, v2, p2, p3}, Landroid/graphics/RectF;->set(FFFF)V
+
+    const/4 v6, 0x0
+
+    iget-object v7, p0, Lfxm;->h:Landroid/graphics/Paint;
+
+    const/high16 v4, -0x3d4c0000    # -90.0f
+
+    move-object v2, p1
+
+    invoke-virtual/range {v2 .. v7}, Landroid/graphics/Canvas;->drawArc(Landroid/graphics/RectF;FFZLandroid/graphics/Paint;)V
+
+    return-void
+.end method
+
+.method public final f()Landroid/graphics/Paint;
+    .locals 0
+
+    iget-object p0, p0, Lfxm;->g:Lvsa;
+
+    invoke-interface {p0}, Lvsa;->getValue()Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Landroid/graphics/Paint;
+
+    return-object p0
+.end method
+
+.method public final g()Z
+    .locals 2
+
+    sget-object v0, Lfxm;->A:[Ljqa;
+
+    const/4 v1, 0x0
+
+    aget-object v0, v0, v1
+
+    iget-object p0, p0, Lfxm;->k:Lube;
+
+    iget-object p0, p0, Lz54;->b:Ljava/lang/Object;
+
+    check-cast p0, Ljava/lang/Boolean;
+
+    invoke-virtual {p0}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public final h(Z)V
+    .locals 2
+
+    sget-object v0, Lfxm;->A:[Ljqa;
+
+    const/4 v1, 0x0
+
+    aget-object v0, v0, v1
+
+    invoke-static {p1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object p1
+
+    iget-object v1, p0, Lfxm;->k:Lube;
+
+    invoke-virtual {v1, p0, v0, p1}, Lz54;->w(Ljava/lang/Object;Ljqa;Ljava/lang/Object;)V
+
+    return-void
+.end method
+
+.method public final i(F)V
+    .locals 2
+
+    invoke-virtual {p0}, Landroid/view/View;->isAttachedToWindow()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    iget-boolean v0, p0, Lfxm;->o:Z
+
+    if-nez v0, :cond_0
+
+    invoke-virtual {p0}, Lfxm;->g()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    :cond_0
+    return-void
+
+    :cond_1
+    const/4 v0, 0x0
+
+    const/high16 v1, 0x42c80000    # 100.0f
+
+    invoke-static {p1, v0, v1}, Lcja;->s(FFF)F
+
+    move-result p1
+
+    iput p1, p0, Lfxm;->l:F
+
+    invoke-virtual {p0}, Landroid/view/View;->postInvalidateOnAnimation()V
+
+    return-void
+.end method
+
+.method public final j(FZ)V
+    .locals 4
+
+    iget-boolean v0, p0, Lfxm;->o:Z
+
+    if-eqz v0, :cond_0
+
+    return-void
+
+    :cond_0
+    invoke-virtual {p0}, Lfxm;->g()Z
+
+    move-result v0
+
+    const/4 v1, 0x0
+
+    if-eqz v0, :cond_1
+
+    invoke-virtual {p0, v1}, Lfxm;->h(Z)V
+
+    :cond_1
+    if-eqz p2, :cond_2
+
+    iget p2, p0, Lfxm;->l:F
+
+    const/4 v0, 0x0
+
+    const/high16 v2, 0x42c80000    # 100.0f
+
+    invoke-static {p1, v0, v2}, Lcja;->s(FFF)F
+
+    move-result p1
+
+    const/4 v0, 0x2
+
+    new-array v0, v0, [F
+
+    aput p2, v0, v1
+
+    const/4 p2, 0x1
+
+    aput p1, v0, p2
+
+    invoke-static {v0}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
+
+    move-result-object p1
+
+    const-wide/16 v2, 0x64
+
+    invoke-virtual {p1, v2, v3}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
+
+    new-instance p2, Ldxm;
+
+    invoke-direct {p2, p0, v1}, Ldxm;-><init>(Lfxm;B)V
+
+    invoke-virtual {p1, p2}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
+
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->start()V
+
+    iput-object p1, p0, Lfxm;->m:Landroid/animation/ValueAnimator;
+
+    return-void
+
+    :cond_2
+    invoke-virtual {p0, p1}, Lfxm;->i(F)V
+
+    return-void
+.end method
+
+.method public final k(FF)V
+    .locals 4
+
+    float-to-double v0, p2
+
+    float-to-double v2, p1
+
+    invoke-static {v0, v1, v2, v3}, Ljava/lang/Math;->atan2(DD)D
+
+    move-result-wide v0
+
+    invoke-static {v0, v1}, Ljava/lang/Math;->toDegrees(D)D
+
+    move-result-wide v0
+
+    double-to-float v0, v0
+
+    const/high16 v1, 0x42b40000    # 90.0f
+
+    add-float/2addr v0, v1
+
+    const/high16 v1, 0x43b40000    # 360.0f
+
+    add-float/2addr v0, v1
+
+    rem-float/2addr v0, v1
+
+    div-float/2addr v0, v1
+
+    const/high16 v1, 0x42c80000    # 100.0f
+
+    mul-float/2addr v0, v1
+
+    iput v0, p0, Lfxm;->l:F
+
+    invoke-virtual {p0}, Landroid/view/View;->postInvalidateOnAnimation()V
+
+    iget-object v0, p0, Lfxm;->q:Ljava/lang/Float;
+
+    if-eqz v0, :cond_0
+
+    invoke-static {p1}, Ljava/lang/Math;->signum(F)F
+
+    move-result v1
+
+    invoke-virtual {v0}, Ljava/lang/Float;->floatValue()F
+
+    move-result v0
+
+    invoke-static {v0}, Ljava/lang/Math;->signum(F)F
+
+    move-result v0
+
+    cmpg-float v0, v1, v0
+
+    if-eqz v0, :cond_0
+
+    const/4 v0, 0x0
+
+    cmpg-float p2, p2, v0
+
+    if-gez p2, :cond_0
+
+    sget-object p2, Log9;->b:Log9;
+
+    invoke-static {p0, p2}, Lizb;->v(Landroid/view/View;Lpg9;)V
+
+    :cond_0
+    invoke-static {p1}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lfxm;->q:Ljava/lang/Float;
+
+    return-void
+.end method
+
+.method public final onSizeChanged(IIII)V
+    .locals 0
+
+    invoke-super {p0, p1, p2, p3, p4}, Landroid/view/View;->onSizeChanged(IIII)V
+
+    invoke-virtual {p0}, Lfxm;->d()F
+
+    move-result p1
+
+    iput p1, p0, Lfxm;->n:F
+
+    return-void
+.end method
+
+.method public final onThemeChanged(Lmle;)V
+    .locals 3
+
+    const v0, 0x52ffffff
+
+    iget-object v1, p0, Lfxm;->d:Landroid/graphics/Paint;
+
+    invoke-virtual {v1, v0}, Landroid/graphics/Paint;->setColor(I)V
+
+    invoke-virtual {v1}, Landroid/graphics/Paint;->getAlpha()I
+
+    move-result v0
+
+    iput v0, p0, Lfxm;->c:I
+
+    new-instance v0, Landroid/graphics/PorterDuffColorFilter;
+
+    sget-object v1, Landroid/graphics/PorterDuff$Mode;->SRC_IN:Landroid/graphics/PorterDuff$Mode;
+
+    const/4 v2, -0x1
+
+    invoke-direct {v0, v2, v1}, Landroid/graphics/PorterDuffColorFilter;-><init>(ILandroid/graphics/PorterDuff$Mode;)V
+
+    iput-object v0, p0, Lfxm;->f:Landroid/graphics/PorterDuffColorFilter;
+
+    invoke-virtual {p0}, Lfxm;->f()Landroid/graphics/Paint;
+
+    move-result-object v0
+
+    invoke-virtual {v0, v2}, Landroid/graphics/Paint;->setColor(I)V
+
+    invoke-virtual {p0}, Lfxm;->f()Landroid/graphics/Paint;
+
+    move-result-object v0
+
+    iget-object v1, p0, Lfxm;->f:Landroid/graphics/PorterDuffColorFilter;
+
+    if-nez v1, :cond_0
+
+    const/4 v1, 0x0
+
+    :cond_0
+    invoke-virtual {v0, v1}, Landroid/graphics/Paint;->setColorFilter(Landroid/graphics/ColorFilter;)Landroid/graphics/ColorFilter;
+
+    invoke-virtual {p0}, Lfxm;->f()Landroid/graphics/Paint;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroid/graphics/Paint;->getAlpha()I
+
+    move-result v0
+
+    iput v0, p0, Lfxm;->e:I
+
+    iget-object v0, p0, Lfxm;->h:Landroid/graphics/Paint;
+
+    const v1, -0x47000001
+
+    invoke-virtual {v0, v1}, Landroid/graphics/Paint;->setColor(I)V
+
+    invoke-interface {p1}, Lmle;->b()Lvke;
+
+    move-result-object p1
+
+    iget p1, p1, Lvke;->f:I
+
+    iget-object v0, p0, Lfxm;->j:Landroid/graphics/Paint;
+
+    invoke-virtual {v0, p1}, Landroid/graphics/Paint;->setColor(I)V
+
+    invoke-virtual {v0}, Landroid/graphics/Paint;->getAlpha()I
+
+    move-result p1
+
+    iput p1, p0, Lfxm;->i:I
+
+    return-void
+.end method
+
+.method public final onTouchEvent(Landroid/view/MotionEvent;)Z
+    .locals 9
+
+    iget-boolean v0, p0, Lfxm;->b:Z
+
+    const/4 v1, 0x0
+
+    if-nez v0, :cond_0
+
+    return v1
+
+    :cond_0
+    iget-boolean v0, p0, Lfxm;->o:Z
+
+    const/high16 v2, 0x40000000    # 2.0f
+
+    const/4 v8, 0x1
+
+    if-eqz v0, :cond_2
+
+    invoke-virtual {p1}, Landroid/view/MotionEvent;->getAction()I
+
+    move-result v0
+
+    if-ne v0, v8, :cond_2
+
+    invoke-virtual {p1}, Landroid/view/MotionEvent;->getX()F
+
+    move-result v0
+
+    invoke-virtual {p0}, Landroid/view/View;->getWidth()I
+
+    move-result v3
+
+    int-to-float v3, v3
+
+    div-float/2addr v3, v2
+
+    sub-float/2addr v0, v3
+
+    invoke-virtual {p1}, Landroid/view/MotionEvent;->getY()F
+
+    move-result p1
+
+    invoke-virtual {p0}, Landroid/view/View;->getHeight()I
+
+    move-result v3
+
+    int-to-float v3, v3
+
+    div-float/2addr v3, v2
+
+    sub-float/2addr p1, v3
+
+    invoke-virtual {p0, v0, p1}, Lfxm;->k(FF)V
+
+    iget-object p1, p0, Lfxm;->a:Lzxm;
+
+    if-eqz p1, :cond_1
+
+    invoke-virtual {p1}, Lzxm;->U()Lfxm;
+
+    move-result-object v0
+
+    iget-boolean v0, v0, Lfxm;->o:Z
+
+    if-nez v0, :cond_1
+
+    invoke-virtual {p1}, Lzxm;->e0()Lawm;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_1
+
+    iget-object p1, p1, Lzxm;->a:Lwu7;
+
+    new-instance v2, Lfmc;
+
+    iget-wide v3, v0, Lawm;->a:J
+
+    invoke-direct {v2, v3, v4, v0}, Lfmc;-><init>(JLawm;)V
+
+    invoke-virtual {p1, v2}, Lwu7;->b(Ljava/lang/Object;)Ljava/lang/Object;
+
+    :cond_1
+    iput-boolean v1, p0, Lfxm;->o:Z
+
+    const/4 p1, 0x0
+
+    iput-object p1, p0, Lfxm;->q:Ljava/lang/Float;
+
+    invoke-virtual {p0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+
+    move-result-object p1
+
+    invoke-interface {p1, v1}, Landroid/view/ViewParent;->requestDisallowInterceptTouchEvent(Z)V
+
+    invoke-virtual {p0, v1}, Lfxm;->a(Z)V
+
+    return v8
+
+    :cond_2
+    iget-boolean v0, p0, Lfxm;->o:Z
+
+    if-eqz v0, :cond_4
+
+    invoke-virtual {p1}, Landroid/view/MotionEvent;->getAction()I
+
+    move-result v0
+
+    const/4 v1, 0x2
+
+    if-ne v0, v1, :cond_4
+
+    iput-boolean v8, p0, Lfxm;->p:Z
+
+    invoke-virtual {p1}, Landroid/view/MotionEvent;->getX()F
+
+    move-result v0
+
+    invoke-virtual {p0}, Landroid/view/View;->getWidth()I
+
+    move-result v1
+
+    int-to-float v1, v1
+
+    div-float/2addr v1, v2
+
+    sub-float/2addr v0, v1
+
+    invoke-virtual {p1}, Landroid/view/MotionEvent;->getY()F
+
+    move-result p1
+
+    invoke-virtual {p0}, Landroid/view/View;->getHeight()I
+
+    move-result v1
+
+    int-to-float v1, v1
+
+    div-float/2addr v1, v2
+
+    sub-float/2addr p1, v1
+
+    invoke-virtual {p0, v0, p1}, Lfxm;->k(FF)V
+
+    iget-object p1, p0, Lfxm;->a:Lzxm;
+
+    if-eqz p1, :cond_3
+
+    iget v7, p0, Lfxm;->l:F
+
+    invoke-virtual {p1}, Lzxm;->e0()Lawm;
+
+    move-result-object v6
+
+    if-eqz v6, :cond_3
+
+    iget-object p0, p1, Lzxm;->a:Lwu7;
+
+    new-instance v3, Lgmc;
+
+    iget-wide v4, v6, Lawm;->a:J
+
+    invoke-direct/range {v3 .. v8}, Lgmc;-><init>(JLawm;FZ)V
+
+    invoke-virtual {p0, v3}, Lwu7;->b(Ljava/lang/Object;)Ljava/lang/Object;
+
+    :cond_3
+    return v8
+
+    :cond_4
+    iget-object p0, p0, Lfxm;->z:Landroid/view/GestureDetector;
+
+    invoke-virtual {p0, p1}, Landroid/view/GestureDetector;->onTouchEvent(Landroid/view/MotionEvent;)Z
+
+    move-result p0
+
+    return p0
+.end method

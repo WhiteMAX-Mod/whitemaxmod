@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="24.0dip" android:width="24.0dip" android:viewportWidth="256.0" android:viewportHeight="256.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <group android:name="mark" android:translateX="128.0" android:translateY="109.333">
+        <clip-path android:name="barMask" android:pathData="M-999-999H999V999H-999ZM-10.67-29.33V29.33a10.67 10.67 0 0 0 21.34 0V-29.33a10.67 10.67 0 0 0-21.34 0Z" />
+        <group android:name="dot" android:translateY="66.667">
+            <clip-path android:name="dotMask" android:pathData="M-999-999V999H999V-999ZM-13.33 0a13.33 13.33 0 1 1 26.66 0a13.33 13.33 0 1 1-26.66 0Z" />
+            <group android:name="dotInv" android:translateY="-66.667">
+                <group android:name="bg" android:translateY="18.667">
+                    <path android:fillColor="#ff000000" android:pathData="M-75.4 75.4c8.9 9 19 17.6 25.4 23 4.5 3.8 9.9 6 15.7 6.5 8.4.8 21.6 1.8 34.3 1.8 12.7 0 25.9-1 34.3-1.8 5.8-.5 11.2-2.7 15.6-6.4 6.5-5.5 16.6-14.1 25.5-23.1 9-8.9 17.6-19 23.1-25.4 3.7-4.5 5.9-9.9 6.4-15.7.8-8.4 1.8-21.6 1.8-34.3 0-12.7-1-25.9-1.8-34.3-.5-5.8-2.7-11.2-6.4-15.7-5.5-6.4-14.1-16.5-23.1-25.4-8.9-9-19-17.6-25.4-23.1-4.5-3.7-9.9-5.9-15.7-6.4-8.4-.8-21.6-1.8-34.3-1.8-12.7 0-25.9 1-34.3 1.8-5.8.5-11.2 2.7-15.7 6.5-6.4 5.4-16.5 14-25.4 23-9 8.9-17.6 19-23 25.4-3.8 4.5-6 9.9-6.5 15.7-.8 8.4-1.8 21.6-1.8 34.3 0 12.7 1 25.9 1.8 34.3.5 5.8 2.7 11.2 6.5 15.7 5.4 6.4 14 16.5 23 25.4z" />
+                </group>
+            </group>
+        </group>
+    </group>
+</vector>

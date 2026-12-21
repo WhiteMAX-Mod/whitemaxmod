@@ -1,0 +1,356 @@
+.class public final Luvd;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# instance fields
+.field public final a:Ljava/util/Map;
+
+.field public final b:Laxd;
+
+.field public final c:I
+
+.field public final d:I
+
+.field public final e:Ljava/lang/String;
+
+.field public final f:Z
+
+.field public final g:Ljava/lang/String;
+
+.field public final h:Lped;
+
+.field public final i:Ljava/util/List;
+
+
+# direct methods
+.method public constructor <init>(Ljava/util/Map;Laxd;IILjava/lang/String;ZLjava/lang/String;Lped;Ljava/util/List;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Luvd;->a:Ljava/util/Map;
+
+    iput-object p2, p0, Luvd;->b:Laxd;
+
+    iput p3, p0, Luvd;->c:I
+
+    iput p4, p0, Luvd;->d:I
+
+    iput-object p5, p0, Luvd;->e:Ljava/lang/String;
+
+    iput-boolean p6, p0, Luvd;->f:Z
+
+    iput-object p7, p0, Luvd;->g:Ljava/lang/String;
+
+    iput-object p8, p0, Luvd;->h:Lped;
+
+    iput-object p9, p0, Luvd;->i:Ljava/util/List;
+
+    return-void
+.end method
+
+.method public static a(Luvd;Ljava/util/Map;Ljava/util/ArrayList;I)Luvd;
+    .locals 10
+
+    iget-object v2, p0, Luvd;->b:Laxd;
+
+    and-int/lit8 v0, p3, 0x4
+
+    if-eqz v0, :cond_0
+
+    iget v0, p0, Luvd;->c:I
+
+    :goto_0
+    move v3, v0
+
+    goto :goto_1
+
+    :cond_0
+    const/4 v0, 0x0
+
+    goto :goto_0
+
+    :goto_1
+    iget v4, p0, Luvd;->d:I
+
+    iget-object v5, p0, Luvd;->e:Ljava/lang/String;
+
+    iget-boolean v6, p0, Luvd;->f:Z
+
+    iget-object v7, p0, Luvd;->g:Ljava/lang/String;
+
+    iget-object v8, p0, Luvd;->h:Lped;
+
+    and-int/lit16 p3, p3, 0x100
+
+    if-eqz p3, :cond_1
+
+    iget-object p2, p0, Luvd;->i:Ljava/util/List;
+
+    :cond_1
+    move-object v9, p2
+
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    new-instance v0, Luvd;
+
+    move-object v1, p1
+
+    invoke-direct/range {v0 .. v9}, Luvd;-><init>(Ljava/util/Map;Laxd;IILjava/lang/String;ZLjava/lang/String;Lped;Ljava/util/List;)V
+
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 3
+
+    if-eq p0, p1, :cond_2
+
+    instance-of v0, p1, Luvd;
+
+    const/4 v1, 0x0
+
+    if-eqz v0, :cond_1
+
+    check-cast p1, Luvd;
+
+    iget-object v0, p0, Luvd;->a:Ljava/util/Map;
+
+    iget-object v2, p1, Luvd;->a:Ljava/util/Map;
+
+    invoke-static {v0, v2}, Luhd;->h(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    iget-object v0, p0, Luvd;->b:Laxd;
+
+    iget-object v2, p1, Luvd;->b:Laxd;
+
+    if-eq v0, v2, :cond_0
+
+    return v1
+
+    :cond_0
+    iget v0, p0, Luvd;->c:I
+
+    iget v2, p1, Luvd;->c:I
+
+    if-ne v0, v2, :cond_1
+
+    iget v0, p0, Luvd;->d:I
+
+    iget v2, p1, Luvd;->d:I
+
+    if-ne v0, v2, :cond_1
+
+    iget-object v0, p0, Luvd;->e:Ljava/lang/String;
+
+    iget-object v2, p1, Luvd;->e:Ljava/lang/String;
+
+    invoke-virtual {v0, v2}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    iget-boolean v0, p0, Luvd;->f:Z
+
+    iget-boolean v2, p1, Luvd;->f:Z
+
+    if-ne v0, v2, :cond_1
+
+    iget-object v0, p0, Luvd;->g:Ljava/lang/String;
+
+    iget-object v2, p1, Luvd;->g:Ljava/lang/String;
+
+    invoke-virtual {v0, v2}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    iget-object v0, p0, Luvd;->h:Lped;
+
+    iget-object v2, p1, Luvd;->h:Lped;
+
+    invoke-static {v0, v2}, Luhd;->h(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    iget-object p0, p0, Luvd;->i:Ljava/util/List;
+
+    iget-object p1, p1, Luvd;->i:Ljava/util/List;
+
+    invoke-static {p0, p1}, Luhd;->h(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result p0
+
+    if-nez p0, :cond_2
+
+    :cond_1
+    return v1
+
+    :cond_2
+    const/4 p0, 0x1
+
+    return p0
+.end method
+
+.method public final hashCode()I
+    .locals 3
+
+    iget-object v0, p0, Luvd;->a:Ljava/util/Map;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->hashCode()I
+
+    move-result v0
+
+    const/16 v1, 0x1f
+
+    mul-int/2addr v0, v1
+
+    iget-object v2, p0, Luvd;->b:Laxd;
+
+    invoke-virtual {v2}, Ljava/lang/Object;->hashCode()I
+
+    move-result v2
+
+    add-int/2addr v2, v0
+
+    mul-int/2addr v2, v1
+
+    iget v0, p0, Luvd;->c:I
+
+    invoke-static {v0, v2, v1}, Lhlh;->f(III)I
+
+    move-result v0
+
+    iget v2, p0, Luvd;->d:I
+
+    invoke-static {v2, v0, v1}, Lhlh;->f(III)I
+
+    move-result v0
+
+    iget-object v2, p0, Luvd;->e:Ljava/lang/String;
+
+    invoke-static {v0, v2, v1}, Lip5;->d(ILjava/lang/String;I)I
+
+    move-result v0
+
+    iget-boolean v2, p0, Luvd;->f:Z
+
+    invoke-static {v0, v1, v2}, Lhlh;->g(IIZ)I
+
+    move-result v0
+
+    iget-object v2, p0, Luvd;->g:Ljava/lang/String;
+
+    invoke-static {v0, v2, v1}, Lip5;->d(ILjava/lang/String;I)I
+
+    move-result v0
+
+    iget-object v2, p0, Luvd;->h:Lped;
+
+    invoke-virtual {v2}, Lped;->hashCode()I
+
+    move-result v2
+
+    add-int/2addr v2, v0
+
+    mul-int/2addr v2, v1
+
+    iget-object p0, p0, Luvd;->i:Ljava/util/List;
+
+    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
+
+    move-result p0
+
+    add-int/2addr p0, v2
+
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 5
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "NotificationData(notificationsMap="
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object v1, p0, Luvd;->a:Ljava/util/Map;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v1, ", notificationSettings="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v1, p0, Luvd;->b:Laxd;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v1, ", totalUnreadMessagesCount="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v1, ", notificationId="
+
+    const-string v2, ", groupSummaryKey="
+
+    iget v3, p0, Luvd;->c:I
+
+    iget v4, p0, Luvd;->d:I
+
+    invoke-static {v3, v4, v1, v2, v0}, Lo36;->w(IILjava/lang/String;Ljava/lang/String;Ljava/lang/StringBuilder;)V
+
+    iget-object v1, p0, Luvd;->e:Ljava/lang/String;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v1, ", checkCount="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-boolean v1, p0, Luvd;->f:Z
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string v1, ", tag="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v1, p0, Luvd;->g:Ljava/lang/String;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v1, ", urlMap="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v1, p0, Luvd;->h:Lped;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v1, ", droppedMessages="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v1, ")"
+
+    iget-object p0, p0, Luvd;->i:Ljava/util/List;
+
+    invoke-static {v1, v0, p0}, Lqt0;->n(Ljava/lang/String;Ljava/lang/StringBuilder;Ljava/util/List;)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method

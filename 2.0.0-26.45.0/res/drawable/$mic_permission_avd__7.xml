@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set
+  xmlns:a="http://schemas.android.com/apk/res/android" xmlns:b="http://schemas.android.com/aapt">
+    <objectAnimator a:interpolator="@drawable/$mic_permission_avd__8" a:duration="500" a:pathData="M1,1L1.16,1.16" a:propertyXName="scaleX" a:propertyYName="scaleY" />
+    <objectAnimator a:interpolator="@drawable/$mic_permission_avd__9" a:duration="983" a:startOffset="500" a:pathData="M1.16,1.16L1,1" a:propertyXName="scaleX" a:propertyYName="scaleY" />
+</set>

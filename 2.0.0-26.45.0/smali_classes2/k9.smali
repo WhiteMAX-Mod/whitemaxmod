@@ -1,0 +1,130 @@
+.class public final Lk9;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# instance fields
+.field public final a:Lu3k;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const-wide/16 v0, 0x0
+
+    invoke-static {v0, v1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    move-result-object v0
+
+    invoke-static {v0}, Lr1i;->c(Ljava/lang/Object;)Lu3k;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lk9;->a:Lu3k;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(J)Z
+    .locals 2
+
+    iget-object p0, p0, Lk9;->a:Lu3k;
+
+    invoke-virtual {p0}, Lu3k;->getValue()Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Ljava/lang/Number;
+
+    invoke-virtual {p0}, Ljava/lang/Number;->longValue()J
+
+    move-result-wide v0
+
+    cmp-long p0, v0, p1
+
+    if-nez p0, :cond_0
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public final b(JZ)V
+    .locals 5
+
+    const-class v0, Lk9;
+
+    invoke-virtual {v0}, Ljava/lang/Class;->getName()Ljava/lang/String;
+
+    move-result-object v0
+
+    sget-object v1, Lr1i;->e:Lqee;
+
+    if-eqz v1, :cond_0
+
+    sget-object v2, Lk8b;->e:Lk8b;
+
+    invoke-virtual {v1, v2}, Lqee;->c(Lk8b;)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_0
+
+    const-string v3, "update: #"
+
+    const-string v4, ",isActive="
+
+    invoke-static {p1, p2, v3, v4, p3}, Lme7;->i(JLjava/lang/String;Ljava/lang/String;Z)Ljava/lang/String;
+
+    move-result-object v3
+
+    const/4 v4, 0x0
+
+    invoke-virtual {v1, v2, v0, v3, v4}, Lqee;->d(Lk8b;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    :cond_0
+    iget-object p0, p0, Lk9;->a:Lu3k;
+
+    :cond_1
+    invoke-virtual {p0}, Lu3k;->getValue()Ljava/lang/Object;
+
+    move-result-object v0
+
+    move-object v1, v0
+
+    check-cast v1, Ljava/lang/Number;
+
+    invoke-virtual {v1}, Ljava/lang/Number;->longValue()J
+
+    if-eqz p3, :cond_2
+
+    move-wide v1, p1
+
+    goto :goto_0
+
+    :cond_2
+    const-wide/16 v1, 0x0
+
+    :goto_0
+    invoke-static {v1, v2}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    move-result-object v1
+
+    invoke-virtual {p0, v0, v1}, Lu3k;->g(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    return-void
+.end method

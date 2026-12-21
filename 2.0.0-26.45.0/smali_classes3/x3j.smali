@@ -1,0 +1,276 @@
+.class public final Lx3j;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# instance fields
+.field public final a:La4j;
+
+.field public final b:Ljava/lang/String;
+
+.field public final c:Z
+
+.field public final d:I
+
+.field public final e:Ljava/util/List;
+
+.field public final f:Lod2;
+
+.field public final g:Ljava/lang/Long;
+
+
+# direct methods
+.method public constructor <init>(ILod2;La4j;Ljava/lang/Long;Ljava/lang/String;Ljava/util/List;Z)V
+    .locals 0
+
+    invoke-virtual {p5}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p3, p0, Lx3j;->a:La4j;
+
+    iput-object p5, p0, Lx3j;->b:Ljava/lang/String;
+
+    iput-boolean p7, p0, Lx3j;->c:Z
+
+    iput p1, p0, Lx3j;->d:I
+
+    iput-object p6, p0, Lx3j;->e:Ljava/util/List;
+
+    iput-object p2, p0, Lx3j;->f:Lod2;
+
+    iput-object p4, p0, Lx3j;->g:Ljava/lang/Long;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 2
+
+    if-eq p0, p1, :cond_1
+
+    instance-of v0, p1, Lx3j;
+
+    if-eqz v0, :cond_0
+
+    check-cast p1, Lx3j;
+
+    iget-object v0, p0, Lx3j;->a:La4j;
+
+    iget-object v1, p1, Lx3j;->a:La4j;
+
+    invoke-virtual {v0, v1}, La4j;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    iget-object v0, p0, Lx3j;->b:Ljava/lang/String;
+
+    iget-object v1, p1, Lx3j;->b:Ljava/lang/String;
+
+    invoke-static {v0, v1}, Luhd;->h(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    iget-boolean v0, p0, Lx3j;->c:Z
+
+    iget-boolean v1, p1, Lx3j;->c:Z
+
+    if-ne v0, v1, :cond_0
+
+    iget v0, p0, Lx3j;->d:I
+
+    iget v1, p1, Lx3j;->d:I
+
+    if-ne v0, v1, :cond_0
+
+    iget-object v0, p0, Lx3j;->e:Ljava/util/List;
+
+    iget-object v1, p1, Lx3j;->e:Ljava/util/List;
+
+    invoke-virtual {v0, v1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    iget-object v0, p0, Lx3j;->f:Lod2;
+
+    iget-object v1, p1, Lx3j;->f:Lod2;
+
+    invoke-static {v0, v1}, Luhd;->h(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    iget-object p0, p0, Lx3j;->g:Ljava/lang/Long;
+
+    iget-object p1, p1, Lx3j;->g:Ljava/lang/Long;
+
+    invoke-static {p0, p1}, Luhd;->h(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result p0
+
+    if-nez p0, :cond_1
+
+    :cond_0
+    const/4 p0, 0x0
+
+    return p0
+
+    :cond_1
+    const/4 p0, 0x1
+
+    return p0
+.end method
+
+.method public final hashCode()I
+    .locals 4
+
+    iget-object v0, p0, Lx3j;->a:La4j;
+
+    iget v0, v0, La4j;->a:I
+
+    invoke-static {v0}, Ljava/lang/Integer;->hashCode(I)I
+
+    move-result v0
+
+    const/16 v1, 0x1f
+
+    mul-int/2addr v0, v1
+
+    iget-object v2, p0, Lx3j;->b:Ljava/lang/String;
+
+    invoke-static {v0, v2}, Lrbp;->a(ILjava/lang/String;)I
+
+    move-result v0
+
+    iget-boolean v2, p0, Lx3j;->c:Z
+
+    invoke-static {v0, v2}, Lpbp;->a(IZ)I
+
+    move-result v0
+
+    iget v2, p0, Lx3j;->d:I
+
+    invoke-static {v2, v0}, Lzap;->a(II)I
+
+    move-result v0
+
+    iget-object v2, p0, Lx3j;->e:Ljava/util/List;
+
+    invoke-static {v0, v1, v2}, Lqt0;->c(IILjava/util/List;)I
+
+    move-result v0
+
+    const/4 v2, 0x0
+
+    iget-object v3, p0, Lx3j;->f:Lod2;
+
+    if-nez v3, :cond_0
+
+    move v3, v2
+
+    goto :goto_0
+
+    :cond_0
+    invoke-virtual {v3}, Lod2;->hashCode()I
+
+    move-result v3
+
+    :goto_0
+    add-int/2addr v0, v3
+
+    mul-int/2addr v0, v1
+
+    iget-object p0, p0, Lx3j;->g:Ljava/lang/Long;
+
+    if-eqz p0, :cond_1
+
+    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
+
+    move-result v2
+
+    :cond_1
+    add-int/2addr v0, v2
+
+    return v0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "SessionRoom(id="
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object v1, p0, Lx3j;->a:La4j;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v1, ", name="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v1, p0, Lx3j;->b:Ljava/lang/String;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v1, ", isActive="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-boolean v1, p0, Lx3j;->c:Z
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string v1, ", participantCount="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v1, p0, Lx3j;->d:I
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v1, ", participantIds="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v1, p0, Lx3j;->e:Ljava/util/List;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v1, ", pinnedParticipantId="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v1, p0, Lx3j;->f:Lod2;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v1, ", timeoutMs="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object p0, p0, Lx3j;->g:Ljava/lang/Long;
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string p0, ")"
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method

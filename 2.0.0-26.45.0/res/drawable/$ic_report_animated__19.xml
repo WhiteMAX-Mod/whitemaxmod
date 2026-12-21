@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <objectAnimator android:interpolator="@android:anim/linear_interpolator" android:duration="50" android:startOffset="67" android:valueFrom="M-999-999V999H999V-999ZM-13.33 0a13.33 13.33 0 1 1 26.66 0a13.33 13.33 0 1 1-26.66 0Z" android:valueTo="M-999-999V999H999V-999ZM-10.664 0a10.664 10.664 0 1 1 21.328 0a10.664 10.664 0 1 1-21.328 0Z" android:valueType="pathType" android:propertyName="pathData" />
+    <objectAnimator android:interpolator="@android:anim/linear_interpolator" android:duration="167" android:startOffset="417" android:valueFrom="M-999-999V999H999V-999ZM-10.664 0a10.664 10.664 0 1 1 21.328 0a10.664 10.664 0 1 1-21.328 0Z" android:valueTo="M-999-999V999H999V-999ZM-13.33 0a13.33 13.33 0 1 1 26.66 0a13.33 13.33 0 1 1-26.66 0Z" android:valueType="pathType" android:propertyName="pathData" />
+</set>

@@ -1,0 +1,718 @@
+.class public abstract Lsz7;
+.super Lj4;
+.source "SourceFile"
+
+
+# static fields
+.field public static final n:Landroid/graphics/Rect;
+
+
+# instance fields
+.field public final d:Landroid/graphics/Rect;
+
+.field public final e:Landroid/graphics/Rect;
+
+.field public final f:Landroid/graphics/Rect;
+
+.field public final g:[I
+
+.field public final h:Landroid/view/accessibility/AccessibilityManager;
+
+.field public final i:Landroid/view/View;
+
+.field public j:Lrz7;
+
+.field public k:I
+
+.field public l:I
+
+.field public m:I
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 3
+
+    new-instance v0, Landroid/graphics/Rect;
+
+    const v1, 0x7fffffff
+
+    const/high16 v2, -0x80000000
+
+    invoke-direct {v0, v1, v1, v2, v2}, Landroid/graphics/Rect;-><init>(IIII)V
+
+    sput-object v0, Lsz7;->n:Landroid/graphics/Rect;
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/view/View;)V
+    .locals 2
+
+    invoke-direct {p0}, Lj4;-><init>()V
+
+    new-instance v0, Landroid/graphics/Rect;
+
+    invoke-direct {v0}, Landroid/graphics/Rect;-><init>()V
+
+    iput-object v0, p0, Lsz7;->d:Landroid/graphics/Rect;
+
+    new-instance v0, Landroid/graphics/Rect;
+
+    invoke-direct {v0}, Landroid/graphics/Rect;-><init>()V
+
+    iput-object v0, p0, Lsz7;->e:Landroid/graphics/Rect;
+
+    new-instance v0, Landroid/graphics/Rect;
+
+    invoke-direct {v0}, Landroid/graphics/Rect;-><init>()V
+
+    iput-object v0, p0, Lsz7;->f:Landroid/graphics/Rect;
+
+    const/4 v0, 0x2
+
+    new-array v0, v0, [I
+
+    iput-object v0, p0, Lsz7;->g:[I
+
+    const/high16 v0, -0x80000000
+
+    iput v0, p0, Lsz7;->k:I
+
+    iput v0, p0, Lsz7;->l:I
+
+    iput v0, p0, Lsz7;->m:I
+
+    iput-object p1, p0, Lsz7;->i:Landroid/view/View;
+
+    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object v0
+
+    const-string v1, "accessibility"
+
+    invoke-virtual {v0, v1}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Landroid/view/accessibility/AccessibilityManager;
+
+    iput-object v0, p0, Lsz7;->h:Landroid/view/accessibility/AccessibilityManager;
+
+    const/4 p0, 0x1
+
+    invoke-virtual {p1, p0}, Landroid/view/View;->setFocusable(Z)V
+
+    sget-object v0, Ll6n;->a:Ljava/util/WeakHashMap;
+
+    invoke-virtual {p1}, Landroid/view/View;->getImportantForAccessibility()I
+
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    invoke-virtual {p1, p0}, Landroid/view/View;->setImportantForAccessibility(I)V
+
+    :cond_0
+    return-void
+.end method
+
+
+# virtual methods
+.method public final b(Landroid/view/View;)Lrnb;
+    .locals 0
+
+    iget-object p1, p0, Lsz7;->j:Lrz7;
+
+    if-nez p1, :cond_0
+
+    new-instance p1, Lrz7;
+
+    invoke-direct {p1, p0}, Lrz7;-><init>(Lsz7;)V
+
+    iput-object p1, p0, Lsz7;->j:Lrz7;
+
+    :cond_0
+    return-object p1
+.end method
+
+.method public final d(Landroid/view/View;Lx4;)V
+    .locals 2
+
+    iget-object v0, p0, Lj4;->a:Landroid/view/View$AccessibilityDelegate;
+
+    iget-object v1, p2, Lx4;->a:Landroid/view/accessibility/AccessibilityNodeInfo;
+
+    invoke-virtual {v0, p1, v1}, Landroid/view/View$AccessibilityDelegate;->onInitializeAccessibilityNodeInfo(Landroid/view/View;Landroid/view/accessibility/AccessibilityNodeInfo;)V
+
+    invoke-virtual {p0, p2}, Lsz7;->o(Lx4;)V
+
+    return-void
+.end method
+
+.method public final j(II)Landroid/view/accessibility/AccessibilityEvent;
+    .locals 3
+
+    const/4 v0, -0x1
+
+    iget-object v1, p0, Lsz7;->i:Landroid/view/View;
+
+    if-eq p1, v0, :cond_1
+
+    invoke-static {p2}, Landroid/view/accessibility/AccessibilityEvent;->obtain(I)Landroid/view/accessibility/AccessibilityEvent;
+
+    move-result-object p2
+
+    invoke-virtual {p0, p1}, Lsz7;->m(I)Lx4;
+
+    move-result-object p0
+
+    invoke-virtual {p2}, Landroid/view/accessibility/AccessibilityRecord;->getText()Ljava/util/List;
+
+    move-result-object v0
+
+    invoke-virtual {p0}, Lx4;->g()Ljava/lang/CharSequence;
+
+    move-result-object v2
+
+    invoke-interface {v0, v2}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    iget-object p0, p0, Lx4;->a:Landroid/view/accessibility/AccessibilityNodeInfo;
+
+    invoke-virtual {p0}, Landroid/view/accessibility/AccessibilityNodeInfo;->getContentDescription()Ljava/lang/CharSequence;
+
+    move-result-object v0
+
+    invoke-virtual {p2, v0}, Landroid/view/accessibility/AccessibilityRecord;->setContentDescription(Ljava/lang/CharSequence;)V
+
+    invoke-virtual {p0}, Landroid/view/accessibility/AccessibilityNodeInfo;->isScrollable()Z
+
+    move-result v0
+
+    invoke-virtual {p2, v0}, Landroid/view/accessibility/AccessibilityRecord;->setScrollable(Z)V
+
+    invoke-virtual {p0}, Landroid/view/accessibility/AccessibilityNodeInfo;->isPassword()Z
+
+    move-result v0
+
+    invoke-virtual {p2, v0}, Landroid/view/accessibility/AccessibilityRecord;->setPassword(Z)V
+
+    invoke-virtual {p0}, Landroid/view/accessibility/AccessibilityNodeInfo;->isEnabled()Z
+
+    move-result v0
+
+    invoke-virtual {p2, v0}, Landroid/view/accessibility/AccessibilityRecord;->setEnabled(Z)V
+
+    invoke-virtual {p0}, Landroid/view/accessibility/AccessibilityNodeInfo;->isChecked()Z
+
+    move-result v0
+
+    invoke-virtual {p2, v0}, Landroid/view/accessibility/AccessibilityRecord;->setChecked(Z)V
+
+    invoke-virtual {p2}, Landroid/view/accessibility/AccessibilityRecord;->getText()Ljava/util/List;
+
+    move-result-object v0
+
+    invoke-interface {v0}, Ljava/util/List;->isEmpty()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {p2}, Landroid/view/accessibility/AccessibilityRecord;->getContentDescription()Ljava/lang/CharSequence;
+
+    move-result-object v0
+
+    if-nez v0, :cond_0
+
+    const-string p0, "Callbacks must add text or a content description in populateEventForVirtualViewId()"
+
+    invoke-static {p0}, Ltz;->v(Ljava/lang/String;)V
+
+    const/4 p0, 0x0
+
+    return-object p0
+
+    :cond_0
+    invoke-virtual {p0}, Landroid/view/accessibility/AccessibilityNodeInfo;->getClassName()Ljava/lang/CharSequence;
+
+    move-result-object p0
+
+    invoke-virtual {p2, p0}, Landroid/view/accessibility/AccessibilityRecord;->setClassName(Ljava/lang/CharSequence;)V
+
+    invoke-virtual {p2, v1, p1}, Landroid/view/accessibility/AccessibilityRecord;->setSource(Landroid/view/View;I)V
+
+    invoke-virtual {v1}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-virtual {p2, p0}, Landroid/view/accessibility/AccessibilityEvent;->setPackageName(Ljava/lang/CharSequence;)V
+
+    return-object p2
+
+    :cond_1
+    invoke-static {p2}, Landroid/view/accessibility/AccessibilityEvent;->obtain(I)Landroid/view/accessibility/AccessibilityEvent;
+
+    move-result-object p0
+
+    invoke-virtual {v1, p0}, Landroid/view/View;->onInitializeAccessibilityEvent(Landroid/view/accessibility/AccessibilityEvent;)V
+
+    return-object p0
+.end method
+
+.method public abstract k(Ljava/util/ArrayList;)V
+.end method
+
+.method public final l()V
+    .locals 4
+
+    iget-object v0, p0, Lsz7;->h:Landroid/view/accessibility/AccessibilityManager;
+
+    invoke-virtual {v0}, Landroid/view/accessibility/AccessibilityManager;->isEnabled()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    iget-object v0, p0, Lsz7;->i:Landroid/view/View;
+
+    invoke-virtual {v0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_0
+
+    const/16 v2, 0x800
+
+    const/4 v3, -0x1
+
+    invoke-virtual {p0, v3, v2}, Lsz7;->j(II)Landroid/view/accessibility/AccessibilityEvent;
+
+    move-result-object p0
+
+    const/4 v2, 0x1
+
+    invoke-virtual {p0, v2}, Landroid/view/accessibility/AccessibilityEvent;->setContentChangeTypes(I)V
+
+    invoke-interface {v1, v0, p0}, Landroid/view/ViewParent;->requestSendAccessibilityEvent(Landroid/view/View;Landroid/view/accessibility/AccessibilityEvent;)Z
+
+    :cond_0
+    return-void
+.end method
+
+.method public final m(I)Lx4;
+    .locals 9
+
+    const/4 v0, -0x1
+
+    const/4 v1, 0x0
+
+    iget-object v2, p0, Lsz7;->i:Landroid/view/View;
+
+    const/4 v3, 0x0
+
+    if-ne p1, v0, :cond_2
+
+    invoke-static {v2}, Landroid/view/accessibility/AccessibilityNodeInfo;->obtain(Landroid/view/View;)Landroid/view/accessibility/AccessibilityNodeInfo;
+
+    move-result-object p1
+
+    new-instance v0, Lx4;
+
+    invoke-direct {v0, p1}, Lx4;-><init>(Landroid/view/accessibility/AccessibilityNodeInfo;)V
+
+    sget-object v4, Ll6n;->a:Ljava/util/WeakHashMap;
+
+    invoke-virtual {v2, p1}, Landroid/view/View;->onInitializeAccessibilityNodeInfo(Landroid/view/accessibility/AccessibilityNodeInfo;)V
+
+    new-instance v4, Ljava/util/ArrayList;
+
+    invoke-direct {v4}, Ljava/util/ArrayList;-><init>()V
+
+    invoke-virtual {p0, v4}, Lsz7;->k(Ljava/util/ArrayList;)V
+
+    invoke-virtual {p1}, Landroid/view/accessibility/AccessibilityNodeInfo;->getChildCount()I
+
+    move-result p0
+
+    if-lez p0, :cond_0
+
+    invoke-virtual {v4}, Ljava/util/ArrayList;->size()I
+
+    move-result p0
+
+    if-lez p0, :cond_0
+
+    const-string p0, "Views cannot have both real and virtual children"
+
+    invoke-static {p0}, Ltz;->v(Ljava/lang/String;)V
+
+    return-object v3
+
+    :cond_0
+    invoke-virtual {v4}, Ljava/util/ArrayList;->size()I
+
+    move-result p0
+
+    :goto_0
+    if-ge v1, p0, :cond_1
+
+    invoke-virtual {v4, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Ljava/lang/Integer;
+
+    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
+
+    move-result p1
+
+    iget-object v3, v0, Lx4;->a:Landroid/view/accessibility/AccessibilityNodeInfo;
+
+    invoke-virtual {v3, v2, p1}, Landroid/view/accessibility/AccessibilityNodeInfo;->addChild(Landroid/view/View;I)V
+
+    add-int/lit8 v1, v1, 0x1
+
+    goto :goto_0
+
+    :cond_1
+    return-object v0
+
+    :cond_2
+    invoke-static {}, Landroid/view/accessibility/AccessibilityNodeInfo;->obtain()Landroid/view/accessibility/AccessibilityNodeInfo;
+
+    move-result-object v0
+
+    new-instance v4, Lx4;
+
+    invoke-direct {v4, v0}, Lx4;-><init>(Landroid/view/accessibility/AccessibilityNodeInfo;)V
+
+    const/4 v5, 0x1
+
+    invoke-virtual {v0, v5}, Landroid/view/accessibility/AccessibilityNodeInfo;->setEnabled(Z)V
+
+    invoke-virtual {v0, v5}, Landroid/view/accessibility/AccessibilityNodeInfo;->setFocusable(Z)V
+
+    const-string v6, "android.view.View"
+
+    invoke-virtual {v4, v6}, Lx4;->i(Ljava/lang/String;)V
+
+    sget-object v6, Lsz7;->n:Landroid/graphics/Rect;
+
+    invoke-virtual {v4, v6}, Lx4;->h(Landroid/graphics/Rect;)V
+
+    invoke-virtual {v0, v6}, Landroid/view/accessibility/AccessibilityNodeInfo;->setBoundsInScreen(Landroid/graphics/Rect;)V
+
+    invoke-virtual {v0, v2}, Landroid/view/accessibility/AccessibilityNodeInfo;->setParent(Landroid/view/View;)V
+
+    invoke-virtual {p0, p1, v4}, Lsz7;->p(ILx4;)V
+
+    invoke-virtual {v4}, Lx4;->g()Ljava/lang/CharSequence;
+
+    move-result-object v7
+
+    if-nez v7, :cond_3
+
+    invoke-virtual {v0}, Landroid/view/accessibility/AccessibilityNodeInfo;->getContentDescription()Ljava/lang/CharSequence;
+
+    move-result-object v7
+
+    if-nez v7, :cond_3
+
+    const-string p0, "Callbacks must add text or a content description in populateNodeForVirtualViewId()"
+
+    invoke-static {p0}, Ltz;->v(Ljava/lang/String;)V
+
+    goto/16 :goto_5
+
+    :cond_3
+    iget-object v7, p0, Lsz7;->e:Landroid/graphics/Rect;
+
+    invoke-virtual {v4, v7}, Lx4;->f(Landroid/graphics/Rect;)V
+
+    invoke-virtual {v7, v6}, Landroid/graphics/Rect;->equals(Ljava/lang/Object;)Z
+
+    move-result v7
+
+    if-nez v7, :cond_d
+
+    invoke-virtual {v0}, Landroid/view/accessibility/AccessibilityNodeInfo;->getActions()I
+
+    move-result v7
+
+    and-int/lit8 v8, v7, 0x40
+
+    if-nez v8, :cond_c
+
+    const/16 v8, 0x80
+
+    and-int/2addr v7, v8
+
+    if-nez v7, :cond_b
+
+    invoke-virtual {v2}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object v3
+
+    invoke-virtual {v3}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-virtual {v0, v3}, Landroid/view/accessibility/AccessibilityNodeInfo;->setPackageName(Ljava/lang/CharSequence;)V
+
+    iput p1, v4, Lx4;->b:I
+
+    invoke-virtual {v0, v2, p1}, Landroid/view/accessibility/AccessibilityNodeInfo;->setSource(Landroid/view/View;I)V
+
+    iget v3, p0, Lsz7;->k:I
+
+    if-ne v3, p1, :cond_4
+
+    invoke-virtual {v0, v5}, Landroid/view/accessibility/AccessibilityNodeInfo;->setAccessibilityFocused(Z)V
+
+    invoke-virtual {v4, v8}, Lx4;->a(I)V
+
+    goto :goto_1
+
+    :cond_4
+    invoke-virtual {v0, v1}, Landroid/view/accessibility/AccessibilityNodeInfo;->setAccessibilityFocused(Z)V
+
+    const/16 v3, 0x40
+
+    invoke-virtual {v4, v3}, Lx4;->a(I)V
+
+    :goto_1
+    iget v3, p0, Lsz7;->l:I
+
+    if-ne v3, p1, :cond_5
+
+    move p1, v5
+
+    goto :goto_2
+
+    :cond_5
+    move p1, v1
+
+    :goto_2
+    if-eqz p1, :cond_6
+
+    const/4 v3, 0x2
+
+    invoke-virtual {v4, v3}, Lx4;->a(I)V
+
+    goto :goto_3
+
+    :cond_6
+    invoke-virtual {v0}, Landroid/view/accessibility/AccessibilityNodeInfo;->isFocusable()Z
+
+    move-result v3
+
+    if-eqz v3, :cond_7
+
+    invoke-virtual {v4, v5}, Lx4;->a(I)V
+
+    :cond_7
+    :goto_3
+    invoke-virtual {v0, p1}, Landroid/view/accessibility/AccessibilityNodeInfo;->setFocused(Z)V
+
+    iget-object p1, p0, Lsz7;->g:[I
+
+    invoke-virtual {v2, p1}, Landroid/view/View;->getLocationOnScreen([I)V
+
+    iget-object v3, p0, Lsz7;->d:Landroid/graphics/Rect;
+
+    invoke-virtual {v0, v3}, Landroid/view/accessibility/AccessibilityNodeInfo;->getBoundsInScreen(Landroid/graphics/Rect;)V
+
+    invoke-virtual {v3, v6}, Landroid/graphics/Rect;->equals(Ljava/lang/Object;)Z
+
+    move-result v6
+
+    if-eqz v6, :cond_8
+
+    invoke-virtual {v4, v3}, Lx4;->f(Landroid/graphics/Rect;)V
+
+    aget v6, p1, v1
+
+    invoke-virtual {v2}, Landroid/view/View;->getScrollX()I
+
+    move-result v7
+
+    sub-int/2addr v6, v7
+
+    aget v7, p1, v5
+
+    invoke-virtual {v2}, Landroid/view/View;->getScrollY()I
+
+    move-result v8
+
+    sub-int/2addr v7, v8
+
+    invoke-virtual {v3, v6, v7}, Landroid/graphics/Rect;->offset(II)V
+
+    :cond_8
+    iget-object p0, p0, Lsz7;->f:Landroid/graphics/Rect;
+
+    invoke-virtual {v2, p0}, Landroid/view/View;->getLocalVisibleRect(Landroid/graphics/Rect;)Z
+
+    move-result v6
+
+    if-eqz v6, :cond_a
+
+    aget v1, p1, v1
+
+    invoke-virtual {v2}, Landroid/view/View;->getScrollX()I
+
+    move-result v6
+
+    sub-int/2addr v1, v6
+
+    aget p1, p1, v5
+
+    invoke-virtual {v2}, Landroid/view/View;->getScrollY()I
+
+    move-result v6
+
+    sub-int/2addr p1, v6
+
+    invoke-virtual {p0, v1, p1}, Landroid/graphics/Rect;->offset(II)V
+
+    invoke-virtual {v3, p0}, Landroid/graphics/Rect;->intersect(Landroid/graphics/Rect;)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_a
+
+    invoke-virtual {v0, v3}, Landroid/view/accessibility/AccessibilityNodeInfo;->setBoundsInScreen(Landroid/graphics/Rect;)V
+
+    invoke-virtual {v3}, Landroid/graphics/Rect;->isEmpty()Z
+
+    move-result p0
+
+    if-nez p0, :cond_a
+
+    invoke-virtual {v2}, Landroid/view/View;->getWindowVisibility()I
+
+    move-result p0
+
+    if-nez p0, :cond_a
+
+    invoke-virtual {v2}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+
+    move-result-object p0
+
+    :goto_4
+    instance-of p1, p0, Landroid/view/View;
+
+    if-eqz p1, :cond_9
+
+    check-cast p0, Landroid/view/View;
+
+    invoke-virtual {p0}, Landroid/view/View;->getAlpha()F
+
+    move-result p1
+
+    const/4 v1, 0x0
+
+    cmpg-float p1, p1, v1
+
+    if-lez p1, :cond_a
+
+    invoke-virtual {p0}, Landroid/view/View;->getVisibility()I
+
+    move-result p1
+
+    if-nez p1, :cond_a
+
+    invoke-virtual {p0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+
+    move-result-object p0
+
+    goto :goto_4
+
+    :cond_9
+    if-eqz p0, :cond_a
+
+    invoke-virtual {v0, v5}, Landroid/view/accessibility/AccessibilityNodeInfo;->setVisibleToUser(Z)V
+
+    :cond_a
+    move-object v3, v4
+
+    goto :goto_5
+
+    :cond_b
+    const-string p0, "Callbacks must not add ACTION_CLEAR_ACCESSIBILITY_FOCUS in populateNodeForVirtualViewId()"
+
+    invoke-static {p0}, Ltz;->v(Ljava/lang/String;)V
+
+    goto :goto_5
+
+    :cond_c
+    const-string p0, "Callbacks must not add ACTION_ACCESSIBILITY_FOCUS in populateNodeForVirtualViewId()"
+
+    invoke-static {p0}, Ltz;->v(Ljava/lang/String;)V
+
+    goto :goto_5
+
+    :cond_d
+    const-string p0, "Callbacks must set parent bounds in populateNodeForVirtualViewId()"
+
+    invoke-static {p0}, Ltz;->v(Ljava/lang/String;)V
+
+    :goto_5
+    return-object v3
+.end method
+
+.method public abstract n(II)Z
+.end method
+
+.method public o(Lx4;)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public abstract p(ILx4;)V
+.end method
+
+.method public q(IZ)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final r(II)V
+    .locals 2
+
+    const/high16 v0, -0x80000000
+
+    if-eq p1, v0, :cond_0
+
+    iget-object v0, p0, Lsz7;->h:Landroid/view/accessibility/AccessibilityManager;
+
+    invoke-virtual {v0}, Landroid/view/accessibility/AccessibilityManager;->isEnabled()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    iget-object v0, p0, Lsz7;->i:Landroid/view/View;
+
+    invoke-virtual {v0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_0
+
+    invoke-virtual {p0, p1, p2}, Lsz7;->j(II)Landroid/view/accessibility/AccessibilityEvent;
+
+    move-result-object p0
+
+    invoke-interface {v1, v0, p0}, Landroid/view/ViewParent;->requestSendAccessibilityEvent(Landroid/view/View;Landroid/view/accessibility/AccessibilityEvent;)Z
+
+    :cond_0
+    return-void
+.end method

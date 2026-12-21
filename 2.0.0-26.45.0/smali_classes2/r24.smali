@@ -1,0 +1,419 @@
+.class public final Lr24;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Landroid/animation/Animator$AnimatorListener;
+
+
+# instance fields
+.field public final synthetic a:B
+
+.field public final synthetic b:Lone/me/chatmedia/viewer/ChatMediaViewerScreen;
+
+.field public final synthetic c:Z
+
+.field public final synthetic d:F
+
+
+# direct methods
+.method public constructor <init>(Lone/me/chatmedia/viewer/ChatMediaViewerScreen;FZ)V
+    .locals 1
+
+    const/4 v0, 0x0
+
+    iput-byte v0, p0, Lr24;->a:B
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lr24;->b:Lone/me/chatmedia/viewer/ChatMediaViewerScreen;
+
+    iput p2, p0, Lr24;->d:F
+
+    iput-boolean p3, p0, Lr24;->c:Z
+
+    return-void
+.end method
+
+.method public constructor <init>(Lone/me/chatmedia/viewer/ChatMediaViewerScreen;ZF)V
+    .locals 1
+
+    const/4 v0, 0x1
+
+    iput-byte v0, p0, Lr24;->a:B
+
+    .line 13
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 14
+    iput-object p1, p0, Lr24;->b:Lone/me/chatmedia/viewer/ChatMediaViewerScreen;
+
+    iput-boolean p2, p0, Lr24;->c:Z
+
+    iput p3, p0, Lr24;->d:F
+
+    return-void
+.end method
+
+.method private final a(Landroid/animation/Animator;)V
+    .locals 0
+
+    return-void
+.end method
+
+.method private final b(Landroid/animation/Animator;)V
+    .locals 0
+
+    return-void
+.end method
+
+.method private final c(Landroid/animation/Animator;)V
+    .locals 0
+
+    return-void
+.end method
+
+.method private final d(Landroid/animation/Animator;)V
+    .locals 0
+
+    return-void
+.end method
+
+.method private final e(Landroid/animation/Animator;)V
+    .locals 0
+
+    return-void
+.end method
+
+.method private final f(Landroid/animation/Animator;)V
+    .locals 0
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onAnimationCancel(Landroid/animation/Animator;)V
+    .locals 0
+
+    iget-byte p0, p0, Lr24;->a:B
+
+    return-void
+.end method
+
+.method public final onAnimationEnd(Landroid/animation/Animator;)V
+    .locals 2
+
+    iget-byte p1, p0, Lr24;->a:B
+
+    packed-switch p1, :pswitch_data_0
+
+    return-void
+
+    :pswitch_0
+    iget-object p1, p0, Lr24;->b:Lone/me/chatmedia/viewer/ChatMediaViewerScreen;
+
+    invoke-virtual {p1}, Lcom/bluelinelabs/conductor/Controller;->getView()Landroid/view/View;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_3
+
+    iget v0, p0, Lr24;->d:F
+
+    const/4 v1, 0x0
+
+    cmpg-float v0, v0, v1
+
+    if-nez v0, :cond_3
+
+    sget-object v0, Lone/me/chatmedia/viewer/ChatMediaViewerScreen;->i1:[Ljqa;
+
+    invoke-virtual {p1}, Lone/me/chatmedia/viewer/ChatMediaViewerScreen;->e2()Lume;
+
+    move-result-object v0
+
+    const/16 v1, 0x8
+
+    invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
+
+    invoke-virtual {p1}, Lone/me/chatmedia/viewer/ChatMediaViewerScreen;->c2()Lg5a;
+
+    move-result-object v0
+
+    invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
+
+    invoke-virtual {p1}, Lone/me/chatmedia/viewer/ChatMediaViewerScreen;->f2()Landroid/widget/TextView;
+
+    move-result-object v0
+
+    invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
+
+    invoke-virtual {p1}, Lone/me/chatmedia/viewer/ChatMediaViewerScreen;->b2()Llc3;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
+
+    :cond_0
+    iget-boolean p0, p0, Lr24;->c:Z
+
+    const/4 v0, 0x0
+
+    if-eqz p0, :cond_1
+
+    iget-object p0, p1, Lone/me/chatmedia/viewer/BaseMediaViewerScreen;->n:La2c;
+
+    if-eqz p0, :cond_1
+
+    invoke-virtual {p0, v0}, La2c;->h(Z)V
+
+    :cond_1
+    iget-object p0, p1, Lone/me/chatmedia/viewer/ChatMediaViewerScreen;->I:Lc09;
+
+    if-eqz p0, :cond_2
+
+    invoke-virtual {p0, v0}, Lc09;->b(Z)V
+
+    :cond_2
+    invoke-virtual {p1, v0}, Lone/me/chatmedia/viewer/ChatMediaViewerScreen;->a2(Z)V
+
+    :cond_3
+    return-void
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final onAnimationRepeat(Landroid/animation/Animator;)V
+    .locals 0
+
+    iget-byte p0, p0, Lr24;->a:B
+
+    return-void
+.end method
+
+.method public final onAnimationStart(Landroid/animation/Animator;)V
+    .locals 5
+
+    iget-byte p1, p0, Lr24;->a:B
+
+    packed-switch p1, :pswitch_data_0
+
+    sget-object p1, Lone/me/chatmedia/viewer/ChatMediaViewerScreen;->i1:[Ljqa;
+
+    iget-object p1, p0, Lr24;->b:Lone/me/chatmedia/viewer/ChatMediaViewerScreen;
+
+    invoke-virtual {p1}, Lone/me/chatmedia/viewer/ChatMediaViewerScreen;->e2()Lume;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroid/view/View;->getVisibility()I
+
+    move-result v0
+
+    const/4 v1, 0x0
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {p1}, Lone/me/chatmedia/viewer/ChatMediaViewerScreen;->e2()Lume;
+
+    move-result-object v0
+
+    invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
+
+    :cond_0
+    invoke-virtual {p1}, Lone/me/chatmedia/viewer/ChatMediaViewerScreen;->c2()Lg5a;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroid/view/View;->getVisibility()I
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    invoke-virtual {p1}, Lone/me/chatmedia/viewer/ChatMediaViewerScreen;->c2()Lg5a;
+
+    move-result-object v0
+
+    invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
+
+    :cond_1
+    invoke-virtual {p1}, Lone/me/chatmedia/viewer/ChatMediaViewerScreen;->f2()Landroid/widget/TextView;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroid/view/View;->getVisibility()I
+
+    move-result v0
+
+    if-eqz v0, :cond_2
+
+    invoke-virtual {p1}, Lone/me/chatmedia/viewer/ChatMediaViewerScreen;->f2()Landroid/widget/TextView;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroid/widget/TextView;->getText()Ljava/lang/CharSequence;
+
+    move-result-object v0
+
+    invoke-static {v0}, Lzwk;->d1(Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_2
+
+    invoke-virtual {p1}, Lone/me/chatmedia/viewer/ChatMediaViewerScreen;->f2()Landroid/widget/TextView;
+
+    move-result-object v0
+
+    invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
+
+    :cond_2
+    invoke-virtual {p1}, Lone/me/chatmedia/viewer/ChatMediaViewerScreen;->b2()Llc3;
+
+    move-result-object v0
+
+    const/4 v2, 0x1
+
+    if-eqz v0, :cond_5
+
+    invoke-virtual {v0}, Landroid/view/View;->getVisibility()I
+
+    move-result v0
+
+    if-eqz v0, :cond_5
+
+    invoke-virtual {p1}, Lone/me/chatmedia/viewer/ChatMediaViewerScreen;->b2()Llc3;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_5
+
+    invoke-virtual {p1}, Lone/me/chatmedia/viewer/ChatMediaViewerScreen;->b2()Llc3;
+
+    move-result-object v3
+
+    if-eqz v3, :cond_4
+
+    iget-object v3, v3, Llc3;->s:Lp1e;
+
+    invoke-virtual {v3}, Landroid/widget/TextView;->getText()Ljava/lang/CharSequence;
+
+    move-result-object v3
+
+    if-eqz v3, :cond_3
+
+    invoke-static {v3}, Lzwk;->d1(Ljava/lang/CharSequence;)Z
+
+    move-result v3
+
+    if-nez v3, :cond_3
+
+    move v3, v1
+
+    goto :goto_0
+
+    :cond_3
+    move v3, v2
+
+    :goto_0
+    xor-int/2addr v3, v2
+
+    if-ne v3, v2, :cond_4
+
+    move v3, v1
+
+    goto :goto_1
+
+    :cond_4
+    const/16 v3, 0x8
+
+    :goto_1
+    invoke-virtual {v0, v3}, Landroid/view/View;->setVisibility(I)V
+
+    :cond_5
+    iget-boolean v0, p0, Lr24;->c:Z
+
+    if-eqz v0, :cond_6
+
+    iget-object v0, p1, Lone/me/chatmedia/viewer/BaseMediaViewerScreen;->n:La2c;
+
+    if-eqz v0, :cond_6
+
+    invoke-virtual {v0, v2}, La2c;->h(Z)V
+
+    :cond_6
+    iget-object v0, p1, Lone/me/chatmedia/viewer/ChatMediaViewerScreen;->I:Lc09;
+
+    if-eqz v0, :cond_a
+
+    invoke-virtual {p1}, Lone/me/chatmedia/viewer/ChatMediaViewerScreen;->b2()Llc3;
+
+    move-result-object v3
+
+    if-eqz v3, :cond_8
+
+    invoke-virtual {p1}, Lone/me/chatmedia/viewer/ChatMediaViewerScreen;->b2()Llc3;
+
+    move-result-object v3
+
+    if-eqz v3, :cond_7
+
+    invoke-virtual {v3}, Llc3;->b()Lic3;
+
+    move-result-object v3
+
+    goto :goto_2
+
+    :cond_7
+    const/4 v3, 0x0
+
+    :goto_2
+    sget-object v4, Lic3;->a:Lic3;
+
+    if-ne v3, v4, :cond_9
+
+    :cond_8
+    move v1, v2
+
+    :cond_9
+    invoke-virtual {v0, v1}, Lc09;->b(Z)V
+
+    :cond_a
+    iget p0, p0, Lr24;->d:F
+
+    const/high16 v0, 0x3f800000    # 1.0f
+
+    cmpg-float p0, p0, v0
+
+    if-nez p0, :cond_b
+
+    invoke-virtual {p1, v2}, Lone/me/chatmedia/viewer/ChatMediaViewerScreen;->a2(Z)V
+
+    invoke-virtual {p1}, Lone/me/chatmedia/viewer/ChatMediaViewerScreen;->c2()Lg5a;
+
+    move-result-object p0
+
+    new-instance v0, Lic;
+
+    const/16 v1, 0xa
+
+    invoke-direct {v0, p0, p1, v1}, Lic;-><init>(Landroid/view/View;Ljava/lang/Object;B)V
+
+    invoke-static {p0, v0}, Line;->a(Landroid/view/View;Ljava/lang/Runnable;)Line;
+
+    :cond_b
+    :pswitch_0
+    return-void
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set
+  xmlns:android="http://schemas.android.com/apk/res/android"
+  xmlns:a="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <objectAnimator a:duration="200" a:valueFrom="0.164" a:valueTo="0.164" a:propertyName="trimPathStart" />
+    <objectAnimator a:interpolator="@drawable/$ic_notifications_on_avd__25" a:duration="50" a:startOffset="200" a:valueFrom="0.164" a:valueTo="0" a:propertyName="trimPathStart" />
+    <objectAnimator a:duration="50" a:valueFrom="0.9165" a:valueTo="0.9165" a:propertyName="trimPathEnd" />
+    <objectAnimator a:interpolator="@drawable/$ic_notifications_on_avd__26" a:duration="83" a:startOffset="50" a:valueFrom="0.9165" a:valueTo="1" a:propertyName="trimPathEnd" />
+</set>

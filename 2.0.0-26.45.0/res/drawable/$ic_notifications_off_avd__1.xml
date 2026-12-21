@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set
+  xmlns:android="http://schemas.android.com/apk/res/android"
+  xmlns:a="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <objectAnimator a:interpolator="@drawable/$ic_notifications_off_avd__2" a:duration="83" a:propertyName="translateXY" a:pathData="M0 160C0 160 0 160 0 160" a:propertyXName="translateX" a:propertyYName="translateY" />
+    <objectAnimator a:interpolator="@drawable/$ic_notifications_off_avd__3" a:duration="133" a:startOffset="83" a:propertyName="translateXY" a:pathData="M0 160C0 160-14 157-14 157" a:propertyXName="translateX" a:propertyYName="translateY" />
+    <objectAnimator a:interpolator="@drawable/$ic_notifications_off_avd__4" a:duration="217" a:startOffset="217" a:propertyName="translateXY" a:pathData="M-14 157C-14 157 9 159 9 159" a:propertyXName="translateX" a:propertyYName="translateY" />
+    <objectAnimator a:interpolator="@drawable/$ic_notifications_off_avd__5" a:duration="183" a:startOffset="433" a:propertyName="translateXY" a:pathData="M9 159C9 159-14 157-14 157" a:propertyXName="translateX" a:propertyYName="translateY" />
+    <objectAnimator a:interpolator="@drawable/$ic_notifications_off_avd__6" a:duration="167" a:startOffset="617" a:propertyName="translateXY" a:pathData="M-14 157C-14 157 0 160 0 160" a:propertyXName="translateX" a:propertyYName="translateY" />
+</set>

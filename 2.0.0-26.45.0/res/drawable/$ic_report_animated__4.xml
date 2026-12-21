@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <objectAnimator android:interpolator="@drawable/$ic_report_animated__5" android:duration="667" android:startOffset="33" android:valueFrom="0" android:valueTo="270" android:propertyName="rotation" />
+    <objectAnimator android:interpolator="@drawable/$ic_report_animated__6" android:duration="500">
+        <propertyValuesHolder android:valueFrom="1" android:valueTo="0.82" android:propertyName="scaleX" />
+        <propertyValuesHolder android:valueFrom="1" android:valueTo="0.82" android:propertyName="scaleY" />
+    </objectAnimator>
+    <objectAnimator android:interpolator="@drawable/$ic_report_animated__7" android:duration="167" android:startOffset="500">
+        <propertyValuesHolder android:valueFrom="0.82" android:valueTo="1" android:propertyName="scaleX" />
+        <propertyValuesHolder android:valueFrom="0.82" android:valueTo="1" android:propertyName="scaleY" />
+    </objectAnimator>
+    <objectAnimator android:interpolator="@drawable/$ic_report_animated__8" android:duration="83" android:startOffset="667">
+        <propertyValuesHolder android:valueFrom="1" android:valueTo="1.1" android:propertyName="scaleX" />
+        <propertyValuesHolder android:valueFrom="1" android:valueTo="1.1" android:propertyName="scaleY" />
+    </objectAnimator>
+    <objectAnimator android:interpolator="@drawable/$ic_report_animated__9" android:duration="167" android:startOffset="750">
+        <propertyValuesHolder android:valueFrom="1.1" android:valueTo="0.95" android:propertyName="scaleX" />
+        <propertyValuesHolder android:valueFrom="1.1" android:valueTo="0.95" android:propertyName="scaleY" />
+    </objectAnimator>
+    <objectAnimator android:interpolator="@drawable/$ic_report_animated__10" android:duration="166" android:startOffset="917">
+        <propertyValuesHolder android:valueFrom="0.95" android:valueTo="1.02" android:propertyName="scaleX" />
+        <propertyValuesHolder android:valueFrom="0.95" android:valueTo="1.02" android:propertyName="scaleY" />
+    </objectAnimator>
+    <objectAnimator android:interpolator="@drawable/$ic_report_animated__11" android:duration="134" android:startOffset="1083">
+        <propertyValuesHolder android:valueFrom="1.02" android:valueTo="0.99" android:propertyName="scaleX" />
+        <propertyValuesHolder android:valueFrom="1.02" android:valueTo="0.99" android:propertyName="scaleY" />
+    </objectAnimator>
+    <objectAnimator android:interpolator="@drawable/$ic_report_animated__12" android:duration="117" android:startOffset="1217">
+        <propertyValuesHolder android:valueFrom="0.99" android:valueTo="1" android:propertyName="scaleX" />
+        <propertyValuesHolder android:valueFrom="0.99" android:valueTo="1" android:propertyName="scaleY" />
+    </objectAnimator>
+    <objectAnimator android:interpolator="@android:anim/linear_interpolator" android:duration="1033" android:startOffset="167">
+        <propertyValuesHolder android:propertyName="translateY">
+            <keyframe android:value="18.667" android:fraction="0.0" />
+            <keyframe android:value="32.667" android:interpolator="@drawable/$ic_report_animated__13" android:fraction="0.24201" />
+            <keyframe android:value="18.667" android:interpolator="@drawable/$ic_report_animated__14" android:fraction="0.40368" />
+            <keyframe android:value="14.167" android:fraction="0.48394" />
+            <keyframe android:value="19.667" android:fraction="0.64461" />
+            <keyframe android:value="18.667" android:fraction="0.72525" />
+            <keyframe android:value="18.167" android:fraction="0.80648" />
+            <keyframe android:value="18.867" android:fraction="0.96834" />
+            <keyframe android:value="18.667" android:fraction="1.0" />
+        </propertyValuesHolder>
+    </objectAnimator>
+</set>

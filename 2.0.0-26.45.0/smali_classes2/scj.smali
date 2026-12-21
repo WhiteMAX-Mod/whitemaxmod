@@ -1,0 +1,152 @@
+.class public final Lscj;
+.super Landroid/widget/TextView;
+.source "SourceFile"
+
+# interfaces
+.implements Lcil;
+
+
+# direct methods
+.method public constructor <init>(Landroid/content/Context;)V
+    .locals 4
+
+    invoke-direct {p0, p1}, Landroid/widget/TextView;-><init>(Landroid/content/Context;)V
+
+    const/4 p1, 0x0
+
+    invoke-virtual {p0, p1}, Landroid/view/View;->setSaveEnabled(Z)V
+
+    new-instance p1, Landroid/view/ViewGroup$LayoutParams;
+
+    const/4 v0, -0x1
+
+    const/4 v1, -0x2
+
+    invoke-direct {p1, v0, v1}, Landroid/view/ViewGroup$LayoutParams;-><init>(II)V
+
+    invoke-virtual {p0, p1}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
+
+    invoke-static {}, Lcwh;->a()Landroid/content/res/Resources;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
+
+    move-result-object p1
+
+    iget p1, p1, Landroid/util/DisplayMetrics;->density:F
+
+    const/high16 v0, 0x42100000    # 36.0f
+
+    mul-float/2addr v0, p1
+
+    invoke-static {v0}, Lrjj;->H(F)I
+
+    move-result p1
+
+    invoke-virtual {p0, p1}, Landroid/view/View;->setMinimumHeight(I)V
+
+    invoke-static {}, Lcwh;->a()Landroid/content/res/Resources;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
+
+    move-result-object p1
+
+    iget p1, p1, Landroid/util/DisplayMetrics;->density:F
+
+    const/high16 v0, 0x41800000    # 16.0f
+
+    mul-float/2addr p1, v0
+
+    invoke-static {p1}, Lrjj;->H(F)I
+
+    move-result p1
+
+    invoke-static {}, Lcwh;->a()Landroid/content/res/Resources;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
+
+    move-result-object v1
+
+    iget v1, v1, Landroid/util/DisplayMetrics;->density:F
+
+    const/high16 v2, 0x40800000    # 4.0f
+
+    mul-float/2addr v2, v1
+
+    invoke-static {v2}, Lrjj;->H(F)I
+
+    move-result v1
+
+    invoke-static {}, Lcwh;->a()Landroid/content/res/Resources;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
+
+    move-result-object v2
+
+    iget v2, v2, Landroid/util/DisplayMetrics;->density:F
+
+    mul-float/2addr v0, v2
+
+    invoke-static {v0}, Lrjj;->H(F)I
+
+    move-result v0
+
+    invoke-static {}, Lcwh;->a()Landroid/content/res/Resources;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
+
+    move-result-object v2
+
+    iget v2, v2, Landroid/util/DisplayMetrics;->density:F
+
+    const/high16 v3, 0x41000000    # 8.0f
+
+    mul-float/2addr v3, v2
+
+    invoke-static {v3}, Lrjj;->H(F)I
+
+    move-result v2
+
+    invoke-virtual {p0, p1, v1, v0, v2}, Landroid/view/View;->setPaddingRelative(IIII)V
+
+    sget-object p1, Ls3m;->a:Ldhl;
+
+    sget-object p1, Ls3m;->d:Ldhl;
+
+    invoke-static {p1, p0}, Ls3m;->a(Ldhl;Landroid/widget/TextView;)V
+
+    sget-object p1, Lyv4;->j:Lhd7;
+
+    invoke-virtual {p1, p0}, Lhd7;->b(Landroid/view/View;)Lmle;
+
+    move-result-object p1
+
+    invoke-virtual {p0, p1}, Lscj;->onThemeChanged(Lmle;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onThemeChanged(Lmle;)V
+    .locals 0
+
+    invoke-interface {p1}, Lmle;->getText()Lgle;
+
+    move-result-object p1
+
+    iget p1, p1, Lgle;->c:I
+
+    invoke-virtual {p0, p1}, Landroid/widget/TextView;->setTextColor(I)V
+
+    return-void
+.end method

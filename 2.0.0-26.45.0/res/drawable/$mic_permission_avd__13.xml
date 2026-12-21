@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set
+  xmlns:a="http://schemas.android.com/apk/res/android" xmlns:b="http://schemas.android.com/aapt">
+    <objectAnimator a:interpolator="@drawable/$mic_permission_avd__14" a:duration="166" a:startOffset="517" a:valueFrom="0" a:valueTo="0.87" a:propertyName="trimPathStart" />
+    <objectAnimator a:interpolator="@drawable/$mic_permission_avd__15" a:duration="1500" a:valueFrom="1" a:valueTo="0" a:propertyName="strokeAlpha" />
+</set>

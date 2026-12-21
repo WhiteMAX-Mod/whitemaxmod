@@ -1,0 +1,25 @@
+.class public final enum Lnz7;
+.super Ljava/lang/Enum;
+.source "SourceFile"
+
+
+# static fields
+.field public static final enum a:Lnz7;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 3
+
+    new-instance v0, Lnz7;
+
+    const-string v1, "ALL_SUPPORTED_CODEC"
+
+    const/4 v2, 0x2
+
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    sput-object v0, Lnz7;->a:Lnz7;
+
+    return-void
+.end method

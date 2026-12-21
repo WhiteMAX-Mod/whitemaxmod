@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set
+  xmlns:a="http://schemas.android.com/apk/res/android" xmlns:b="http://schemas.android.com/aapt">
+    <objectAnimator a:interpolator="@drawable/$mic_permission_avd__17" a:duration="166" a:startOffset="517" a:valueFrom="M-100,-100H100V100H-100ZM-11.619,-10.937L4.621,5.303C5.077,5.759,5.816,5.759,6.271,5.303C6.727,4.848,6.727,4.109,6.271,3.653L-9.969,-12.587C-10.425,-13.043,-11.163,-13.043,-11.619,-12.587C-12.075,-12.131,-12.075,-11.393,-11.619,-10.937Z" a:valueTo="M-100,-100H100V100H-100ZM4.621,5.303L4.621,5.303C5.077,5.759,5.816,5.759,6.271,5.303C6.727,4.848,6.727,4.109,6.271,3.653L6.271,3.653C5.816,3.198,5.077,3.198,4.621,3.653C4.166,4.109,4.166,4.848,4.621,5.303Z" a:valueType="pathType" a:propertyName="pathData" />
+</set>
