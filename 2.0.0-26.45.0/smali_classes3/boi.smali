@@ -43,6 +43,8 @@
 
 .field public final r:Lyga;
 
+.field public s:Z
+
 
 # direct methods
 .method public constructor <init>(Lmle;Lzni;Lxni;Lvbj;Lmle;I)V
@@ -414,7 +416,9 @@
 .end method
 
 .method public static final j(Lboi;Landroid/graphics/Canvas;Lumh;)V
-    .locals 5
+    .locals 8
+
+    move-object v5, p0
 
     iget-object v0, p0, Lboi;->q:Landroid/graphics/Path;
 
@@ -428,9 +432,32 @@
 
     invoke-virtual {v0, v2, v3, v4}, Landroid/graphics/Path;->addRoundRect(Landroid/graphics/RectF;[FLandroid/graphics/Path$Direction;)V
 
-    iget-object p0, p0, Lboi;->f:Landroid/graphics/Paint;
+    iget-boolean v6, v5, Lboi;->s:Z
 
-    invoke-virtual {p1, v0, p0}, Landroid/graphics/Canvas;->drawPath(Landroid/graphics/Path;Landroid/graphics/Paint;)V
+    if-eqz v6, :cond_fill_normal
+
+    new-instance v6, Landroid/graphics/Paint;
+
+    invoke-direct {v6}, Landroid/graphics/Paint;-><init>()V
+
+    const/4 v7, 0x1
+
+    invoke-virtual {v6, v7}, Landroid/graphics/Paint;->setAntiAlias(Z)V
+
+    const v7, -0x26c7c8
+
+    invoke-virtual {v6, v7}, Landroid/graphics/Paint;->setColor(I)V
+
+    invoke-virtual {p1, v0, v6}, Landroid/graphics/Canvas;->drawPath(Landroid/graphics/Path;Landroid/graphics/Paint;)V
+
+    goto :goto_fill_done
+
+    :cond_fill_normal
+    iget-object v6, v5, Lboi;->f:Landroid/graphics/Paint;
+
+    invoke-virtual {p1, v0, v6}, Landroid/graphics/Canvas;->drawPath(Landroid/graphics/Path;Landroid/graphics/Paint;)V
+
+    :goto_fill_done
 
     iget p0, p2, Lumh;->a:I
 
@@ -454,6 +481,10 @@
     const/4 p0, 0x0
 
     invoke-static {v3, p0}, Lkotlin/collections/a;->s0([FF)V
+
+    const/4 v6, 0x0
+
+    iput-boolean v6, v5, Lboi;->s:Z
 
     return-void
 .end method
@@ -807,6 +838,29 @@
 
     move-result-object v8
 
+    const v9, 0x774d0004
+
+    invoke-virtual {v8, v9}, Landroid/view/View;->getTag(I)Ljava/lang/Object;
+
+    move-result-object v9
+
+    instance-of v10, v9, Ljava/lang/Boolean;
+
+    if-eqz v10, :cond_tag_checked
+
+    check-cast v9, Ljava/lang/Boolean;
+
+    invoke-virtual {v9}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result v10
+
+    if-eqz v10, :cond_tag_checked
+
+    const/4 v14, 0x1
+
+    iput-boolean v14, v0, Lboi;->s:Z
+
+    :cond_tag_checked
     invoke-static {v8}, Landroidx/recyclerview/widget/RecyclerView;->O(Landroid/view/View;)I
 
     move-result v9
