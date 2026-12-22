@@ -12232,10 +12232,9 @@
     invoke-virtual {v1, v3, v2}, Landroid/view/ViewGroup;->setTag(ILjava/lang/Object;)V
 
     .line 2030
-    const-wide/16 v2, -0x2711
-
-    cmp-long v2, p1, v2
-
+    # WhiteMAX: the mod settings entry row (MOD_SETTINGS_ITEM_ID) keeps the
+    # stock settings-item background in both light and dark themes. Its custom
+    # gradient was removed so the row matches the other settings items.
     const/high16 v3, 0x3f000000    # 0.5f
 
     const/4 v4, -0x1
@@ -12243,101 +12242,6 @@
     const/4 v5, 0x1
 
     const v6, 0x774d0001
-
-    if-nez v2, :cond_7d
-
-    .line 2031
-    invoke-virtual {v1, v6}, Landroid/view/ViewGroup;->getTag(I)Ljava/lang/Object;
-
-    move-result-object v2
-
-    if-nez v2, :cond_33
-
-    .line 2032
-    invoke-virtual {v1}, Landroid/view/ViewGroup;->getBackground()Landroid/graphics/drawable/Drawable;
-
-    move-result-object v2
-
-    invoke-virtual {v1, v6, v2}, Landroid/view/ViewGroup;->setTag(ILjava/lang/Object;)V
-
-    .line 2034
-    :cond_33
-    invoke-virtual {v1}, Landroid/view/ViewGroup;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v2
-
-    invoke-virtual {v2}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
-
-    move-result-object v2
-
-    iget v2, v2, Landroid/util/DisplayMetrics;->density:F
-
-    .line 2035
-    const/high16 v7, 0x41d00000    # 26.0f
-
-    mul-float/2addr v7, v2
-
-    .line 2036
-    new-instance v8, Landroid/graphics/drawable/GradientDrawable;
-
-    sget-object v9, Landroid/graphics/drawable/GradientDrawable$Orientation;->LEFT_RIGHT:Landroid/graphics/drawable/GradientDrawable$Orientation;
-
-    const v10, -0x615a50
-
-    const v11, -0x80706
-
-    filled-new-array {v11, v10}, [I
-
-    move-result-object v10
-
-    invoke-direct {v8, v9, v10}, Landroid/graphics/drawable/GradientDrawable;-><init>(Landroid/graphics/drawable/GradientDrawable$Orientation;[I)V
-
-    .line 2040
-    invoke-virtual {v8, v7}, Landroid/graphics/drawable/GradientDrawable;->setCornerRadius(F)V
-
-    .line 2041
-    add-float/2addr v2, v3
-
-    float-to-int v2, v2
-
-    invoke-static {v5, v2}, Ljava/lang/Math;->max(II)I
-
-    move-result v2
-
-    const v9, 0x446e7580
-
-    invoke-virtual {v8, v2, v9}, Landroid/graphics/drawable/GradientDrawable;->setStroke(II)V
-
-    .line 2042
-    new-instance v2, Landroid/graphics/drawable/GradientDrawable;
-
-    invoke-direct {v2}, Landroid/graphics/drawable/GradientDrawable;-><init>()V
-
-    .line 2043
-    invoke-virtual {v2, v4}, Landroid/graphics/drawable/GradientDrawable;->setColor(I)V
-
-    .line 2044
-    invoke-virtual {v2, v7}, Landroid/graphics/drawable/GradientDrawable;->setCornerRadius(F)V
-
-    .line 2045
-    new-instance v4, Landroid/graphics/drawable/RippleDrawable;
-
-    const/high16 v7, 0x33000000
-
-    invoke-static {v7}, Landroid/content/res/ColorStateList;->valueOf(I)Landroid/content/res/ColorStateList;
-
-    move-result-object v7
-
-    invoke-direct {v4, v7, v8, v2}, Landroid/graphics/drawable/RippleDrawable;-><init>(Landroid/content/res/ColorStateList;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)V
-
-    .line 2046
-    invoke-virtual {v1, v4}, Landroid/view/ViewGroup;->setBackground(Landroid/graphics/drawable/Drawable;)V
-
-    .line 2047
-    invoke-static {v1, v5}, Lone/me/mods/Mods;->tintChildrenForModCard(Landroid/view/ViewGroup;Z)V
-
-    .line 2048
-    goto :goto_ed
 
     .line 2049
     :cond_7d
@@ -12471,7 +12375,6 @@
 
     .line 2069
     :cond_ed
-    :goto_ed
     const-wide/16 v7, 0x407
 
     cmp-long p1, p1, v7
