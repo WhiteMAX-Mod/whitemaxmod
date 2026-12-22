@@ -1,0 +1,425 @@
+.class public final Lxy;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic a:B
+
+.field public final synthetic b:I
+
+.field public final synthetic c:Ljava/lang/Object;
+
+.field public final synthetic d:Ljava/lang/Object;
+
+
+# direct methods
+.method public synthetic constructor <init>(Landroid/view/View;Ljava/lang/Object;IB)V
+    .locals 0
+
+    iput-byte p4, p0, Lxy;->a:B
+
+    iput-object p1, p0, Lxy;->c:Ljava/lang/Object;
+
+    iput-object p2, p0, Lxy;->d:Ljava/lang/Object;
+
+    iput p3, p0, Lxy;->b:I
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Ljava/lang/Object;ILjava/lang/Object;B)V
+    .locals 0
+
+    .line 12
+    iput-byte p4, p0, Lxy;->a:B
+
+    iput-object p1, p0, Lxy;->d:Ljava/lang/Object;
+
+    iput p2, p0, Lxy;->b:I
+
+    iput-object p3, p0, Lxy;->c:Ljava/lang/Object;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 11
+
+    iget-byte v0, p0, Lxy;->a:B
+
+    const/4 v1, 0x0
+
+    const/4 v2, 0x0
+
+    iget v3, p0, Lxy;->b:I
+
+    iget-object v4, p0, Lxy;->d:Ljava/lang/Object;
+
+    iget-object p0, p0, Lxy;->c:Ljava/lang/Object;
+
+    packed-switch v0, :pswitch_data_0
+
+    check-cast p0, Lpee;
+
+    check-cast v4, Landroid/widget/ScrollView;
+
+    invoke-virtual {p0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    move-result-object v0
+
+    instance-of v5, v0, Landroid/view/ViewGroup$MarginLayoutParams;
+
+    if-eqz v5, :cond_0
+
+    move-object v2, v0
+
+    check-cast v2, Landroid/view/ViewGroup$MarginLayoutParams;
+
+    :cond_0
+    if-eqz v2, :cond_1
+
+    iget v1, v2, Landroid/view/ViewGroup$MarginLayoutParams;->bottomMargin:I
+
+    :cond_1
+    invoke-virtual {p0}, Landroid/view/View;->getMeasuredHeight()I
+
+    move-result p0
+
+    add-int/2addr p0, v1
+
+    add-int/2addr p0, v3
+
+    invoke-virtual {v4}, Landroid/view/View;->getPaddingLeft()I
+
+    move-result v0
+
+    invoke-virtual {v4}, Landroid/view/View;->getPaddingTop()I
+
+    move-result v1
+
+    invoke-virtual {v4}, Landroid/view/View;->getPaddingRight()I
+
+    move-result v2
+
+    invoke-virtual {v4, v0, v1, v2, p0}, Landroid/view/View;->setPadding(IIII)V
+
+    return-void
+
+    :pswitch_0
+    check-cast v4, Lw6b;
+
+    check-cast p0, Lq7b;
+
+    iget-boolean v0, v4, Lw6b;->c:Z
+
+    const-string v5, "Less than 0 remaining futures"
+
+    iget-object v6, v4, Lw6b;->d:Ljava/util/concurrent/atomic/AtomicInteger;
+
+    iget-object v7, v4, Lw6b;->b:Ljava/util/ArrayList;
+
+    invoke-virtual {v4}, Lw6b;->isDone()Z
+
+    move-result v8
+
+    if-nez v8, :cond_e
+
+    if-eqz v7, :cond_e
+
+    const/4 v8, 0x1
+
+    :try_start_0
+    invoke-interface {p0}, Ljava/util/concurrent/Future;->isDone()Z
+
+    move-result v9
+
+    const-string v10, "Tried to set value from future which is not done"
+
+    invoke-static {v10, v9}, Lhco;->n(Ljava/lang/String;Z)V
+
+    invoke-static {p0}, Lmnb;->j(Ljava/util/concurrent/Future;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    invoke-virtual {v7, v3, p0}, Ljava/util/ArrayList;->set(ILjava/lang/Object;)Ljava/lang/Object;
+    :try_end_0
+    .catch Ljava/util/concurrent/CancellationException; {:try_start_0 .. :try_end_0} :catch_3
+    .catch Ljava/util/concurrent/ExecutionException; {:try_start_0 .. :try_end_0} :catch_2
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_1
+    .catch Ljava/lang/Error; {:try_start_0 .. :try_end_0} :catch_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    invoke-virtual {v6}, Ljava/util/concurrent/atomic/AtomicInteger;->decrementAndGet()I
+
+    move-result p0
+
+    if-ltz p0, :cond_2
+
+    move v1, v8
+
+    :cond_2
+    invoke-static {v5, v1}, Lhco;->n(Ljava/lang/String;Z)V
+
+    if-nez p0, :cond_f
+
+    iget-object p0, v4, Lw6b;->b:Ljava/util/ArrayList;
+
+    if-eqz p0, :cond_d
+
+    iget-object v0, v4, Lw6b;->f:Lly2;
+
+    new-instance v1, Ljava/util/ArrayList;
+
+    invoke-direct {v1, p0}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
+
+    :goto_0
+    invoke-virtual {v0, v1}, Lly2;->b(Ljava/lang/Object;)Z
+
+    goto/16 :goto_3
+
+    :catch_0
+    move-exception p0
+
+    :try_start_1
+    iget-object v0, v4, Lw6b;->f:Lly2;
+
+    invoke-virtual {v0, p0}, Lly2;->d(Ljava/lang/Throwable;)Z
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    invoke-virtual {v6}, Ljava/util/concurrent/atomic/AtomicInteger;->decrementAndGet()I
+
+    move-result p0
+
+    if-ltz p0, :cond_3
+
+    move v1, v8
+
+    :cond_3
+    invoke-static {v5, v1}, Lhco;->n(Ljava/lang/String;Z)V
+
+    if-nez p0, :cond_f
+
+    iget-object p0, v4, Lw6b;->b:Ljava/util/ArrayList;
+
+    if-eqz p0, :cond_d
+
+    iget-object v0, v4, Lw6b;->f:Lly2;
+
+    new-instance v1, Ljava/util/ArrayList;
+
+    invoke-direct {v1, p0}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
+
+    goto :goto_0
+
+    :catch_1
+    move-exception p0
+
+    if-eqz v0, :cond_4
+
+    :try_start_2
+    iget-object v0, v4, Lw6b;->f:Lly2;
+
+    invoke-virtual {v0, p0}, Lly2;->d(Ljava/lang/Throwable;)Z
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_0
+
+    :cond_4
+    invoke-virtual {v6}, Ljava/util/concurrent/atomic/AtomicInteger;->decrementAndGet()I
+
+    move-result p0
+
+    if-ltz p0, :cond_5
+
+    move v1, v8
+
+    :cond_5
+    invoke-static {v5, v1}, Lhco;->n(Ljava/lang/String;Z)V
+
+    if-nez p0, :cond_f
+
+    iget-object p0, v4, Lw6b;->b:Ljava/util/ArrayList;
+
+    if-eqz p0, :cond_d
+
+    iget-object v0, v4, Lw6b;->f:Lly2;
+
+    new-instance v1, Ljava/util/ArrayList;
+
+    invoke-direct {v1, p0}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
+
+    goto :goto_0
+
+    :catch_2
+    move-exception p0
+
+    if-eqz v0, :cond_6
+
+    :try_start_3
+    iget-object v0, v4, Lw6b;->f:Lly2;
+
+    invoke-virtual {p0}, Ljava/lang/Throwable;->getCause()Ljava/lang/Throwable;
+
+    move-result-object p0
+
+    invoke-virtual {v0, p0}, Lly2;->d(Ljava/lang/Throwable;)Z
+    :try_end_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_0
+
+    :cond_6
+    invoke-virtual {v6}, Ljava/util/concurrent/atomic/AtomicInteger;->decrementAndGet()I
+
+    move-result p0
+
+    if-ltz p0, :cond_7
+
+    move v1, v8
+
+    :cond_7
+    invoke-static {v5, v1}, Lhco;->n(Ljava/lang/String;Z)V
+
+    if-nez p0, :cond_f
+
+    iget-object p0, v4, Lw6b;->b:Ljava/util/ArrayList;
+
+    if-eqz p0, :cond_d
+
+    iget-object v0, v4, Lw6b;->f:Lly2;
+
+    new-instance v1, Ljava/util/ArrayList;
+
+    invoke-direct {v1, p0}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
+
+    goto :goto_0
+
+    :catch_3
+    if-eqz v0, :cond_b
+
+    :try_start_4
+    invoke-virtual {v4, v1}, Lw6b;->cancel(Z)Z
+    :try_end_4
+    .catchall {:try_start_4 .. :try_end_4} :catchall_0
+
+    goto :goto_2
+
+    :catchall_0
+    move-exception p0
+
+    invoke-virtual {v6}, Ljava/util/concurrent/atomic/AtomicInteger;->decrementAndGet()I
+
+    move-result v0
+
+    if-ltz v0, :cond_8
+
+    move v1, v8
+
+    :cond_8
+    invoke-static {v5, v1}, Lhco;->n(Ljava/lang/String;Z)V
+
+    if-nez v0, :cond_a
+
+    iget-object v0, v4, Lw6b;->b:Ljava/util/ArrayList;
+
+    if-eqz v0, :cond_9
+
+    iget-object v1, v4, Lw6b;->f:Lly2;
+
+    new-instance v2, Ljava/util/ArrayList;
+
+    invoke-direct {v2, v0}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
+
+    invoke-virtual {v1, v2}, Lly2;->b(Ljava/lang/Object;)Z
+
+    goto :goto_1
+
+    :cond_9
+    invoke-virtual {v4}, Lw6b;->isDone()Z
+
+    move-result v0
+
+    invoke-static {v2, v0}, Lhco;->n(Ljava/lang/String;Z)V
+
+    :cond_a
+    :goto_1
+    throw p0
+
+    :cond_b
+    :goto_2
+    invoke-virtual {v6}, Ljava/util/concurrent/atomic/AtomicInteger;->decrementAndGet()I
+
+    move-result p0
+
+    if-ltz p0, :cond_c
+
+    move v1, v8
+
+    :cond_c
+    invoke-static {v5, v1}, Lhco;->n(Ljava/lang/String;Z)V
+
+    if-nez p0, :cond_f
+
+    iget-object p0, v4, Lw6b;->b:Ljava/util/ArrayList;
+
+    if-eqz p0, :cond_d
+
+    iget-object v0, v4, Lw6b;->f:Lly2;
+
+    new-instance v1, Ljava/util/ArrayList;
+
+    invoke-direct {v1, p0}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
+
+    goto/16 :goto_0
+
+    :cond_d
+    invoke-virtual {v4}, Lw6b;->isDone()Z
+
+    move-result p0
+
+    invoke-static {v2, p0}, Lhco;->n(Ljava/lang/String;Z)V
+
+    goto :goto_3
+
+    :cond_e
+    const-string p0, "Future was done before all dependencies completed"
+
+    invoke-static {p0, v0}, Lhco;->n(Ljava/lang/String;Z)V
+
+    :cond_f
+    :goto_3
+    return-void
+
+    :pswitch_1
+    check-cast v4, Lx91;
+
+    check-cast p0, Ljava/lang/CharSequence;
+
+    invoke-virtual {v4, v3, p0}, Lx91;->V(ILjava/lang/CharSequence;)V
+
+    return-void
+
+    :pswitch_2
+    check-cast p0, Landroid/widget/TextView;
+
+    check-cast v4, Landroid/graphics/Typeface;
+
+    invoke-virtual {p0, v4, v3}, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;I)V
+
+    return-void
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method

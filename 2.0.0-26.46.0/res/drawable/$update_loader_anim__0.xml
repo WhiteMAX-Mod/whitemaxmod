@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<objectAnimator android:interpolator="@android:interpolator/linear" android:duration="1000" android:repeatCount="3" android:repeatMode="restart" android:valueFrom="0" android:valueTo="360" android:valueType="floatType" android:propertyName="rotation"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt" />

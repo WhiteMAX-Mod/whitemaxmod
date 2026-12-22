@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set android:ordering="together"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <objectAnimator android:interpolator="@drawable/$avd_tool_link__2" android:duration="150" android:startOffset="40" android:valueFrom="1" android:valueTo="0.9" android:valueType="floatType" android:propertyName="scaleX" />
+    <objectAnimator android:interpolator="@drawable/$avd_tool_link__3" android:duration="150" android:startOffset="40" android:valueFrom="1" android:valueTo="0.9" android:valueType="floatType" android:propertyName="scaleY" />
+    <objectAnimator android:interpolator="@drawable/$avd_tool_link__4" android:duration="165" android:startOffset="310" android:valueFrom="0.9" android:valueTo="1" android:valueType="floatType" android:propertyName="scaleX" />
+    <objectAnimator android:interpolator="@drawable/$avd_tool_link__5" android:duration="165" android:startOffset="310" android:valueFrom="0.9" android:valueTo="1" android:valueType="floatType" android:propertyName="scaleY" />
+</set>

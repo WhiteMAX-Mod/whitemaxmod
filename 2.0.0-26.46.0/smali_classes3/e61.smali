@@ -1,0 +1,110 @@
+.class public final Le61;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lqu;
+
+
+# instance fields
+.field public final a:Landroid/net/Uri;
+
+.field public final b:Lnv;
+
+.field public final c:Lfv;
+
+.field public final d:Lu4h;
+
+
+# direct methods
+.method public constructor <init>(Landroid/net/Uri;Lnv;Lfv;Lu4h;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Le61;->a:Landroid/net/Uri;
+
+    iput-object p2, p0, Le61;->b:Lnv;
+
+    iput-object p3, p0, Le61;->c:Lfv;
+
+    iput-object p4, p0, Le61;->d:Lu4h;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a()I
+    .locals 0
+
+    const/16 p0, 0x10
+
+    return p0
+.end method
+
+.method public final c()Landroid/net/Uri;
+    .locals 0
+
+    iget-object p0, p0, Le61;->a:Landroid/net/Uri;
+
+    return-object p0
+.end method
+
+.method public final e()Z
+    .locals 0
+
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public final f(Lx1;)V
+    .locals 0
+
+    iget-object p0, p0, Le61;->c:Lfv;
+
+    invoke-virtual {p0, p1}, Lfv;->f(Lx1;)V
+
+    return-void
+.end method
+
+.method public final i()Lnv;
+    .locals 0
+
+    iget-object p0, p0, Le61;->b:Lnv;
+
+    return-object p0
+.end method
+
+.method public final l()Lxua;
+    .locals 0
+
+    iget-object p0, p0, Le61;->d:Lu4h;
+
+    return-object p0
+.end method
+
+.method public final n()Z
+    .locals 0
+
+    iget-object p0, p0, Le61;->c:Lfv;
+
+    iget-boolean p0, p0, Lfv;->a:Z
+
+    return p0
+.end method
+
+.method public final p(Lx1;)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final q()Z
+    .locals 0
+
+    const/4 p0, 0x1
+
+    return p0
+.end method

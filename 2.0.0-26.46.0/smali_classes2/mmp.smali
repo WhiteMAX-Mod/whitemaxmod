@@ -1,0 +1,50 @@
+.class public final Lmmp;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lm7e;
+
+
+# static fields
+.field public static final a:Lmmp;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
+
+    new-instance v0, Lmmp;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    sput-object v0, Lmmp;->a:Lmmp;
+
+    new-instance v0, Locp;
+
+    const/4 v1, 0x1
+
+    invoke-direct {v0, v1}, Locp;-><init>(I)V
+
+    const-class v1, Lfdp;
+
+    invoke-static {v1, v0}, Lxkn;->e(Ljava/lang/Class;Locp;)Ljava/util/HashMap;
+
+    move-result-object v0
+
+    invoke-static {v0}, Lxkn;->k(Ljava/util/HashMap;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final synthetic a(Ljava/lang/Object;Ljava/lang/Object;)V
+    .locals 0
+
+    invoke-static {p1}, Lj76;->f(Ljava/lang/Object;)Ljava/lang/ClassCastException;
+
+    move-result-object p0
+
+    throw p0
+.end method

@@ -1,0 +1,1474 @@
+.class public Lone/me/sdk/uikit/common/span/FitFontImageSpan;
+.super Landroid/text/style/ImageSpan;
+.source "SourceFile"
+
+# interfaces
+.implements Lxgn;
+.implements Lrql;
+
+
+# annotations
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\u0094\u0001\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\u0008\u0004\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0004\n\u0002\u0018\u0002\n\u0002\u0008\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\r\n\u0000\n\u0002\u0010\u0008\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0007\n\u0002\u0008\r\n\u0002\u0010\u0000\n\u0002\u0008\t\n\u0002\u0010\u000e\n\u0002\u0008\t\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u000c\u0008\u0016\u0018\u0000 Z2\u00020\u00012\u00020\u00022\u00020\u0003:\u0003P\u0006[B-\u0012\u0006\u0010\u0005\u001a\u00020\u0004\u0012\u0008\u0008\u0002\u0010\u0007\u001a\u00020\u0006\u0012\u0008\u0008\u0002\u0010\t\u001a\u00020\u0008\u0012\u0008\u0008\u0002\u0010\n\u001a\u00020\u0008\u00a2\u0006\u0004\u0008\u000b\u0010\u000cJ/\u0010\u0013\u001a\u00020\u00122\u0006\u0010\u000e\u001a\u00020\r2\u0006\u0010\u000f\u001a\u00020\r2\u0006\u0010\u0011\u001a\u00020\u00102\u0006\u0010\u0007\u001a\u00020\u0006H\u0002\u00a2\u0006\u0004\u0008\u0013\u0010\u0014J\u0017\u0010\u0017\u001a\u00020\u00122\u0006\u0010\u0016\u001a\u00020\u0015H\u0016\u00a2\u0006\u0004\u0008\u0017\u0010\u0018J\u0017\u0010\u0019\u001a\u00020\u00122\u0006\u0010\u0016\u001a\u00020\u0015H\u0016\u00a2\u0006\u0004\u0008\u0019\u0010\u0018J\u0017\u0010\u001c\u001a\u00020\u00122\u0006\u0010\u001b\u001a\u00020\u001aH\u0016\u00a2\u0006\u0004\u0008\u001c\u0010\u001dJ9\u0010\'\u001a\u00020\"2\u0006\u0010\u001f\u001a\u00020\u001e2\u0006\u0010!\u001a\u00020 2\u0006\u0010#\u001a\u00020\"2\u0006\u0010$\u001a\u00020\"2\u0008\u0010&\u001a\u0004\u0018\u00010%H\u0016\u00a2\u0006\u0004\u0008\'\u0010(JW\u00100\u001a\u00020\u00122\u0006\u0010*\u001a\u00020)2\u0006\u0010!\u001a\u00020 2\u0006\u0010#\u001a\u00020\"2\u0006\u0010$\u001a\u00020\"2\u0006\u0010,\u001a\u00020+2\u0006\u0010-\u001a\u00020\"2\u0006\u0010.\u001a\u00020\"2\u0006\u0010/\u001a\u00020\"2\u0006\u0010\u001f\u001a\u00020\u001eH\u0016\u00a2\u0006\u0004\u00080\u00101J\'\u00104\u001a\u00020\u00122\u0008\u0008\u0001\u00102\u001a\u00020\"2\u0006\u0010\u0007\u001a\u00020\u00062\u0006\u00103\u001a\u00020\u0008\u00a2\u0006\u0004\u00084\u00105J\u0015\u00107\u001a\u00020\u00122\u0006\u00106\u001a\u00020\u0008\u00a2\u0006\u0004\u00087\u00108J\u001a\u0010;\u001a\u00020\u00082\u0008\u0010:\u001a\u0004\u0018\u000109H\u0096\u0002\u00a2\u0006\u0004\u0008;\u0010<J\u000f\u0010=\u001a\u00020\"H\u0016\u00a2\u0006\u0004\u0008=\u0010>R\u0017\u0010\u0007\u001a\u00020\u00068\u0006\u00a2\u0006\u000c\n\u0004\u0008\u0007\u0010?\u001a\u0004\u0008@\u0010AR\u0014\u0010\t\u001a\u00020\u00088\u0002X\u0082\u0004\u00a2\u0006\u0006\n\u0004\u0008\t\u0010BR\u0014\u0010\n\u001a\u00020\u00088\u0002X\u0082\u0004\u00a2\u0006\u0006\n\u0004\u0008\n\u0010BR\u0014\u0010D\u001a\u00020C8\u0002X\u0082\u0004\u00a2\u0006\u0006\n\u0004\u0008D\u0010ER\u001a\u0010F\u001a\u00020\r8\u0004X\u0084\u0004\u00a2\u0006\u000c\n\u0004\u0008F\u0010G\u001a\u0004\u0008H\u0010IR\u0014\u0010J\u001a\u00020\r8\u0002X\u0082\u0004\u00a2\u0006\u0006\n\u0004\u0008J\u0010GR\u0014\u0010K\u001a\u00020\u00108\u0002X\u0082\u0004\u00a2\u0006\u0006\n\u0004\u0008K\u0010LR \u0010N\u001a\u000e\u0012\u0004\u0012\u00020\u0015\u0012\u0004\u0012\u00020\u00120M8\u0002X\u0082\u0004\u00a2\u0006\u0006\n\u0004\u0008N\u0010OR\u0018\u0010Q\u001a\u00060PR\u00020\u00008\u0002X\u0082\u0004\u00a2\u0006\u0006\n\u0004\u0008Q\u0010RR\u0016\u0010S\u001a\u00020\"8\u0002@\u0002X\u0082\u000e\u00a2\u0006\u0006\n\u0004\u0008S\u0010TR\u0016\u0010U\u001a\u00020\u00068\u0002@\u0002X\u0082\u000e\u00a2\u0006\u0006\n\u0004\u0008U\u0010?R\"\u0010V\u001a\u00020\u00088\u0004@\u0004X\u0084\u000e\u00a2\u0006\u0012\n\u0004\u0008V\u0010B\u001a\u0004\u0008W\u0010X\"\u0004\u0008Y\u00108\u00a8\u0006\\"
+    }
+    d2 = {
+        "Lone/me/sdk/uikit/common/span/FitFontImageSpan;",
+        "Landroid/text/style/ImageSpan;",
+        "Lxgn;",
+        "Lrql;",
+        "Landroid/graphics/drawable/Drawable;",
+        "drawable",
+        "Lpl8;",
+        "scaleType",
+        "",
+        "shouldInvalidateSpan",
+        "usePaintAlpha",
+        "<init>",
+        "(Landroid/graphics/drawable/Drawable;Lpl8;ZZ)V",
+        "Landroid/graphics/RectF;",
+        "src",
+        "dst",
+        "Landroid/graphics/Rect;",
+        "out",
+        "Lpem;",
+        "scaleRect",
+        "(Landroid/graphics/RectF;Landroid/graphics/RectF;Landroid/graphics/Rect;Lpl8;)V",
+        "Landroid/view/View;",
+        "view",
+        "attach",
+        "(Landroid/view/View;)V",
+        "detach",
+        "Lcse;",
+        "newAttrs",
+        "onThemeChanged",
+        "(Lcse;)V",
+        "Landroid/graphics/Paint;",
+        "paint",
+        "",
+        "text",
+        "",
+        "start",
+        "end",
+        "Landroid/graphics/Paint$FontMetricsInt;",
+        "fontMetricsInt",
+        "getSize",
+        "(Landroid/graphics/Paint;Ljava/lang/CharSequence;IILandroid/graphics/Paint$FontMetricsInt;)I",
+        "Landroid/graphics/Canvas;",
+        "canvas",
+        "",
+        "x",
+        "top",
+        "y",
+        "bottom",
+        "draw",
+        "(Landroid/graphics/Canvas;Ljava/lang/CharSequence;IIFIIILandroid/graphics/Paint;)V",
+        "newSize",
+        "needScale",
+        "updateDrawableSize",
+        "(ILpl8;Z)V",
+        "overrideAlpha",
+        "setOverrideAlpha",
+        "(Z)V",
+        "",
+        "other",
+        "equals",
+        "(Ljava/lang/Object;)Z",
+        "hashCode",
+        "()I",
+        "Lpl8;",
+        "getScaleType",
+        "()Lpl8;",
+        "Z",
+        "",
+        "tag",
+        "Ljava/lang/String;",
+        "fontRect",
+        "Landroid/graphics/RectF;",
+        "getFontRect",
+        "()Landroid/graphics/RectF;",
+        "tempRect",
+        "drawableRect",
+        "Landroid/graphics/Rect;",
+        "Ljava/util/WeakHashMap;",
+        "lastAttachedViews",
+        "Ljava/util/WeakHashMap;",
+        "Lul8;",
+        "sharedSpanCallback",
+        "Lul8;",
+        "customHeight",
+        "I",
+        "customScaleType",
+        "needCustomScale",
+        "getNeedCustomScale",
+        "()Z",
+        "setNeedCustomScale",
+        "Companion",
+        "ol8",
+        "common"
+    }
+    k = 0x1
+    mv = {
+        0x2,
+        0x4,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# static fields
+.field private static final Companion:Lol8;
+
+.field private static final sharedPaintWithAlpha$delegate:Lrkh;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lrkh;"
+        }
+    .end annotation
+.end field
+
+
+# instance fields
+.field private customHeight:I
+
+.field private customScaleType:Lpl8;
+
+.field private final drawableRect:Landroid/graphics/Rect;
+
+.field private final fontRect:Landroid/graphics/RectF;
+
+.field private final lastAttachedViews:Ljava/util/WeakHashMap;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/WeakHashMap<",
+            "Landroid/view/View;",
+            "Lpem;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field private needCustomScale:Z
+
+.field private final scaleType:Lpl8;
+
+.field private final sharedSpanCallback:Lul8;
+
+.field private final shouldInvalidateSpan:Z
+
+.field private final tag:Ljava/lang/String;
+
+.field private final tempRect:Landroid/graphics/RectF;
+
+.field private final usePaintAlpha:Z
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
+
+    new-instance v0, Lol8;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    sput-object v0, Lone/me/sdk/uikit/common/span/FitFontImageSpan;->Companion:Lol8;
+
+    new-instance v0, Lkk5;
+
+    const/16 v1, 0x1a
+
+    invoke-direct {v0, v1}, Lkk5;-><init>(B)V
+
+    new-instance v1, Ligl;
+
+    invoke-direct {v1, v0}, Ligl;-><init>(Lt59;)V
+
+    sput-object v1, Lone/me/sdk/uikit/common/span/FitFontImageSpan;->sharedPaintWithAlpha$delegate:Lrkh;
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/graphics/drawable/Drawable;Lpl8;ZZ)V
+    .locals 0
+
+    invoke-direct {p0, p1}, Landroid/text/style/ImageSpan;-><init>(Landroid/graphics/drawable/Drawable;)V
+
+    iput-object p2, p0, Lone/me/sdk/uikit/common/span/FitFontImageSpan;->scaleType:Lpl8;
+
+    iput-boolean p3, p0, Lone/me/sdk/uikit/common/span/FitFontImageSpan;->shouldInvalidateSpan:Z
+
+    iput-boolean p4, p0, Lone/me/sdk/uikit/common/span/FitFontImageSpan;->usePaintAlpha:Z
+
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Ljava/lang/Class;->getName()Ljava/lang/String;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lone/me/sdk/uikit/common/span/FitFontImageSpan;->tag:Ljava/lang/String;
+
+    new-instance p1, Landroid/graphics/RectF;
+
+    invoke-direct {p1}, Landroid/graphics/RectF;-><init>()V
+
+    iput-object p1, p0, Lone/me/sdk/uikit/common/span/FitFontImageSpan;->fontRect:Landroid/graphics/RectF;
+
+    new-instance p1, Landroid/graphics/RectF;
+
+    invoke-direct {p1}, Landroid/graphics/RectF;-><init>()V
+
+    iput-object p1, p0, Lone/me/sdk/uikit/common/span/FitFontImageSpan;->tempRect:Landroid/graphics/RectF;
+
+    new-instance p1, Landroid/graphics/Rect;
+
+    invoke-direct {p1}, Landroid/graphics/Rect;-><init>()V
+
+    iput-object p1, p0, Lone/me/sdk/uikit/common/span/FitFontImageSpan;->drawableRect:Landroid/graphics/Rect;
+
+    new-instance p1, Ljava/util/WeakHashMap;
+
+    invoke-direct {p1}, Ljava/util/WeakHashMap;-><init>()V
+
+    iput-object p1, p0, Lone/me/sdk/uikit/common/span/FitFontImageSpan;->lastAttachedViews:Ljava/util/WeakHashMap;
+
+    new-instance p3, Lul8;
+
+    invoke-direct {p3, p0, p1}, Lul8;-><init>(Lone/me/sdk/uikit/common/span/FitFontImageSpan;Ljava/util/WeakHashMap;)V
+
+    iput-object p3, p0, Lone/me/sdk/uikit/common/span/FitFontImageSpan;->sharedSpanCallback:Lul8;
+
+    const/4 p1, -0x1
+
+    iput p1, p0, Lone/me/sdk/uikit/common/span/FitFontImageSpan;->customHeight:I
+
+    iput-object p2, p0, Lone/me/sdk/uikit/common/span/FitFontImageSpan;->customScaleType:Lpl8;
+
+    const/4 p1, 0x1
+
+    iput-boolean p1, p0, Lone/me/sdk/uikit/common/span/FitFontImageSpan;->needCustomScale:Z
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Landroid/graphics/drawable/Drawable;Lpl8;ZZILvp6;)V
+    .locals 0
+
+    and-int/lit8 p6, p5, 0x2
+
+    if-eqz p6, :cond_0
+
+    .line 63
+    sget-object p2, Lpl8;->b:Lpl8;
+
+    :cond_0
+    and-int/lit8 p6, p5, 0x4
+
+    if-eqz p6, :cond_1
+
+    const/4 p3, 0x1
+
+    :cond_1
+    and-int/lit8 p5, p5, 0x8
+
+    if-eqz p5, :cond_2
+
+    const/4 p4, 0x0
+
+    .line 64
+    :cond_2
+    invoke-direct {p0, p1, p2, p3, p4}, Lone/me/sdk/uikit/common/span/FitFontImageSpan;-><init>(Landroid/graphics/drawable/Drawable;Lpl8;ZZ)V
+
+    return-void
+.end method
+
+.method public static final synthetic access$getSharedPaintWithAlpha$delegate$cp()Lrkh;
+    .locals 1
+
+    sget-object v0, Lone/me/sdk/uikit/common/span/FitFontImageSpan;->sharedPaintWithAlpha$delegate:Lrkh;
+
+    return-object v0
+.end method
+
+.method public static final synthetic access$getShouldInvalidateSpan$p(Lone/me/sdk/uikit/common/span/FitFontImageSpan;)Z
+    .locals 0
+
+    iget-boolean p0, p0, Lone/me/sdk/uikit/common/span/FitFontImageSpan;->shouldInvalidateSpan:Z
+
+    return p0
+.end method
+
+.method public static synthetic d()Landroid/graphics/Paint;
+    .locals 1
+
+    invoke-static {}, Lone/me/sdk/uikit/common/span/FitFontImageSpan;->sharedPaintWithAlpha_delegate$lambda$0()Landroid/graphics/Paint;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method private final scaleRect(Landroid/graphics/RectF;Landroid/graphics/RectF;Landroid/graphics/Rect;Lpl8;)V
+    .locals 4
+
+    invoke-virtual {p1}, Landroid/graphics/RectF;->width()F
+
+    move-result p0
+
+    const/high16 v0, -0x40800000    # -1.0f
+
+    cmpg-float p0, p0, v0
+
+    if-nez p0, :cond_0
+
+    invoke-virtual {p2}, Landroid/graphics/RectF;->width()F
+
+    move-result p0
+
+    goto :goto_0
+
+    :cond_0
+    invoke-virtual {p1}, Landroid/graphics/RectF;->width()F
+
+    move-result p0
+
+    :goto_0
+    invoke-virtual {p1}, Landroid/graphics/RectF;->height()F
+
+    move-result v1
+
+    cmpg-float v0, v1, v0
+
+    if-nez v0, :cond_1
+
+    invoke-virtual {p2}, Landroid/graphics/RectF;->height()F
+
+    move-result p1
+
+    goto :goto_1
+
+    :cond_1
+    invoke-virtual {p1}, Landroid/graphics/RectF;->height()F
+
+    move-result p1
+
+    :goto_1
+    invoke-virtual {p4}, Ljava/lang/Enum;->ordinal()I
+
+    move-result p4
+
+    if-eqz p4, :cond_7
+
+    const/4 v0, 0x1
+
+    const/high16 v1, 0x40000000    # 2.0f
+
+    if-eq p4, v0, :cond_5
+
+    const/4 v0, 0x2
+
+    if-eq p4, v0, :cond_3
+
+    const/4 v0, 0x3
+
+    if-ne p4, v0, :cond_2
+
+    iget p4, p2, Landroid/graphics/RectF;->left:F
+
+    invoke-virtual {p2}, Landroid/graphics/RectF;->width()F
+
+    move-result v0
+
+    sub-float/2addr v0, p0
+
+    div-float/2addr v0, v1
+
+    add-float/2addr v0, p4
+
+    iget p4, p2, Landroid/graphics/RectF;->top:F
+
+    invoke-virtual {p2}, Landroid/graphics/RectF;->height()F
+
+    move-result p2
+
+    sub-float/2addr p2, p1
+
+    div-float/2addr p2, v1
+
+    add-float/2addr p2, p4
+
+    float-to-double v1, v0
+
+    invoke-static {v1, v2}, Ljava/lang/Math;->floor(D)D
+
+    move-result-wide v1
+
+    double-to-float p4, v1
+
+    float-to-int p4, p4
+
+    float-to-double v1, p2
+
+    invoke-static {v1, v2}, Ljava/lang/Math;->floor(D)D
+
+    move-result-wide v1
+
+    double-to-float v1, v1
+
+    float-to-int v1, v1
+
+    add-float/2addr v0, p0
+
+    float-to-double v2, v0
+
+    invoke-static {v2, v3}, Ljava/lang/Math;->ceil(D)D
+
+    move-result-wide v2
+
+    double-to-float p0, v2
+
+    float-to-int p0, p0
+
+    add-float/2addr p2, p1
+
+    float-to-double p1, p2
+
+    invoke-static {p1, p2}, Ljava/lang/Math;->ceil(D)D
+
+    move-result-wide p1
+
+    double-to-float p1, p1
+
+    float-to-int p1, p1
+
+    invoke-virtual {p3, p4, v1, p0, p1}, Landroid/graphics/Rect;->set(IIII)V
+
+    return-void
+
+    :cond_2
+    invoke-static {}, Lu3i;->n()V
+
+    return-void
+
+    :cond_3
+    div-float/2addr p0, p1
+
+    invoke-virtual {p2}, Landroid/graphics/RectF;->width()F
+
+    move-result p1
+
+    invoke-virtual {p2}, Landroid/graphics/RectF;->height()F
+
+    move-result p4
+
+    div-float/2addr p1, p4
+
+    cmpl-float p1, p0, p1
+
+    if-lez p1, :cond_4
+
+    invoke-virtual {p2}, Landroid/graphics/RectF;->width()F
+
+    move-result p1
+
+    invoke-virtual {p2}, Landroid/graphics/RectF;->width()F
+
+    move-result p4
+
+    div-float/2addr p4, p0
+
+    goto :goto_2
+
+    :cond_4
+    invoke-virtual {p2}, Landroid/graphics/RectF;->height()F
+
+    move-result p4
+
+    invoke-virtual {p2}, Landroid/graphics/RectF;->height()F
+
+    move-result p1
+
+    mul-float/2addr p1, p0
+
+    :goto_2
+    iget p0, p2, Landroid/graphics/RectF;->left:F
+
+    invoke-virtual {p2}, Landroid/graphics/RectF;->width()F
+
+    move-result v0
+
+    sub-float/2addr v0, p1
+
+    div-float/2addr v0, v1
+
+    add-float/2addr v0, p0
+
+    iget p0, p2, Landroid/graphics/RectF;->top:F
+
+    invoke-virtual {p2}, Landroid/graphics/RectF;->height()F
+
+    move-result p2
+
+    sub-float/2addr p2, p4
+
+    div-float/2addr p2, v1
+
+    add-float/2addr p2, p0
+
+    float-to-double v1, v0
+
+    invoke-static {v1, v2}, Ljava/lang/Math;->floor(D)D
+
+    move-result-wide v1
+
+    double-to-float p0, v1
+
+    float-to-int p0, p0
+
+    float-to-double v1, p2
+
+    invoke-static {v1, v2}, Ljava/lang/Math;->floor(D)D
+
+    move-result-wide v1
+
+    double-to-float v1, v1
+
+    float-to-int v1, v1
+
+    add-float/2addr v0, p1
+
+    float-to-double v2, v0
+
+    invoke-static {v2, v3}, Ljava/lang/Math;->ceil(D)D
+
+    move-result-wide v2
+
+    double-to-float p1, v2
+
+    float-to-int p1, p1
+
+    add-float/2addr p2, p4
+
+    float-to-double v2, p2
+
+    invoke-static {v2, v3}, Ljava/lang/Math;->ceil(D)D
+
+    move-result-wide v2
+
+    double-to-float p2, v2
+
+    float-to-int p2, p2
+
+    invoke-virtual {p3, p0, v1, p1, p2}, Landroid/graphics/Rect;->set(IIII)V
+
+    return-void
+
+    :cond_5
+    div-float/2addr p0, p1
+
+    const/high16 p1, 0x3f800000    # 1.0f
+
+    cmpl-float p1, p0, p1
+
+    if-lez p1, :cond_6
+
+    invoke-virtual {p2}, Landroid/graphics/RectF;->height()F
+
+    move-result p1
+
+    mul-float/2addr p1, p0
+
+    invoke-virtual {p2}, Landroid/graphics/RectF;->height()F
+
+    move-result p0
+
+    goto :goto_3
+
+    :cond_6
+    invoke-virtual {p2}, Landroid/graphics/RectF;->width()F
+
+    move-result p1
+
+    invoke-virtual {p2}, Landroid/graphics/RectF;->width()F
+
+    move-result p4
+
+    div-float p0, p4, p0
+
+    :goto_3
+    iget p4, p2, Landroid/graphics/RectF;->left:F
+
+    invoke-virtual {p2}, Landroid/graphics/RectF;->width()F
+
+    move-result v0
+
+    sub-float/2addr v0, p1
+
+    div-float/2addr v0, v1
+
+    add-float/2addr v0, p4
+
+    iget p4, p2, Landroid/graphics/RectF;->top:F
+
+    invoke-virtual {p2}, Landroid/graphics/RectF;->height()F
+
+    move-result p2
+
+    sub-float/2addr p2, p0
+
+    div-float/2addr p2, v1
+
+    add-float/2addr p2, p4
+
+    float-to-double v1, v0
+
+    invoke-static {v1, v2}, Ljava/lang/Math;->floor(D)D
+
+    move-result-wide v1
+
+    double-to-float p4, v1
+
+    float-to-int p4, p4
+
+    float-to-double v1, p2
+
+    invoke-static {v1, v2}, Ljava/lang/Math;->floor(D)D
+
+    move-result-wide v1
+
+    double-to-float v1, v1
+
+    float-to-int v1, v1
+
+    add-float/2addr v0, p1
+
+    float-to-double v2, v0
+
+    invoke-static {v2, v3}, Ljava/lang/Math;->ceil(D)D
+
+    move-result-wide v2
+
+    double-to-float p1, v2
+
+    float-to-int p1, p1
+
+    add-float/2addr p2, p0
+
+    float-to-double v2, p2
+
+    invoke-static {v2, v3}, Ljava/lang/Math;->ceil(D)D
+
+    move-result-wide v2
+
+    double-to-float p0, v2
+
+    float-to-int p0, p0
+
+    invoke-virtual {p3, p4, v1, p1, p0}, Landroid/graphics/Rect;->set(IIII)V
+
+    return-void
+
+    :cond_7
+    iget p0, p2, Landroid/graphics/RectF;->left:F
+
+    float-to-double p0, p0
+
+    invoke-static {p0, p1}, Ljava/lang/Math;->floor(D)D
+
+    move-result-wide p0
+
+    double-to-float p0, p0
+
+    float-to-int p0, p0
+
+    iget p1, p2, Landroid/graphics/RectF;->top:F
+
+    float-to-double v0, p1
+
+    invoke-static {v0, v1}, Ljava/lang/Math;->floor(D)D
+
+    move-result-wide v0
+
+    double-to-float p1, v0
+
+    float-to-int p1, p1
+
+    iget p4, p2, Landroid/graphics/RectF;->right:F
+
+    float-to-double v0, p4
+
+    invoke-static {v0, v1}, Ljava/lang/Math;->ceil(D)D
+
+    move-result-wide v0
+
+    double-to-float p4, v0
+
+    float-to-int p4, p4
+
+    iget p2, p2, Landroid/graphics/RectF;->bottom:F
+
+    float-to-double v0, p2
+
+    invoke-static {v0, v1}, Ljava/lang/Math;->ceil(D)D
+
+    move-result-wide v0
+
+    double-to-float p2, v0
+
+    float-to-int p2, p2
+
+    invoke-virtual {p3, p0, p1, p4, p2}, Landroid/graphics/Rect;->set(IIII)V
+
+    return-void
+.end method
+
+.method private static final sharedPaintWithAlpha_delegate$lambda$0()Landroid/graphics/Paint;
+    .locals 1
+
+    new-instance v0, Landroid/graphics/Paint;
+
+    invoke-direct {v0}, Landroid/graphics/Paint;-><init>()V
+
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public attach(Landroid/view/View;)V
+    .locals 6
+
+    invoke-virtual {p0}, Landroid/text/style/DynamicDrawableSpan;->getDrawable()Landroid/graphics/drawable/Drawable;
+
+    move-result-object v0
+
+    iget-object v1, p0, Lone/me/sdk/uikit/common/span/FitFontImageSpan;->lastAttachedViews:Ljava/util/WeakHashMap;
+
+    sget-object v2, Lpem;->a:Lpem;
+
+    invoke-virtual {v1, p1, v2}, Ljava/util/WeakHashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    const/4 v2, 0x0
+
+    if-eqz v1, :cond_0
+
+    const/4 v1, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    move v1, v2
+
+    :goto_0
+    invoke-virtual {v0}, Landroid/graphics/drawable/Drawable;->getCallback()Landroid/graphics/drawable/Drawable$Callback;
+
+    move-result-object v3
+
+    iget-object v4, p0, Lone/me/sdk/uikit/common/span/FitFontImageSpan;->sharedSpanCallback:Lul8;
+
+    const/4 v5, 0x0
+
+    if-ne v3, v4, :cond_3
+
+    if-eqz v1, :cond_3
+
+    iget-object p0, p0, Lone/me/sdk/uikit/common/span/FitFontImageSpan;->tag:Ljava/lang/String;
+
+    sget-object v1, Lv5p;->f:Lzke;
+
+    if-eqz v1, :cond_1
+
+    sget-object v2, Lreb;->d:Lreb;
+
+    invoke-virtual {v1, v2}, Lzke;->c(Lreb;)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_1
+
+    const-string v3, "attach: was attached before and callback not changed"
+
+    invoke-virtual {v1, v2, p0, v3, v5}, Lzke;->d(Lreb;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    :cond_1
+    instance-of p0, v0, Lwgn;
+
+    if-eqz p0, :cond_2
+
+    move-object v5, v0
+
+    check-cast v5, Lwgn;
+
+    :cond_2
+    if-eqz v5, :cond_b
+
+    invoke-interface {v5, p1}, Lwgn;->a(Landroid/view/View;)V
+
+    return-void
+
+    :cond_3
+    invoke-virtual {v0, v4}, Landroid/graphics/drawable/Drawable;->setCallback(Landroid/graphics/drawable/Drawable$Callback;)V
+
+    invoke-virtual {v0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
+
+    instance-of p0, v0, Landroid/graphics/drawable/Animatable;
+
+    if-eqz p0, :cond_4
+
+    move-object p0, v0
+
+    check-cast p0, Landroid/graphics/drawable/Animatable;
+
+    goto :goto_1
+
+    :cond_4
+    move-object p0, v5
+
+    :goto_1
+    if-eqz p0, :cond_5
+
+    invoke-interface {p0}, Landroid/graphics/drawable/Animatable;->start()V
+
+    :cond_5
+    instance-of p0, v0, Lwgn;
+
+    if-eqz p0, :cond_6
+
+    move-object p0, v0
+
+    check-cast p0, Lwgn;
+
+    goto :goto_2
+
+    :cond_6
+    move-object p0, v5
+
+    :goto_2
+    if-eqz p0, :cond_7
+
+    invoke-interface {p0, p1}, Lwgn;->a(Landroid/view/View;)V
+
+    :cond_7
+    instance-of p0, v0, Landroid/graphics/drawable/LayerDrawable;
+
+    if-eqz p0, :cond_8
+
+    check-cast v0, Landroid/graphics/drawable/LayerDrawable;
+
+    goto :goto_3
+
+    :cond_8
+    move-object v0, v5
+
+    :goto_3
+    if-eqz v0, :cond_b
+
+    invoke-virtual {v0}, Landroid/graphics/drawable/LayerDrawable;->getNumberOfLayers()I
+
+    move-result p0
+
+    :goto_4
+    if-ge v2, p0, :cond_b
+
+    invoke-virtual {v0, v2}, Landroid/graphics/drawable/LayerDrawable;->getDrawable(I)Landroid/graphics/drawable/Drawable;
+
+    move-result-object v1
+
+    instance-of v3, v1, Lwgn;
+
+    if-eqz v3, :cond_9
+
+    check-cast v1, Lwgn;
+
+    goto :goto_5
+
+    :cond_9
+    move-object v1, v5
+
+    :goto_5
+    if-eqz v1, :cond_a
+
+    invoke-interface {v1, p1}, Lwgn;->a(Landroid/view/View;)V
+
+    :cond_a
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_4
+
+    :cond_b
+    return-void
+.end method
+
+.method public detach(Landroid/view/View;)V
+    .locals 5
+
+    iget-object v0, p0, Lone/me/sdk/uikit/common/span/FitFontImageSpan;->lastAttachedViews:Ljava/util/WeakHashMap;
+
+    invoke-virtual {v0, p1}, Ljava/util/WeakHashMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+
+    iget-object v0, p0, Lone/me/sdk/uikit/common/span/FitFontImageSpan;->lastAttachedViews:Ljava/util/WeakHashMap;
+
+    invoke-virtual {v0}, Ljava/util/WeakHashMap;->isEmpty()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_9
+
+    invoke-virtual {p0}, Landroid/text/style/DynamicDrawableSpan;->getDrawable()Landroid/graphics/drawable/Drawable;
+
+    move-result-object v0
+
+    instance-of v1, v0, Landroid/graphics/drawable/Animatable;
+
+    const/4 v2, 0x0
+
+    if-eqz v1, :cond_0
+
+    move-object v1, v0
+
+    check-cast v1, Landroid/graphics/drawable/Animatable;
+
+    goto :goto_0
+
+    :cond_0
+    move-object v1, v2
+
+    :goto_0
+    if-eqz v1, :cond_1
+
+    invoke-interface {v1}, Landroid/graphics/drawable/Animatable;->stop()V
+
+    :cond_1
+    iget-object p0, p0, Lone/me/sdk/uikit/common/span/FitFontImageSpan;->sharedSpanCallback:Lul8;
+
+    invoke-virtual {p0}, Lul8;->a()V
+
+    instance-of p0, v0, Lwgn;
+
+    if-eqz p0, :cond_2
+
+    move-object p0, v0
+
+    check-cast p0, Lwgn;
+
+    goto :goto_1
+
+    :cond_2
+    move-object p0, v2
+
+    :goto_1
+    if-eqz p0, :cond_3
+
+    invoke-interface {p0, p1}, Lwgn;->c(Landroid/view/View;)V
+
+    :cond_3
+    instance-of p0, v0, Landroid/graphics/drawable/LayerDrawable;
+
+    if-eqz p0, :cond_4
+
+    check-cast v0, Landroid/graphics/drawable/LayerDrawable;
+
+    goto :goto_2
+
+    :cond_4
+    move-object v0, v2
+
+    :goto_2
+    const/4 p0, 0x0
+
+    if-eqz v0, :cond_5
+
+    invoke-virtual {v0}, Landroid/graphics/drawable/LayerDrawable;->getNumberOfLayers()I
+
+    move-result v1
+
+    goto :goto_3
+
+    :cond_5
+    move v1, p0
+
+    :goto_3
+    if-ge p0, v1, :cond_9
+
+    if-eqz v0, :cond_6
+
+    invoke-virtual {v0, p0}, Landroid/graphics/drawable/LayerDrawable;->getDrawable(I)Landroid/graphics/drawable/Drawable;
+
+    move-result-object v3
+
+    goto :goto_4
+
+    :cond_6
+    move-object v3, v2
+
+    :goto_4
+    instance-of v4, v3, Lwgn;
+
+    if-eqz v4, :cond_7
+
+    check-cast v3, Lwgn;
+
+    goto :goto_5
+
+    :cond_7
+    move-object v3, v2
+
+    :goto_5
+    if-eqz v3, :cond_8
+
+    invoke-interface {v3, p1}, Lwgn;->c(Landroid/view/View;)V
+
+    :cond_8
+    add-int/lit8 p0, p0, 0x1
+
+    goto :goto_3
+
+    :cond_9
+    return-void
+.end method
+
+.method public draw(Landroid/graphics/Canvas;Ljava/lang/CharSequence;IIFIIILandroid/graphics/Paint;)V
+    .locals 0
+
+    invoke-virtual {p1}, Landroid/graphics/Canvas;->save()I
+
+    move-result p2
+
+    int-to-float p3, p6
+
+    :try_start_0
+    invoke-virtual {p1, p5, p3}, Landroid/graphics/Canvas;->translate(FF)V
+
+    iget-object p3, p0, Lone/me/sdk/uikit/common/span/FitFontImageSpan;->fontRect:Landroid/graphics/RectF;
+
+    invoke-virtual {p1, p3}, Landroid/graphics/Canvas;->clipRect(Landroid/graphics/RectF;)Z
+
+    invoke-virtual {p0}, Landroid/text/style/DynamicDrawableSpan;->getDrawable()Landroid/graphics/drawable/Drawable;
+
+    move-result-object p3
+
+    iget-boolean p0, p0, Lone/me/sdk/uikit/common/span/FitFontImageSpan;->usePaintAlpha:Z
+
+    if-eqz p0, :cond_0
+
+    instance-of p4, p3, Landroid/graphics/drawable/BitmapDrawable;
+
+    if-eqz p4, :cond_0
+
+    move-object p0, p3
+
+    check-cast p0, Landroid/graphics/drawable/BitmapDrawable;
+
+    invoke-virtual {p0}, Landroid/graphics/drawable/BitmapDrawable;->getBitmap()Landroid/graphics/Bitmap;
+
+    move-result-object p0
+
+    sget-object p4, Lone/me/sdk/uikit/common/span/FitFontImageSpan;->Companion:Lol8;
+
+    sget-object p5, Lol8;->a:[Lpwa;
+
+    invoke-virtual {p4}, Lol8;->a()Landroid/graphics/Paint;
+
+    move-result-object p5
+
+    move-object p6, p3
+
+    check-cast p6, Landroid/graphics/drawable/BitmapDrawable;
+
+    invoke-virtual {p6}, Landroid/graphics/drawable/BitmapDrawable;->getPaint()Landroid/graphics/Paint;
+
+    move-result-object p6
+
+    invoke-virtual {p5, p6}, Landroid/graphics/Paint;->set(Landroid/graphics/Paint;)V
+
+    invoke-virtual {p4}, Lol8;->a()Landroid/graphics/Paint;
+
+    move-result-object p5
+
+    invoke-virtual {p9}, Landroid/graphics/Paint;->getAlpha()I
+
+    move-result p6
+
+    invoke-virtual {p5, p6}, Landroid/graphics/Paint;->setAlpha(I)V
+
+    check-cast p3, Landroid/graphics/drawable/BitmapDrawable;
+
+    invoke-virtual {p3}, Landroid/graphics/drawable/Drawable;->getBounds()Landroid/graphics/Rect;
+
+    move-result-object p3
+
+    invoke-virtual {p4}, Lol8;->a()Landroid/graphics/Paint;
+
+    move-result-object p5
+
+    const/4 p6, 0x0
+
+    invoke-virtual {p1, p0, p6, p3, p5}, Landroid/graphics/Canvas;->drawBitmap(Landroid/graphics/Bitmap;Landroid/graphics/Rect;Landroid/graphics/Rect;Landroid/graphics/Paint;)V
+
+    invoke-virtual {p4}, Lol8;->a()Landroid/graphics/Paint;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Landroid/graphics/Paint;->reset()V
+
+    goto :goto_0
+
+    :cond_0
+    if-eqz p0, :cond_1
+
+    invoke-virtual {p9}, Landroid/graphics/Paint;->getAlpha()I
+
+    move-result p0
+
+    invoke-virtual {p3, p0}, Landroid/graphics/drawable/Drawable;->setAlpha(I)V
+
+    invoke-virtual {p3, p1}, Landroid/graphics/drawable/Drawable;->draw(Landroid/graphics/Canvas;)V
+
+    goto :goto_0
+
+    :cond_1
+    invoke-virtual {p3, p1}, Landroid/graphics/drawable/Drawable;->draw(Landroid/graphics/Canvas;)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    :goto_0
+    invoke-virtual {p1, p2}, Landroid/graphics/Canvas;->restoreToCount(I)V
+
+    return-void
+
+    :catchall_0
+    move-exception p0
+
+    invoke-virtual {p1, p2}, Landroid/graphics/Canvas;->restoreToCount(I)V
+
+    throw p0
+.end method
+
+.method public equals(Ljava/lang/Object;)Z
+    .locals 4
+
+    const/4 v0, 0x1
+
+    if-ne p0, p1, :cond_0
+
+    return v0
+
+    :cond_0
+    instance-of v1, p1, Lone/me/sdk/uikit/common/span/FitFontImageSpan;
+
+    const/4 v2, 0x0
+
+    if-nez v1, :cond_1
+
+    return v2
+
+    :cond_1
+    iget-object v1, p0, Lone/me/sdk/uikit/common/span/FitFontImageSpan;->scaleType:Lpl8;
+
+    check-cast p1, Lone/me/sdk/uikit/common/span/FitFontImageSpan;
+
+    iget-object v3, p1, Lone/me/sdk/uikit/common/span/FitFontImageSpan;->scaleType:Lpl8;
+
+    if-eq v1, v3, :cond_2
+
+    return v2
+
+    :cond_2
+    invoke-virtual {p0}, Landroid/text/style/DynamicDrawableSpan;->getDrawable()Landroid/graphics/drawable/Drawable;
+
+    move-result-object p0
+
+    invoke-virtual {p1}, Landroid/text/style/DynamicDrawableSpan;->getDrawable()Landroid/graphics/drawable/Drawable;
+
+    move-result-object p1
+
+    invoke-static {p0, p1}, Lybm;->d(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result p0
+
+    if-nez p0, :cond_3
+
+    return v2
+
+    :cond_3
+    return v0
+.end method
+
+.method public final getFontRect()Landroid/graphics/RectF;
+    .locals 0
+
+    iget-object p0, p0, Lone/me/sdk/uikit/common/span/FitFontImageSpan;->fontRect:Landroid/graphics/RectF;
+
+    return-object p0
+.end method
+
+.method public final getNeedCustomScale()Z
+    .locals 0
+
+    iget-boolean p0, p0, Lone/me/sdk/uikit/common/span/FitFontImageSpan;->needCustomScale:Z
+
+    return p0
+.end method
+
+.method public final getScaleType()Lpl8;
+    .locals 0
+
+    iget-object p0, p0, Lone/me/sdk/uikit/common/span/FitFontImageSpan;->scaleType:Lpl8;
+
+    return-object p0
+.end method
+
+.method public getSize(Landroid/graphics/Paint;Ljava/lang/CharSequence;IILandroid/graphics/Paint$FontMetricsInt;)I
+    .locals 3
+
+    invoke-virtual {p0}, Landroid/text/style/DynamicDrawableSpan;->getDrawable()Landroid/graphics/drawable/Drawable;
+
+    move-result-object p2
+
+    invoke-virtual {p1}, Landroid/graphics/Paint;->getFontMetricsInt()Landroid/graphics/Paint$FontMetricsInt;
+
+    move-result-object p1
+
+    iget p3, p1, Landroid/graphics/Paint$FontMetricsInt;->descent:I
+
+    iget p4, p1, Landroid/graphics/Paint$FontMetricsInt;->ascent:I
+
+    sub-int/2addr p3, p4
+
+    invoke-static {p3}, Ljava/lang/Math;->abs(I)I
+
+    move-result p3
+
+    iget p4, p0, Lone/me/sdk/uikit/common/span/FitFontImageSpan;->customHeight:I
+
+    if-gtz p4, :cond_0
+
+    invoke-virtual {p2}, Landroid/graphics/drawable/Drawable;->getIntrinsicWidth()I
+
+    move-result p4
+
+    :cond_0
+    iget v0, p0, Lone/me/sdk/uikit/common/span/FitFontImageSpan;->customHeight:I
+
+    if-gtz v0, :cond_1
+
+    invoke-virtual {p2}, Landroid/graphics/drawable/Drawable;->getIntrinsicHeight()I
+
+    move-result v0
+
+    :cond_1
+    iget-object v1, p0, Lone/me/sdk/uikit/common/span/FitFontImageSpan;->fontRect:Landroid/graphics/RectF;
+
+    int-to-float p3, p3
+
+    const/4 v2, 0x0
+
+    invoke-virtual {v1, v2, v2, p3, p3}, Landroid/graphics/RectF;->set(FFFF)V
+
+    iget-object p3, p0, Lone/me/sdk/uikit/common/span/FitFontImageSpan;->tempRect:Landroid/graphics/RectF;
+
+    int-to-float p4, p4
+
+    int-to-float v0, v0
+
+    invoke-virtual {p3, v2, v2, p4, v0}, Landroid/graphics/RectF;->set(FFFF)V
+
+    iget-object p3, p0, Lone/me/sdk/uikit/common/span/FitFontImageSpan;->tempRect:Landroid/graphics/RectF;
+
+    iget-object p4, p0, Lone/me/sdk/uikit/common/span/FitFontImageSpan;->fontRect:Landroid/graphics/RectF;
+
+    iget-object v0, p0, Lone/me/sdk/uikit/common/span/FitFontImageSpan;->drawableRect:Landroid/graphics/Rect;
+
+    iget-object v1, p0, Lone/me/sdk/uikit/common/span/FitFontImageSpan;->customScaleType:Lpl8;
+
+    invoke-direct {p0, p3, p4, v0, v1}, Lone/me/sdk/uikit/common/span/FitFontImageSpan;->scaleRect(Landroid/graphics/RectF;Landroid/graphics/RectF;Landroid/graphics/Rect;Lpl8;)V
+
+    iget-object p3, p0, Lone/me/sdk/uikit/common/span/FitFontImageSpan;->drawableRect:Landroid/graphics/Rect;
+
+    invoke-virtual {p2, p3}, Landroid/graphics/drawable/Drawable;->setBounds(Landroid/graphics/Rect;)V
+
+    if-eqz p5, :cond_2
+
+    iget p2, p1, Landroid/graphics/Paint$FontMetricsInt;->top:I
+
+    iput p2, p5, Landroid/graphics/Paint$FontMetricsInt;->top:I
+
+    iget p2, p1, Landroid/graphics/Paint$FontMetricsInt;->ascent:I
+
+    iput p2, p5, Landroid/graphics/Paint$FontMetricsInt;->ascent:I
+
+    iget p2, p1, Landroid/graphics/Paint$FontMetricsInt;->descent:I
+
+    iput p2, p5, Landroid/graphics/Paint$FontMetricsInt;->descent:I
+
+    iget p2, p1, Landroid/graphics/Paint$FontMetricsInt;->bottom:I
+
+    iput p2, p5, Landroid/graphics/Paint$FontMetricsInt;->bottom:I
+
+    iget p1, p1, Landroid/graphics/Paint$FontMetricsInt;->leading:I
+
+    iput p1, p5, Landroid/graphics/Paint$FontMetricsInt;->leading:I
+
+    :cond_2
+    iget-object p0, p0, Lone/me/sdk/uikit/common/span/FitFontImageSpan;->fontRect:Landroid/graphics/RectF;
+
+    iget p0, p0, Landroid/graphics/RectF;->right:F
+
+    float-to-int p0, p0
+
+    return p0
+.end method
+
+.method public hashCode()I
+    .locals 1
+
+    invoke-virtual {p0}, Landroid/text/style/DynamicDrawableSpan;->getDrawable()Landroid/graphics/drawable/Drawable;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/Object;->hashCode()I
+
+    move-result v0
+
+    iget-object p0, p0, Lone/me/sdk/uikit/common/span/FitFontImageSpan;->scaleType:Lpl8;
+
+    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
+
+    move-result p0
+
+    mul-int/lit8 p0, p0, 0x1f
+
+    add-int/2addr p0, v0
+
+    return p0
+.end method
+
+.method public onThemeChanged(Lcse;)V
+    .locals 1
+
+    invoke-virtual {p0}, Landroid/text/style/DynamicDrawableSpan;->getDrawable()Landroid/graphics/drawable/Drawable;
+
+    move-result-object p0
+
+    instance-of v0, p0, Lrql;
+
+    if-eqz v0, :cond_0
+
+    check-cast p0, Lrql;
+
+    goto :goto_0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    :goto_0
+    if-eqz p0, :cond_1
+
+    invoke-interface {p0, p1}, Lrql;->onThemeChanged(Lcse;)V
+
+    :cond_1
+    return-void
+.end method
+
+.method public final setNeedCustomScale(Z)V
+    .locals 0
+
+    iput-boolean p1, p0, Lone/me/sdk/uikit/common/span/FitFontImageSpan;->needCustomScale:Z
+
+    return-void
+.end method
+
+.method public final setOverrideAlpha(Z)V
+    .locals 1
+
+    invoke-virtual {p0}, Landroid/text/style/DynamicDrawableSpan;->getDrawable()Landroid/graphics/drawable/Drawable;
+
+    move-result-object p0
+
+    instance-of v0, p0, Lwgn;
+
+    if-eqz v0, :cond_0
+
+    check-cast p0, Lwgn;
+
+    goto :goto_0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    :goto_0
+    if-eqz p0, :cond_1
+
+    invoke-interface {p0, p1}, Lwgn;->b(Z)V
+
+    :cond_1
+    return-void
+.end method
+
+.method public final updateDrawableSize(ILpl8;Z)V
+    .locals 5
+
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/Class;->getName()Ljava/lang/String;
+
+    move-result-object v0
+
+    sget-object v1, Lv5p;->f:Lzke;
+
+    if-eqz v1, :cond_0
+
+    sget-object v2, Lreb;->d:Lreb;
+
+    invoke-virtual {v1, v2}, Lzke;->c(Lreb;)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_0
+
+    const-string v3, "updateDrawableSize: "
+
+    invoke-static {p1, v3}, Lish;->j(ILjava/lang/String;)Ljava/lang/String;
+
+    move-result-object v3
+
+    const/4 v4, 0x0
+
+    invoke-virtual {v1, v2, v0, v3, v4}, Lzke;->d(Lreb;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    :cond_0
+    iget v0, p0, Lone/me/sdk/uikit/common/span/FitFontImageSpan;->customHeight:I
+
+    if-ne v0, p1, :cond_1
+
+    iget-object v0, p0, Lone/me/sdk/uikit/common/span/FitFontImageSpan;->customScaleType:Lpl8;
+
+    if-ne v0, p2, :cond_1
+
+    iget-boolean v0, p0, Lone/me/sdk/uikit/common/span/FitFontImageSpan;->needCustomScale:Z
+
+    if-eq v0, p3, :cond_2
+
+    :cond_1
+    iput p1, p0, Lone/me/sdk/uikit/common/span/FitFontImageSpan;->customHeight:I
+
+    iput-object p2, p0, Lone/me/sdk/uikit/common/span/FitFontImageSpan;->customScaleType:Lpl8;
+
+    iput-boolean p3, p0, Lone/me/sdk/uikit/common/span/FitFontImageSpan;->needCustomScale:Z
+
+    if-lez p1, :cond_2
+
+    invoke-virtual {p0}, Landroid/text/style/DynamicDrawableSpan;->getDrawable()Landroid/graphics/drawable/Drawable;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
+
+    :cond_2
+    return-void
+.end method

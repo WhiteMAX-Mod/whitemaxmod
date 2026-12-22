@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<splits>
+    <module name="">
+        <language>
+            <entry key="be" split="" />
+            <entry key="en" split="" />
+            <entry key="es" split="" />
+            <entry key="fr" split="" />
+            <entry key="kk" split="" />
+            <entry key="ky" split="" />
+            <entry key="pt" split="" />
+            <entry key="ru" split="" />
+            <entry key="uz" split="" />
+        </language>
+    </module>
+</splits>

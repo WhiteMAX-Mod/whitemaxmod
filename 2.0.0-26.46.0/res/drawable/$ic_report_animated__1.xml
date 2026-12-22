@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<objectAnimator android:interpolator="@android:anim/linear_interpolator" android:duration="1033" android:startOffset="167"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <propertyValuesHolder android:propertyName="translateY">
+        <keyframe android:value="109.333" android:fraction="0.0" />
+        <keyframe android:value="95.333" android:interpolator="@drawable/$ic_report_animated__2" android:fraction="0.24201" />
+        <keyframe android:value="109.333" android:interpolator="@drawable/$ic_report_animated__3" android:fraction="0.40368" />
+        <keyframe android:value="113.833" android:fraction="0.48394" />
+        <keyframe android:value="108.333" android:fraction="0.64461" />
+        <keyframe android:value="109.333" android:fraction="0.72525" />
+        <keyframe android:value="109.833" android:fraction="0.80648" />
+        <keyframe android:value="109.133" android:fraction="0.96834" />
+        <keyframe android:value="109.333" android:fraction="1.0" />
+    </propertyValuesHolder>
+</objectAnimator>

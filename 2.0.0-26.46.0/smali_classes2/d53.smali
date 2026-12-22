@@ -1,0 +1,839 @@
+.class public final synthetic Ld53;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lt59;
+
+
+# instance fields
+.field public final synthetic a:B
+
+.field public final synthetic b:Le53;
+
+
+# direct methods
+.method public synthetic constructor <init>(Le53;B)V
+    .locals 0
+
+    iput-byte p2, p0, Ld53;->a:B
+
+    iput-object p1, p0, Ld53;->b:Le53;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final d()Ljava/lang/Object;
+    .locals 7
+
+    iget-byte v0, p0, Ld53;->a:B
+
+    const/16 v1, 0x1c
+
+    const-string v2, "Camera-"
+
+    sget-object v3, Lur7;->a:Lur7;
+
+    const-string v4, "CXCP"
+
+    sget-object v5, Lgs7;->a:Lgs7;
+
+    iget-object p0, p0, Ld53;->b:Le53;
+
+    packed-switch v0, :pswitch_data_0
+
+    iget-object v0, p0, Le53;->a:Ljava/lang/String;
+
+    sget v6, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    if-lt v6, v1, :cond_1
+
+    :try_start_0
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v2, "#availableSessionKeys"
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+    :try_end_0
+    .catch Ljava/lang/AssertionError; {:try_start_0 .. :try_end_0} :catch_0
+
+    :try_start_1
+    invoke-static {v1}, Landroid/os/Trace;->beginSection(Ljava/lang/String;)V
+
+    iget-object p0, p0, Le53;->b:Landroid/hardware/camera2/CameraCharacteristics;
+
+    invoke-static {p0}, Lo4;->D(Landroid/hardware/camera2/CameraCharacteristics;)Ljava/util/List;
+
+    move-result-object p0
+
+    if-eqz p0, :cond_0
+
+    move-object v3, p0
+
+    :cond_0
+    check-cast v3, Ljava/lang/Iterable;
+
+    invoke-static {v3}, Lo65;->p1(Ljava/lang/Iterable;)Ljava/util/Set;
+
+    move-result-object p0
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    :try_start_2
+    invoke-static {}, Landroid/os/Trace;->endSection()V
+
+    move-object v5, p0
+
+    goto :goto_0
+
+    :catchall_0
+    move-exception p0
+
+    invoke-static {}, Landroid/os/Trace;->endSection()V
+
+    throw p0
+    :try_end_2
+    .catch Ljava/lang/AssertionError; {:try_start_2 .. :try_end_2} :catch_0
+
+    :catch_0
+    move-exception p0
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    const-string v2, "Failed to getAvailableSessionKeys from Camera-"
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v4, v0, p0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+
+    :cond_1
+    :goto_0
+    return-object v5
+
+    :pswitch_0
+    iget-object v0, p0, Le53;->a:Ljava/lang/String;
+
+    sget v1, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    const/16 v6, 0x23
+
+    if-lt v1, v6, :cond_3
+
+    :try_start_3
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v2, "#getAvailableSessionCharacteristicsKeys"
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+    :try_end_3
+    .catch Ljava/lang/AssertionError; {:try_start_3 .. :try_end_3} :catch_1
+
+    :try_start_4
+    invoke-static {v1}, Landroid/os/Trace;->beginSection(Ljava/lang/String;)V
+
+    iget-object p0, p0, Le53;->b:Landroid/hardware/camera2/CameraCharacteristics;
+
+    invoke-static {p0}, Lrt;->i(Landroid/hardware/camera2/CameraCharacteristics;)Ljava/util/List;
+
+    move-result-object p0
+
+    if-eqz p0, :cond_2
+
+    move-object v3, p0
+
+    :cond_2
+    check-cast v3, Ljava/lang/Iterable;
+
+    invoke-static {v3}, Lo65;->p1(Ljava/lang/Iterable;)Ljava/util/Set;
+
+    move-result-object p0
+    :try_end_4
+    .catchall {:try_start_4 .. :try_end_4} :catchall_1
+
+    :try_start_5
+    invoke-static {}, Landroid/os/Trace;->endSection()V
+
+    move-object v5, p0
+
+    goto :goto_1
+
+    :catchall_1
+    move-exception p0
+
+    invoke-static {}, Landroid/os/Trace;->endSection()V
+
+    throw p0
+    :try_end_5
+    .catch Ljava/lang/AssertionError; {:try_start_5 .. :try_end_5} :catch_1
+
+    :catch_1
+    move-exception p0
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    const-string v2, "Failed to getAvailableSessionCharacteristicsKeys from Camera-"
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v4, v0, p0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+
+    :cond_3
+    :goto_1
+    return-object v5
+
+    :pswitch_1
+    iget-object v0, p0, Le53;->a:Ljava/lang/String;
+
+    sget v6, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    if-lt v6, v1, :cond_5
+
+    :try_start_6
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v2, "#availablePhysicalCameraRequestKeys"
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+    :try_end_6
+    .catch Ljava/lang/AssertionError; {:try_start_6 .. :try_end_6} :catch_2
+
+    :try_start_7
+    invoke-static {v1}, Landroid/os/Trace;->beginSection(Ljava/lang/String;)V
+
+    iget-object p0, p0, Le53;->b:Landroid/hardware/camera2/CameraCharacteristics;
+
+    invoke-static {p0}, Lo4;->m(Landroid/hardware/camera2/CameraCharacteristics;)Ljava/util/List;
+
+    move-result-object p0
+
+    if-eqz p0, :cond_4
+
+    move-object v3, p0
+
+    :cond_4
+    check-cast v3, Ljava/lang/Iterable;
+
+    invoke-static {v3}, Lo65;->p1(Ljava/lang/Iterable;)Ljava/util/Set;
+
+    move-result-object p0
+    :try_end_7
+    .catchall {:try_start_7 .. :try_end_7} :catchall_2
+
+    :try_start_8
+    invoke-static {}, Landroid/os/Trace;->endSection()V
+
+    move-object v5, p0
+
+    goto :goto_2
+
+    :catchall_2
+    move-exception p0
+
+    invoke-static {}, Landroid/os/Trace;->endSection()V
+
+    throw p0
+    :try_end_8
+    .catch Ljava/lang/AssertionError; {:try_start_8 .. :try_end_8} :catch_2
+
+    :catch_2
+    move-exception p0
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    const-string v2, "Failed to getAvailablePhysicalCameraRequestKeys from Camera-"
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v4, v0, p0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+
+    :cond_5
+    :goto_2
+    return-object v5
+
+    :pswitch_2
+    iget-object v0, p0, Le53;->a:Ljava/lang/String;
+
+    const-string v2, "Failed to getPhysicalCameraIds from "
+
+    const-string v3, "Loaded physicalCameraIds from "
+
+    sget v6, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    if-lt v6, v1, :cond_7
+
+    :try_start_9
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-static {v0}, Ls93;->b(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v6
+
+    invoke-virtual {v1, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v6, "#physicalCameraIds"
+
+    invoke-virtual {v1, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+    :try_end_9
+    .catch Ljava/lang/AssertionError; {:try_start_9 .. :try_end_9} :catch_4
+    .catch Ljava/lang/NullPointerException; {:try_start_9 .. :try_end_9} :catch_3
+
+    :try_start_a
+    invoke-static {v1}, Landroid/os/Trace;->beginSection(Ljava/lang/String;)V
+
+    iget-object p0, p0, Le53;->b:Landroid/hardware/camera2/CameraCharacteristics;
+
+    invoke-static {p0}, Lo4;->o(Landroid/hardware/camera2/CameraCharacteristics;)Ljava/util/Set;
+
+    move-result-object p0
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-static {v0}, Ls93;->b(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v3, ": "
+
+    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v4, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    new-instance v1, Ljava/util/ArrayList;
+
+    const/16 v3, 0xa
+
+    invoke-static {p0, v3}, Lq65;->h0(Ljava/lang/Iterable;I)I
+
+    move-result v3
+
+    invoke-direct {v1, v3}, Ljava/util/ArrayList;-><init>(I)V
+
+    invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    :goto_3
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v3
+
+    if-eqz v3, :cond_6
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, Ljava/lang/String;
+
+    invoke-static {v3}, Ls93;->a(Ljava/lang/String;)V
+
+    new-instance v6, Ls93;
+
+    invoke-direct {v6, v3}, Ls93;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, v6}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    goto :goto_3
+
+    :cond_6
+    invoke-static {v1}, Lo65;->p1(Ljava/lang/Iterable;)Ljava/util/Set;
+
+    move-result-object p0
+    :try_end_a
+    .catchall {:try_start_a .. :try_end_a} :catchall_3
+
+    :try_start_b
+    invoke-static {}, Landroid/os/Trace;->endSection()V
+
+    move-object v5, p0
+
+    goto :goto_4
+
+    :catchall_3
+    move-exception p0
+
+    invoke-static {}, Landroid/os/Trace;->endSection()V
+
+    throw p0
+    :try_end_b
+    .catch Ljava/lang/AssertionError; {:try_start_b .. :try_end_b} :catch_4
+    .catch Ljava/lang/NullPointerException; {:try_start_b .. :try_end_b} :catch_3
+
+    :catch_3
+    move-exception p0
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-static {v0}, Ls93;->b(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v4, v0, p0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+
+    goto :goto_4
+
+    :catch_4
+    move-exception p0
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-static {v0}, Ls93;->b(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v4, v0, p0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+
+    :cond_7
+    :goto_4
+    return-object v5
+
+    :pswitch_3
+    iget-object v0, p0, Le53;->a:Ljava/lang/String;
+
+    :try_start_c
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-static {v0}, Ls93;->b(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v2, "#availableCaptureResultKeys"
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+    :try_end_c
+    .catch Ljava/lang/AssertionError; {:try_start_c .. :try_end_c} :catch_5
+
+    :try_start_d
+    invoke-static {v1}, Landroid/os/Trace;->beginSection(Ljava/lang/String;)V
+
+    iget-object p0, p0, Le53;->b:Landroid/hardware/camera2/CameraCharacteristics;
+
+    invoke-virtual {p0}, Landroid/hardware/camera2/CameraCharacteristics;->getAvailableCaptureResultKeys()Ljava/util/List;
+
+    move-result-object p0
+
+    if-eqz p0, :cond_8
+
+    move-object v3, p0
+
+    :cond_8
+    check-cast v3, Ljava/lang/Iterable;
+
+    invoke-static {v3}, Lo65;->p1(Ljava/lang/Iterable;)Ljava/util/Set;
+
+    move-result-object p0
+    :try_end_d
+    .catchall {:try_start_d .. :try_end_d} :catchall_4
+
+    :try_start_e
+    invoke-static {}, Landroid/os/Trace;->endSection()V
+
+    move-object v5, p0
+
+    goto :goto_5
+
+    :catchall_4
+    move-exception p0
+
+    invoke-static {}, Landroid/os/Trace;->endSection()V
+
+    throw p0
+    :try_end_e
+    .catch Ljava/lang/AssertionError; {:try_start_e .. :try_end_e} :catch_5
+
+    :catch_5
+    move-exception p0
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    const-string v2, "Failed to getAvailableCaptureResultKeys from "
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-static {v0}, Ls93;->b(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v4, v0, p0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+
+    :goto_5
+    return-object v5
+
+    :pswitch_4
+    iget-object v0, p0, Le53;->a:Ljava/lang/String;
+
+    :try_start_f
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-static {v0}, Ls93;->b(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v2, "#availableCaptureRequestKeys"
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+    :try_end_f
+    .catch Ljava/lang/AssertionError; {:try_start_f .. :try_end_f} :catch_6
+
+    :try_start_10
+    invoke-static {v1}, Landroid/os/Trace;->beginSection(Ljava/lang/String;)V
+
+    iget-object p0, p0, Le53;->b:Landroid/hardware/camera2/CameraCharacteristics;
+
+    invoke-virtual {p0}, Landroid/hardware/camera2/CameraCharacteristics;->getAvailableCaptureRequestKeys()Ljava/util/List;
+
+    move-result-object p0
+
+    if-eqz p0, :cond_9
+
+    move-object v3, p0
+
+    :cond_9
+    check-cast v3, Ljava/lang/Iterable;
+
+    invoke-static {v3}, Lo65;->p1(Ljava/lang/Iterable;)Ljava/util/Set;
+
+    move-result-object p0
+    :try_end_10
+    .catchall {:try_start_10 .. :try_end_10} :catchall_5
+
+    :try_start_11
+    invoke-static {}, Landroid/os/Trace;->endSection()V
+
+    move-object v5, p0
+
+    goto :goto_6
+
+    :catchall_5
+    move-exception p0
+
+    invoke-static {}, Landroid/os/Trace;->endSection()V
+
+    throw p0
+    :try_end_11
+    .catch Ljava/lang/AssertionError; {:try_start_11 .. :try_end_11} :catch_6
+
+    :catch_6
+    move-exception p0
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    const-string v2, "Failed to getAvailableCaptureRequestKeys from "
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-static {v0}, Ls93;->b(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v4, v0, p0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+
+    :goto_6
+    return-object v5
+
+    :pswitch_5
+    iget-object v0, p0, Le53;->a:Ljava/lang/String;
+
+    :try_start_12
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-static {v0}, Ls93;->b(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v2, "#keys"
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+    :try_end_12
+    .catch Ljava/lang/AssertionError; {:try_start_12 .. :try_end_12} :catch_7
+
+    :try_start_13
+    invoke-static {v1}, Landroid/os/Trace;->beginSection(Ljava/lang/String;)V
+
+    iget-object p0, p0, Le53;->b:Landroid/hardware/camera2/CameraCharacteristics;
+
+    invoke-virtual {p0}, Landroid/hardware/camera2/CameraCharacteristics;->getKeys()Ljava/util/List;
+
+    move-result-object p0
+
+    if-eqz p0, :cond_a
+
+    move-object v3, p0
+
+    :cond_a
+    check-cast v3, Ljava/lang/Iterable;
+
+    invoke-static {v3}, Lo65;->p1(Ljava/lang/Iterable;)Ljava/util/Set;
+
+    move-result-object p0
+    :try_end_13
+    .catchall {:try_start_13 .. :try_end_13} :catchall_6
+
+    :try_start_14
+    invoke-static {}, Landroid/os/Trace;->endSection()V
+
+    move-object v5, p0
+
+    goto :goto_7
+
+    :catchall_6
+    move-exception p0
+
+    invoke-static {}, Landroid/os/Trace;->endSection()V
+
+    throw p0
+    :try_end_14
+    .catch Ljava/lang/AssertionError; {:try_start_14 .. :try_end_14} :catch_7
+
+    :catch_7
+    move-exception p0
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    const-string v2, "Failed to getKeys from "
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-static {v0}, Ls93;->b(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const/16 v0, 0x7d
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v4, v0, p0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+
+    :goto_7
+    return-object v5
+
+    :pswitch_6
+    iget-object v0, p0, Le53;->a:Ljava/lang/String;
+
+    :try_start_15
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-static {v0}, Ls93;->b(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v2, "#supportedExtensions"
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+    :try_end_15
+    .catch Ljava/lang/AssertionError; {:try_start_15 .. :try_end_15} :catch_8
+
+    :try_start_16
+    invoke-static {v1}, Landroid/os/Trace;->beginSection(Ljava/lang/String;)V
+
+    iget-object p0, p0, Le53;->c:Lc63;
+
+    sget v1, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    const/16 v2, 0x1f
+
+    if-lt v1, v2, :cond_b
+
+    invoke-virtual {p0, v0}, Lc63;->d(Ljava/lang/String;)Landroid/hardware/camera2/CameraExtensionCharacteristics;
+
+    move-result-object p0
+
+    invoke-static {p0}, Lpk;->k(Landroid/hardware/camera2/CameraExtensionCharacteristics;)Ljava/util/List;
+
+    move-result-object p0
+
+    check-cast p0, Ljava/lang/Iterable;
+
+    invoke-static {p0}, Lo65;->p1(Ljava/lang/Iterable;)Ljava/util/Set;
+
+    move-result-object p0
+    :try_end_16
+    .catchall {:try_start_16 .. :try_end_16} :catchall_7
+
+    goto :goto_8
+
+    :cond_b
+    move-object p0, v5
+
+    :goto_8
+    :try_start_17
+    invoke-static {}, Landroid/os/Trace;->endSection()V
+
+    move-object v5, p0
+
+    goto :goto_9
+
+    :catchall_7
+    move-exception p0
+
+    invoke-static {}, Landroid/os/Trace;->endSection()V
+
+    throw p0
+    :try_end_17
+    .catch Ljava/lang/AssertionError; {:try_start_17 .. :try_end_17} :catch_8
+
+    :catch_8
+    move-exception p0
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    const-string v2, "Failed to getSupportedExtensions from Camera-"
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-static {v0}, Ls93;->b(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v4, v0, p0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+
+    :goto_9
+    return-object v5
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_6
+        :pswitch_5
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method

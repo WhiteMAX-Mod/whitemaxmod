@@ -1,0 +1,139 @@
+.class public final Landroidx/camera/core/internal/compat/quirk/ImageCaptureFailedForSpecificCombinationQuirk;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lmeh;
+
+
+# static fields
+.field public static final a:Ljava/util/HashSet;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 5
+
+    new-instance v0, Ljava/util/HashSet;
+
+    const-string v1, "pixel 5"
+
+    const-string v2, "pixel 5a"
+
+    const-string v3, "pixel 4a"
+
+    const-string v4, "pixel 4a (5g)"
+
+    filled-new-array {v3, v4, v1, v2}, [Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v1}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
+
+    move-result-object v1
+
+    invoke-direct {v0, v1}, Ljava/util/HashSet;-><init>(Ljava/util/Collection;)V
+
+    sput-object v0, Landroidx/camera/core/internal/compat/quirk/ImageCaptureFailedForSpecificCombinationQuirk;->a:Ljava/util/HashSet;
+
+    return-void
+.end method
+
+.method public static e(Ljava/util/LinkedHashSet;)Z
+    .locals 8
+
+    invoke-interface {p0}, Ljava/util/Collection;->size()I
+
+    move-result v0
+
+    const/4 v1, 0x3
+
+    const/4 v2, 0x0
+
+    if-ne v0, v1, :cond_5
+
+    invoke-interface {p0}, Ljava/util/Collection;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    move v0, v2
+
+    move v1, v0
+
+    move v3, v1
+
+    :cond_0
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v4
+
+    const/4 v5, 0x1
+
+    if-eqz v4, :cond_4
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, Ltqm;
+
+    instance-of v6, v4, Lbjg;
+
+    if-eqz v6, :cond_1
+
+    move v0, v5
+
+    goto :goto_0
+
+    :cond_1
+    instance-of v6, v4, Lu1a;
+
+    if-eqz v6, :cond_2
+
+    move v3, v5
+
+    goto :goto_0
+
+    :cond_2
+    iget-object v6, v4, Ltqm;->i:Ltrm;
+
+    sget-object v7, Ltrm;->Z0:Lvs0;
+
+    invoke-interface {v6, v7}, Ltkh;->h(Lvs0;)Z
+
+    move-result v6
+
+    if-eqz v6, :cond_0
+
+    iget-object v1, v4, Ltqm;->i:Ltrm;
+
+    invoke-interface {v1}, Ltrm;->A()Lvrm;
+
+    move-result-object v1
+
+    sget-object v4, Lvrm;->d:Lvrm;
+
+    if-ne v1, v4, :cond_3
+
+    move v1, v5
+
+    goto :goto_0
+
+    :cond_3
+    move v1, v2
+
+    goto :goto_0
+
+    :cond_4
+    if-eqz v0, :cond_5
+
+    if-eqz v1, :cond_5
+
+    if-eqz v3, :cond_5
+
+    return v5
+
+    :cond_5
+    return v2
+.end method

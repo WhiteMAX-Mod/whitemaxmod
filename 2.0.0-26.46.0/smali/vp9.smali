@@ -1,0 +1,450 @@
+.class public interface abstract Lvp9;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# static fields
+.field public static final a:Lqp9;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    sget-object v0, Lqp9;->a:Lqp9;
+
+    sput-object v0, Lvp9;->a:Lqp9;
+
+    return-void
+.end method
+
+.method public static d(Lvp9;JLy16;)Ljava/lang/Object;
+    .locals 5
+
+    instance-of v0, p3, Ltp9;
+
+    if-eqz v0, :cond_0
+
+    move-object v0, p3
+
+    check-cast v0, Ltp9;
+
+    iget v1, v0, Ltp9;->g:I
+
+    const/high16 v2, -0x80000000
+
+    and-int v3, v1, v2
+
+    if-eqz v3, :cond_0
+
+    sub-int/2addr v1, v2
+
+    iput v1, v0, Ltp9;->g:I
+
+    goto :goto_0
+
+    :cond_0
+    new-instance v0, Ltp9;
+
+    invoke-direct {v0, p0, p3}, Ltp9;-><init>(Lvp9;Ly16;)V
+
+    :goto_0
+    iget-object p3, v0, Ltp9;->e:Ljava/lang/Object;
+
+    iget v1, v0, Ltp9;->g:I
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x1
+
+    if-eqz v1, :cond_2
+
+    if-ne v1, v3, :cond_1
+
+    iget-wide p1, v0, Ltp9;->d:J
+
+    invoke-static {p3}, Lok6;->E(Ljava/lang/Object;)V
+
+    goto :goto_1
+
+    :cond_1
+    const-string p0, "call to \'resume\' before \'invoke\' with coroutine"
+
+    invoke-static {p0}, Lu3i;->p(Ljava/lang/String;)V
+
+    return-object v2
+
+    :cond_2
+    invoke-static {p3}, Lok6;->E(Ljava/lang/Object;)V
+
+    iput-wide p1, v0, Ltp9;->d:J
+
+    iput v3, v0, Ltp9;->g:I
+
+    invoke-interface {p0, v0}, Lvp9;->g(Lw16;)Ljava/lang/Object;
+
+    move-result-object p3
+
+    sget-object p0, La86;->a:La86;
+
+    if-ne p3, p0, :cond_3
+
+    return-object p0
+
+    :cond_3
+    :goto_1
+    check-cast p3, Ljava/util/List;
+
+    check-cast p3, Ljava/lang/Iterable;
+
+    new-instance p0, Ljava/util/ArrayList;
+
+    invoke-direct {p0}, Ljava/util/ArrayList;-><init>()V
+
+    invoke-interface {p3}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+
+    move-result-object p3
+
+    :cond_4
+    :goto_2
+    invoke-interface {p3}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_5
+
+    invoke-interface {p3}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v0
+
+    move-object v1, v0
+
+    check-cast v1, Loz4;
+
+    invoke-interface {v1}, Loz4;->a()J
+
+    move-result-wide v3
+
+    cmp-long v1, v3, p1
+
+    if-lez v1, :cond_4
+
+    invoke-virtual {p0, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    goto :goto_2
+
+    :cond_5
+    invoke-virtual {p0}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_8
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v2
+
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_8
+
+    move-object p1, v2
+
+    check-cast p1, Loz4;
+
+    invoke-interface {p1}, Loz4;->c()J
+
+    move-result-wide p1
+
+    :cond_6
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object p3
+
+    move-object v0, p3
+
+    check-cast v0, Loz4;
+
+    invoke-interface {v0}, Loz4;->c()J
+
+    move-result-wide v0
+
+    cmp-long v3, p1, v0
+
+    if-lez v3, :cond_7
+
+    move-object v2, p3
+
+    move-wide p1, v0
+
+    :cond_7
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result p3
+
+    if-nez p3, :cond_6
+
+    :cond_8
+    check-cast v2, Loz4;
+
+    return-object v2
+.end method
+
+.method public static i(Lvp9;JLy16;)Ljava/lang/Object;
+    .locals 5
+
+    instance-of v0, p3, Lup9;
+
+    if-eqz v0, :cond_0
+
+    move-object v0, p3
+
+    check-cast v0, Lup9;
+
+    iget v1, v0, Lup9;->g:I
+
+    const/high16 v2, -0x80000000
+
+    and-int v3, v1, v2
+
+    if-eqz v3, :cond_0
+
+    sub-int/2addr v1, v2
+
+    iput v1, v0, Lup9;->g:I
+
+    goto :goto_0
+
+    :cond_0
+    new-instance v0, Lup9;
+
+    invoke-direct {v0, p0, p3}, Lup9;-><init>(Lvp9;Ly16;)V
+
+    :goto_0
+    iget-object p3, v0, Lup9;->e:Ljava/lang/Object;
+
+    iget v1, v0, Lup9;->g:I
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x1
+
+    if-eqz v1, :cond_2
+
+    if-ne v1, v3, :cond_1
+
+    iget-wide p1, v0, Lup9;->d:J
+
+    invoke-static {p3}, Lok6;->E(Ljava/lang/Object;)V
+
+    goto :goto_1
+
+    :cond_1
+    const-string p0, "call to \'resume\' before \'invoke\' with coroutine"
+
+    invoke-static {p0}, Lu3i;->p(Ljava/lang/String;)V
+
+    return-object v2
+
+    :cond_2
+    invoke-static {p3}, Lok6;->E(Ljava/lang/Object;)V
+
+    iput-wide p1, v0, Lup9;->d:J
+
+    iput v3, v0, Lup9;->g:I
+
+    invoke-interface {p0, v0}, Lvp9;->g(Lw16;)Ljava/lang/Object;
+
+    move-result-object p3
+
+    sget-object p0, La86;->a:La86;
+
+    if-ne p3, p0, :cond_3
+
+    return-object p0
+
+    :cond_3
+    :goto_1
+    check-cast p3, Ljava/util/List;
+
+    check-cast p3, Ljava/lang/Iterable;
+
+    new-instance p0, Ljava/util/ArrayList;
+
+    invoke-direct {p0}, Ljava/util/ArrayList;-><init>()V
+
+    invoke-interface {p3}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+
+    move-result-object p3
+
+    :cond_4
+    :goto_2
+    invoke-interface {p3}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_5
+
+    invoke-interface {p3}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v0
+
+    move-object v1, v0
+
+    check-cast v1, Loz4;
+
+    invoke-interface {v1}, Loz4;->c()J
+
+    move-result-wide v3
+
+    cmp-long v1, v3, p1
+
+    if-gez v1, :cond_4
+
+    invoke-virtual {p0, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    goto :goto_2
+
+    :cond_5
+    invoke-virtual {p0}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_8
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v2
+
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_8
+
+    move-object p1, v2
+
+    check-cast p1, Loz4;
+
+    invoke-interface {p1}, Loz4;->c()J
+
+    move-result-wide p1
+
+    :cond_6
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object p3
+
+    move-object v0, p3
+
+    check-cast v0, Loz4;
+
+    invoke-interface {v0}, Loz4;->c()J
+
+    move-result-wide v0
+
+    cmp-long v3, p1, v0
+
+    if-gez v3, :cond_7
+
+    move-object v2, p3
+
+    move-wide p1, v0
+
+    :cond_7
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result p3
+
+    if-nez p3, :cond_6
+
+    :cond_8
+    check-cast v2, Loz4;
+
+    return-object v2
+.end method
+
+
+# virtual methods
+.method public a()Z
+    .locals 0
+
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public b()Z
+    .locals 0
+
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public c()Z
+    .locals 0
+
+    const/4 p0, 0x1
+
+    return p0
+.end method
+
+.method public e()Ljava/util/Comparator;
+    .locals 0
+
+    sget-object p0, Lvp9;->a:Lqp9;
+
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    sget-object p0, Lqp9;->b:Lkg5;
+
+    return-object p0
+.end method
+
+.method public f()Ljava/util/Comparator;
+    .locals 0
+
+    sget-object p0, Lvp9;->a:Lqp9;
+
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    sget-object p0, Lqp9;->c:Lbv3;
+
+    return-object p0
+.end method
+
+.method public abstract g(Lw16;)Ljava/lang/Object;
+.end method
+
+.method public abstract h(Lw16;)Ljava/lang/Object;
+.end method
+
+.method public j()J
+    .locals 2
+
+    const-wide/16 v0, -0x1
+
+    return-wide v0
+.end method
+
+.method public k(Lw16;)Ljava/lang/Object;
+    .locals 0
+
+    const/4 p0, 0x0
+
+    return-object p0
+.end method
+
+.method public abstract l(Lw16;)Ljava/lang/Object;
+.end method

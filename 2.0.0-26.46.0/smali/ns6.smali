@@ -1,0 +1,109 @@
+.class public final Lns6;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljfb;
+
+
+# instance fields
+.field public final a:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lns6;->a:Ljava/lang/String;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Ljava/lang/String;Ljava/lang/Throwable;)V
+    .locals 0
+
+    iget-object p0, p0, Lns6;->a:Ljava/lang/String;
+
+    invoke-static {p0, p1, p2}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+
+    return-void
+.end method
+
+.method public final b(Ljava/lang/String;)V
+    .locals 1
+
+    const/4 v0, 0x0
+
+    iget-object p0, p0, Lns6;->a:Ljava/lang/String;
+
+    invoke-static {p0, p1, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+
+    return-void
+.end method
+
+.method public final c(Ljava/lang/Object;)Ljfb;
+    .locals 0
+
+    invoke-static {p0, p1}, Lywm;->b(Ljfb;Ljava/lang/Object;)Ljfb;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final d(Ljava/lang/String;Ljava/lang/Throwable;)V
+    .locals 0
+
+    iget-object p0, p0, Lns6;->a:Ljava/lang/String;
+
+    invoke-static {p0, p1, p2}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+
+    return-void
+.end method
+
+.method public final e(Ljava/lang/String;)V
+    .locals 1
+
+    const/4 v0, 0x0
+
+    iget-object p0, p0, Lns6;->a:Ljava/lang/String;
+
+    invoke-static {p0, p1, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+
+    return-void
+.end method
+
+.method public final f(Ljava/lang/String;)Ljfb;
+    .locals 1
+
+    iget-object p0, p0, Lns6;->a:Ljava/lang/String;
+
+    if-eqz p0, :cond_0
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const/16 p0, 0x3a
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    :cond_0
+    new-instance p0, Lns6;
+
+    invoke-direct {p0, p1}, Lns6;-><init>(Ljava/lang/String;)V
+
+    return-object p0
+.end method

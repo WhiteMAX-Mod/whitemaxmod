@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set a:ordering="sequentially"
+  xmlns:a="http://schemas.android.com/apk/res/android" xmlns:b="http://schemas.android.com/aapt">
+    <objectAnimator a:interpolator="@drawable/$ic_coin_avd__11" a:duration="538" a:valueFrom="M14.7 6.4a2.65 5.56 0 0 1 0 11.11" a:valueTo="M15.8 6.4a.38 5.56 0 0 1 0 11.11" a:valueType="pathType" a:propertyName="pathData" />
+    <objectAnimator a:interpolator="@android:anim/linear_interpolator" a:duration="16" a:valueFrom="M15.8 6.4a.38 5.56 0 0 1 0 11.11" a:valueTo="M15.8 6.4a.38 5.56 0 0 1 0 11.11" a:valueType="pathType" a:propertyName="pathData" />
+    <objectAnimator a:interpolator="@drawable/$ic_coin_avd__12" a:duration="175" a:valueFrom="M8.4 6.4a.15 5.56 0 0 0 0 11.11" a:valueTo="M9.6 6.4a2.65 5.56 0 0 0 0 11.11" a:valueType="pathType" a:propertyName="pathData" />
+    <objectAnimator a:interpolator="@drawable/$ic_coin_avd__13" a:duration="144" a:valueFrom="M9.6 6.4a2.65 5.56 0 0 0 0 11.11" a:valueTo="M11.6 6.4a4.66 5.56 0 0 0 0 11.11" a:valueType="pathType" a:propertyName="pathData" />
+    <objectAnimator a:interpolator="@android:anim/linear_interpolator" a:duration="8" a:valueFrom="M11.6 6.4a4.66 5.56 0 0 0 0 11.11" a:valueTo="M11.6 6.4a4.66 5.56 0 0 0 0 11.11" a:valueType="pathType" a:propertyName="pathData" />
+    <objectAnimator a:interpolator="@drawable/$ic_coin_avd__14" a:duration="119" a:valueFrom="M11.9 6.4a4.49 5.56 0 0 0 0 11.11" a:valueTo="M14.9 6.4a2.14 5.56 0 0 0 0 11.11" a:valueType="pathType" a:propertyName="pathData" />
+    <objectAnimator a:interpolator="@drawable/$ic_coin_avd__15" a:duration="127" a:valueFrom="M14.9 6.4a2.14 5.56 0 0 0 0 11.11" a:valueTo="M15.2 6.4a.25 5.56 0 0 0 0 11.11" a:valueType="pathType" a:propertyName="pathData" />
+    <objectAnimator a:interpolator="@android:anim/linear_interpolator" a:duration="9" a:valueFrom="M15.2 6.4a.25 5.56 0 0 0 0 11.11" a:valueTo="M15.2 6.4a.25 5.56 0 0 0 0 11.11" a:valueType="pathType" a:propertyName="pathData" />
+    <objectAnimator a:interpolator="@drawable/$ic_coin_avd__16" a:duration="135" a:valueFrom="M8.7 6.4a.14 5.56 0 0 1 0 11.11" a:valueTo="M9.8 6.4a2.7 5.56 0 0 1 0 11.11" a:valueType="pathType" a:propertyName="pathData" />
+    <objectAnimator a:interpolator="@drawable/$ic_coin_avd__17" a:duration="191" a:valueFrom="M9.8 6.4a2.7 5.56 0 0 1 0 11.11" a:valueTo="M12.1 6.4a5.18 5.56 0 0 1 0 11.11" a:valueType="pathType" a:propertyName="pathData" />
+    <objectAnimator a:interpolator="@android:anim/linear_interpolator" a:duration="16" a:valueFrom="M12.1 6.4a5.18 5.56 0 0 1 0 11.11" a:valueTo="M12.1 6.4a5.18 5.56 0 0 1 0 11.11" a:valueType="pathType" a:propertyName="pathData" />
+    <objectAnimator a:interpolator="@drawable/$ic_coin_avd__18" a:duration="522" a:valueFrom="M12.3 6.4a5.01 5.56 0 0 1 0 11.11" a:valueTo="M14.7 6.4a2.65 5.56 0 0 1 0 11.11" a:valueType="pathType" a:propertyName="pathData" />
+</set>

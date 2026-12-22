@@ -1,0 +1,57 @@
+.class public final Lsb9;
+.super Ly16;
+.source "SourceFile"
+
+
+# instance fields
+.field public d:J
+
+.field public e:Z
+
+.field public f:Ljs3;
+
+.field public synthetic g:Ljava/lang/Object;
+
+.field public final synthetic h:Ltb9;
+
+.field public i:I
+
+
+# direct methods
+.method public constructor <init>(Ltb9;Ly16;)V
+    .locals 0
+
+    iput-object p1, p0, Lsb9;->h:Ltb9;
+
+    invoke-direct {p0, p2}, Ly16;-><init>(Lw16;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final x(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 3
+
+    iput-object p1, p0, Lsb9;->g:Ljava/lang/Object;
+
+    iget p1, p0, Lsb9;->i:I
+
+    const/high16 v0, -0x80000000
+
+    or-int/2addr p1, v0
+
+    iput p1, p0, Lsb9;->i:I
+
+    const-wide/16 v0, 0x0
+
+    const/4 p1, 0x0
+
+    iget-object v2, p0, Lsb9;->h:Ltb9;
+
+    invoke-virtual {v2, v0, v1, p0, p1}, Ltb9;->d(JLy16;Z)Ljava/lang/Comparable;
+
+    move-result-object p0
+
+    return-object p0
+.end method

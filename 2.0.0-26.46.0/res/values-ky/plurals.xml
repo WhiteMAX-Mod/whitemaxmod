@@ -1,0 +1,495 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="additional_links_members_count">
+        <item quantity="other">%s катышуучу</item>
+        <item quantity="one">%s катышуучу</item>
+        <item quantity="few">%s участника</item>
+        <item quantity="many">%s участников</item>
+    </plurals>
+    <plurals name="call_history_item_call_count_users">
+        <item quantity="other">%1$d катышуучу</item>
+        <item quantity="one">%1$d катышуучу</item>
+        <item quantity="few">%1$d участника</item>
+    </plurals>
+    <plurals name="call_users_in_wait_room_count">
+        <item quantity="other">%1$d күтүүдө</item>
+        <item quantity="one">%1$d күтүүдө</item>
+        <item quantity="few">%1$d ожидающих</item>
+    </plurals>
+    <plurals name="call_users_info_count">
+        <item quantity="other">%1$d катышуучу</item>
+        <item quantity="one">%1$d катышуучу</item>
+        <item quantity="few">%1$d участника</item>
+    </plurals>
+    <plurals name="channel_screen_confirmation_delete_description">
+        <item quantity="other">Аларды калыбына келтирүү мүмкүн эмес</item>
+        <item quantity="one">Аны калыбына келтирүү мүмкүн эмес</item>
+        <item quantity="two">Восстановить их не получится</item>
+        <item quantity="few">Восстановить их не получится</item>
+        <item quantity="many">Восстановить их не получится</item>
+    </plurals>
+    <plurals name="channel_screen_confirmation_delete_title">
+        <item quantity="other">Посттор өчүрүлсүнбү?</item>
+        <item quantity="one">Пост өчүрүлсүнбү?</item>
+        <item quantity="two">Удалить посты?</item>
+        <item quantity="few">Удалить посты?</item>
+        <item quantity="many">Удалить посты?</item>
+    </plurals>
+    <plurals name="channel_subscribers_count">
+        <item quantity="other">катталуучулар</item>
+        <item quantity="zero">подписчиков</item>
+        <item quantity="one">катталуучу</item>
+        <item quantity="two">подписчика</item>
+        <item quantity="few">подписчика</item>
+        <item quantity="many">подписчиков</item>
+    </plurals>
+    <plurals name="chat_list_accessibility_folders_tab_with_unread">
+        <item quantity="other">%1$s папкасы. %2$d чат окула элек</item>
+        <item quantity="one">%1$s папкасы. %2$d чат окула элек</item>
+        <item quantity="few">Папка %1$s. Не прочитано %2$d чата</item>
+        <item quantity="many">Папка %1$s. Не прочитано %2$d чатов</item>
+    </plurals>
+    <plurals name="chat_list_accessibility_new_messages">
+        <item quantity="other">%d жаңы билдирүү</item>
+        <item quantity="one">%1$d жаңы билдирүү</item>
+        <item quantity="few">%d новых сообщения</item>
+        <item quantity="many">%d новых сообщений</item>
+    </plurals>
+    <plurals name="chat_list_multiselect_add_to_archive_count">
+        <item quantity="other">Сиз %d чатты архивге коштуңуз</item>
+        <item quantity="one">Сиз %d чатты архивге коштуңуз</item>
+        <item quantity="few">Вы добавили %d чата в архив</item>
+        <item quantity="many">Вы добавили %d чатов в архив</item>
+    </plurals>
+    <plurals name="chat_list_multiselect_delete_count">
+        <item quantity="other">Сиз %d чатты жок кылдыңыз</item>
+        <item quantity="one">Сиз %d чатты жок кылдыңыз</item>
+        <item quantity="few">Вы удалили %d чата</item>
+        <item quantity="many">Вы удалили %d чатов</item>
+    </plurals>
+    <plurals name="chat_screen_action_copy_success">
+        <item quantity="other">Сиз билдирүүлөрдү көчүрүп алдыңыз</item>
+        <item quantity="zero">Сообщений скопировано</item>
+        <item quantity="one">Сиз билдирүүнү көчүрүп алдыңыз</item>
+        <item quantity="two">Сообщения скопированы</item>
+        <item quantity="few">Вы скопировали сообщения</item>
+        <item quantity="many">Вы скопировали сообщения</item>
+    </plurals>
+    <plurals name="chat_screen_confirmation_delete_comment_title">
+        <item quantity="other">Комментарийлер өчүрүлсүнбү?</item>
+        <item quantity="one">Комментарий өчүрүлсүнбү?</item>
+        <item quantity="two">Удалить комментарии?</item>
+        <item quantity="few">Удалить комментарии?</item>
+        <item quantity="many">Удалить комментарии?</item>
+    </plurals>
+    <plurals name="chat_screen_confirmation_delete_title">
+        <item quantity="other">Билдирүү өчүрүлсүнбү?</item>
+        <item quantity="one">Билдирүү өчүрүлсүнбү?</item>
+        <item quantity="two">Удалить сообщения?</item>
+        <item quantity="few">Удалить сообщения?</item>
+        <item quantity="many">Удалить сообщения?</item>
+    </plurals>
+    <plurals name="chat_screen_pin_limit_for_all">
+        <item quantity="other">%d гана билдирүүнү бекитүүгө болот</item>
+        <item quantity="zero">Закрепить можно только %d сообщений</item>
+        <item quantity="one">%d гана билдирүүнү бекитүүгө болот</item>
+        <item quantity="two">Закрепить можно только %d сообщения</item>
+        <item quantity="few">Закрепить можно только %d сообщения</item>
+        <item quantity="many">Закрепить можно только %d сообщений</item>
+    </plurals>
+    <plurals name="chat_screen_pin_limit_for_me">
+        <item quantity="other">Өзүңүз үчүн %d гана билдирүүнү бекитүүгө болот</item>
+        <item quantity="zero">Закрепить для себя можно только %d сообщений</item>
+        <item quantity="one">Өзүңүз үчүн %d гана билдирүүнү бекитүүгө болот</item>
+        <item quantity="two">Закрепить для себя можно только %d сообщения</item>
+        <item quantity="few">Закрепить для себя можно только %d сообщения</item>
+        <item quantity="many">Закрепить для себя можно только %d сообщений</item>
+    </plurals>
+    <plurals name="chat_screen_reminder_confirmation_delete_title">
+        <item quantity="other">Эскертүүлөр өчүрүлсүнбү?</item>
+        <item quantity="one">Эскертүү өчүрүлсүнбү?</item>
+        <item quantity="two">Удалить напоминания?</item>
+        <item quantity="few">Удалить напоминания?</item>
+        <item quantity="many">Удалить напоминания?</item>
+    </plurals>
+    <plurals name="chat_screen_share_contact_snackbar_title">
+        <item quantity="other">Сиз байланышты %d чатта бөлүштүңүз</item>
+        <item quantity="zero">Вы поделились контактом в %d чатах</item>
+        <item quantity="one">Сиз байланышты %d чатта бөлүштүңүз</item>
+        <item quantity="two">Вы поделились контактом в %d чатах</item>
+        <item quantity="few">Вы поделились контактом в %d чатах</item>
+        <item quantity="many">Вы поделились контактом в %d чатах</item>
+    </plurals>
+    <plurals name="dates_hours">
+        <item quantity="other">%d саат</item>
+        <item quantity="zero">%d часов</item>
+        <item quantity="one">%d саат</item>
+        <item quantity="two">%d часа</item>
+        <item quantity="few">%d часа</item>
+        <item quantity="many">%d часов</item>
+    </plurals>
+    <plurals name="discussions_black_list_toolbar_subtitle">
+        <item quantity="other">%d колдонуучу</item>
+        <item quantity="zero">%d пользователей</item>
+        <item quantity="one">%d колдонуучу</item>
+        <item quantity="two">%d пользователя</item>
+        <item quantity="few">%d пользователя</item>
+        <item quantity="many">%d пользователей</item>
+    </plurals>
+    <plurals name="forward_snackbar_messages_sent">
+        <item quantity="other">Сиз билдирүүнү жөнөттүңүз</item>
+        <item quantity="one">Сиз билдирүүнү жөнөттүңүз</item>
+    </plurals>
+    <plurals name="inactive_ttl">
+        <item quantity="other">%d ай</item>
+        <item quantity="zero">%d месяцев</item>
+        <item quantity="one">%d ай</item>
+        <item quantity="two">%d месяца</item>
+        <item quantity="few">%d месяца</item>
+        <item quantity="many">%d месяцев</item>
+    </plurals>
+    <plurals name="inactive_ttl_item">
+        <item quantity="other">Эгерде мен %d ай бою кирбесем</item>
+        <item quantity="zero">Если я не захожу %d месяцев</item>
+        <item quantity="one">Эгерде мен %d ай бою кирбесем</item>
+        <item quantity="two">Если я не захожу %d месяца</item>
+        <item quantity="few">Если я не захожу %d месяца</item>
+        <item quantity="many">Если я не захожу %d месяцев</item>
+    </plurals>
+    <plurals name="incoming_group_other_callers">
+        <item quantity="other">%1$s и ещё %2$d человека</item>
+        <item quantity="one">%1$s и ещё %2$d человек</item>
+        <item quantity="few">%1$s и ещё %2$d человека</item>
+        <item quantity="many">%1$s и ещё %2$d человек</item>
+    </plurals>
+    <plurals name="messages_list_discussion_entry_comments_count">
+        <item quantity="other">%s комментарий</item>
+        <item quantity="one">%s комментарий</item>
+        <item quantity="few">%s комментария</item>
+    </plurals>
+    <plurals name="messages_list_message_poll_anonymous_answers_count">
+        <item quantity="other">%s анонимдүү добуш берди</item>
+        <item quantity="one">%s анонимдүү добуш берди</item>
+        <item quantity="few">%s проголосовали анонимно</item>
+    </plurals>
+    <plurals name="messages_list_message_poll_answers_count">
+        <item quantity="other">%s добуш берди</item>
+        <item quantity="one">%s добуш берди</item>
+        <item quantity="few">%s проголосовали</item>
+    </plurals>
+    <plurals name="oneme_gallery_max_attach_count_error">
+        <item quantity="other">Билдирүүдө %d ден ашык тиркеме камтылышы мүмкүн эмес</item>
+        <item quantity="zero">Сообщение не может содержать более чем %d вложений</item>
+        <item quantity="one">Билдирүүдө %d ден ашык тиркеме камтылышы мүмкүн эмес</item>
+        <item quantity="two">Сообщение не может содержать более чем %d вложения</item>
+        <item quantity="few">Сообщение не может содержать более чем %d вложения</item>
+        <item quantity="many">Сообщение не может содержать более чем %d вложений</item>
+    </plurals>
+    <plurals name="oneme_in_app_review_rating_bar_accessibility">
+        <item quantity="other">%2$d жылдыздын %1$d тандалды</item>
+        <item quantity="one">%2$d жылдыздын %1$d тандалды</item>
+        <item quantity="two">%1$d из %2$d звёзд выбрано</item>
+        <item quantity="few">%1$d из %2$d звёзд выбрано</item>
+        <item quantity="many">%1$d из %2$d звёзд выбрано</item>
+    </plurals>
+    <plurals name="oneme_in_app_review_rating_star_accessibility">
+        <item quantity="other">%1$d жылдыз</item>
+        <item quantity="one">%1$d жылдыз</item>
+        <item quantity="two">%1$d звезды</item>
+        <item quantity="few">%1$d звезды</item>
+        <item quantity="many">%1$d звёзд</item>
+    </plurals>
+    <plurals name="oneme_main_account_switcher_profiles_limit">
+        <item quantity="other">%d чейин профиль кошууга болот</item>
+        <item quantity="one">%d чейин профиль кошууга болот</item>
+        <item quantity="few">Можно добавить до %d профилей</item>
+        <item quantity="many">Можно добавить до %d профилей</item>
+    </plurals>
+    <plurals name="oneme_poll_create__answer_limit_hint">
+        <item quantity="other">Дагы %d жооп кошууга болот</item>
+        <item quantity="one">Дагы %d жооп кошууга болот</item>
+        <item quantity="few">Можно добавить ещё %d ответа</item>
+    </plurals>
+    <plurals name="oneme_poll_result__anonymous_answer_vote_count">
+        <item quantity="other">%d добуш</item>
+        <item quantity="one">%d добуш</item>
+        <item quantity="few">%d голоса</item>
+    </plurals>
+    <plurals name="oneme_poll_result__anonymous_vote_count">
+        <item quantity="other">%d адам анонимдүү добуш берди</item>
+        <item quantity="one">%d адам анонимдүү добуш берди</item>
+        <item quantity="few">%d проголосовали анонимно</item>
+    </plurals>
+    <plurals name="oneme_poll_result__vote_count">
+        <item quantity="other">%d адам добуш берди</item>
+        <item quantity="one">%d адам добуш берди</item>
+        <item quantity="few">%d проголосовали</item>
+    </plurals>
+    <plurals name="oneme_settings_account_switcher_profiles_limit">
+        <item quantity="other">Сиз %d профилге чейин кошо аласыз</item>
+        <item quantity="one">%d профилге чейин кошо аласыз</item>
+        <item quantity="few">Можно добавить до %d профилей</item>
+        <item quantity="many">Можно добавить до %d профилей</item>
+    </plurals>
+    <plurals name="oneme_settings_mark_as_read_chats">
+        <item quantity="other">%d чатты окуу</item>
+        <item quantity="one">%d чатты окуу</item>
+        <item quantity="few">Прочитать %d чата</item>
+        <item quantity="many">Прочитать %d чатов</item>
+    </plurals>
+    <plurals name="oneme_settings_privacy_twofa_delete_user_days_left_notif">
+        <item quantity="other">Профилиңизди өчүрүп жатабыз, %1$d күн калды</item>
+        <item quantity="one">Профилиңизди өчүрүп жатабыз, %1$d күн калды</item>
+        <item quantity="few">Удаляем ваш профиль, осталось %1$d дня</item>
+    </plurals>
+    <plurals name="oneme_settings_twofa_creation_password_error_symbols_count">
+        <item quantity="other">Кеминде %1$d белги киргизиңиз</item>
+        <item quantity="one">Кеминде %1$d белги киргизиңиз</item>
+        <item quantity="few">Введите минимум %1$d символа</item>
+    </plurals>
+    <plurals name="oneme_settings_twofa_creation_password_symbols_count">
+        <item quantity="other">"Кеминде %1$d белги, баш жана кичине тамгалар, сандар жана атайын белгилер: $ #  _ @ &amp; *"</item>
+        <item quantity="one">"Кеминде %1$d белги, баш жана кичине тамгалар, сандар жана атайын белгилер: $ #  _ @ &amp; *"</item>
+        <item quantity="few">"От %1$d символов, заглавные и строчные буквы, цифры и специальные символы: $ #  _ @ &amp; *"</item>
+    </plurals>
+    <plurals name="oneme_settings_twofa_delete_user_days_left_description">
+        <item quantity="other">Бардык чаттарыңыз жана байланыштарыңыз %1$d күндөн кийин жоголот — чечимиңизди өзгөртүүгө дагы убакыт бар</item>
+        <item quantity="one">Бардык чаттарыңыз жана байланыштарыңыз %1$d күндөн кийин жоголот — чечимиңизди өзгөртүүгө дагы убакыт бар</item>
+        <item quantity="few">Все ваши чаты и контакты пропадут через %1$d дня — ещё есть время передумать</item>
+    </plurals>
+    <plurals name="oneme_settings_twofa_delete_user_days_notif">
+        <item quantity="other">Профилиңизди өчүрүп жатабыз, бул %1$d күнгө созулат</item>
+        <item quantity="one">Профилиңизди өчүрүп жатабыз, бул %1$d күнгө созулат</item>
+        <item quantity="few">Удаляем ваш профиль, это займёт %1$d дня</item>
+    </plurals>
+    <plurals name="oneme_stickers_set_count">
+        <item quantity="other">%d чаптама</item>
+        <item quantity="zero">%d стикеров</item>
+        <item quantity="one">%d чаптама</item>
+        <item quantity="two">%d стикера</item>
+        <item quantity="few">%d стикера</item>
+        <item quantity="many">%d стикеров</item>
+    </plurals>
+    <plurals name="oneme_stories_blacklist_n_users">
+        <item quantity="other">%d пользователей</item>
+        <item quantity="zero">%d пользователей</item>
+        <item quantity="one">%d пользователя</item>
+        <item quantity="two">%d пользователей</item>
+        <item quantity="few">%d пользователей</item>
+        <item quantity="many">%d пользователей</item>
+    </plurals>
+    <plurals name="oneme_stories_link_limit_reached">
+        <item quantity="other">%d гана шилтеме кошууга болот</item>
+        <item quantity="one">Бир гана шилтеме кошууга болот</item>
+        <item quantity="few">Можно добавить только %d ссылки</item>
+        <item quantity="many">Можно добавить только %d ссылок</item>
+    </plurals>
+    <plurals name="oneme_stories_n_users">
+        <item quantity="other">%d колдонуучу</item>
+        <item quantity="zero">%d пользователей</item>
+        <item quantity="one">%d колдонуучу</item>
+        <item quantity="two">%d пользователя</item>
+        <item quantity="few">%d пользователя</item>
+        <item quantity="many">%d пользователей</item>
+    </plurals>
+    <plurals name="picker_chats_channel_limit_add_subscribers_error">
+        <item quantity="other">Бир убакта %s ашык эмес катталуучу кошууга болот</item>
+        <item quantity="one">Бир убакта %s ашык эмес катталуучу кошууга болот</item>
+    </plurals>
+    <plurals name="picker_chats_chat_limit_add_participant_error">
+        <item quantity="other">Бир убакта %s ашык эмес катышуучу кошууга болот</item>
+        <item quantity="one">Бир убакта %s ашык эмес катышуучу кошууга болот</item>
+    </plurals>
+    <plurals name="picker_chats_chat_participant_count_limit_error">
+        <item quantity="other">Чатта %s ашык эмес катышуучу болушу мүмкүн</item>
+        <item quantity="one">Чатта %s ашык эмес катышуучу болушу мүмкүн</item>
+    </plurals>
+    <plurals name="picker_chats_list_forward_messages_positional">
+        <item quantity="other">%2$s ичинен багытталган %1$d билдирүү</item>
+        <item quantity="zero">%1$d пересылаемых сообщений из %2$s</item>
+        <item quantity="one">%2$s ичинен багытталган %1$d билдирүү</item>
+        <item quantity="two">%1$d пересылаемых сообщения из %2$s</item>
+        <item quantity="few">%1$d пересылаемых сообщения из %2$s</item>
+        <item quantity="many">%1$d пересылаемых сообщений из %2$s</item>
+    </plurals>
+    <plurals name="picker_chats_list_share_files">
+        <item quantity="other">%d файл</item>
+        <item quantity="one">Файл</item>
+        <item quantity="two">%d файла</item>
+        <item quantity="few">%d файла</item>
+        <item quantity="many">%d файлов</item>
+    </plurals>
+    <plurals name="picker_chats_list_share_images">
+        <item quantity="other">%d сүрөт</item>
+        <item quantity="one">Сүрөт</item>
+        <item quantity="two">%d изображения</item>
+        <item quantity="few">%d изображения</item>
+        <item quantity="many">%d изображений</item>
+    </plurals>
+    <plurals name="picker_chats_list_share_videos">
+        <item quantity="other">%d видео</item>
+        <item quantity="one">Видео</item>
+        <item quantity="two">%d видео</item>
+        <item quantity="few">%d видео</item>
+        <item quantity="many">%d видео</item>
+    </plurals>
+    <plurals name="picker_stories_selection_limit_error">
+        <item quantity="other">%s чейин колдонуучуну тандоого болот</item>
+        <item quantity="one">%s чейин колдонуучуну тандоого болот</item>
+    </plurals>
+    <plurals name="pinbars_group_call_participants_count">
+        <item quantity="other">%1$d катышуучу</item>
+        <item quantity="one">%1$d катышуучу</item>
+        <item quantity="few">%1$d участника</item>
+    </plurals>
+    <plurals name="profile_chat_members_list_toolbar_subtitle">
+        <item quantity="other">%d катышуучу</item>
+        <item quantity="zero">%d участников</item>
+        <item quantity="one">%d катышуучу</item>
+        <item quantity="two">%d участника</item>
+        <item quantity="few">%d участника</item>
+        <item quantity="many">%d участников</item>
+    </plurals>
+    <plurals name="profile_delete_dates_days_left">
+        <item quantity="other">Профилиңизди %d күндөн кийин өчүрөбүз</item>
+        <item quantity="zero">Удалим ваш профиль через %d дней</item>
+        <item quantity="one">Профилиңизди %d күндөн кийин өчүрөбүз</item>
+        <item quantity="two">Удалим ваш профиль через %d дня</item>
+        <item quantity="few">Удалим ваш профиль через %d дня</item>
+        <item quantity="many">Удалим ваш профиль через %d дней</item>
+    </plurals>
+    <plurals name="profile_edit_reactions_settings_slider_current_value">
+        <item quantity="other">%d реакция</item>
+        <item quantity="zero">%d реакций</item>
+        <item quantity="one">%d реакция</item>
+        <item quantity="two">%d реакции</item>
+        <item quantity="few">%d реакции</item>
+        <item quantity="many">%d реакций</item>
+    </plurals>
+    <plurals name="profile_edit_shortlink_no_digital_id_description">
+        <item quantity="other">Аны менен сиз %1$d ачык каналга чейин түзө аласыз</item>
+        <item quantity="zero">С ним вы сможете создать до %1$d публичных каналов</item>
+        <item quantity="one">Аны менен сиз %1$d ачык каналга чейин түзө аласыз</item>
+        <item quantity="two">С ним вы сможете создать до %1$d публичных каналов</item>
+        <item quantity="few">С ним вы сможете создать до %1$d публичных каналов</item>
+        <item quantity="many">С ним вы сможете создать до %1$d публичных каналов</item>
+    </plurals>
+    <plurals name="profile_edit_shortlink_too_many_public_channel_error">
+        <item quantity="other">Түрүн өзгөртүүгө мүмкүн эмес — сизде буга чейин %1$d ачык канал бар</item>
+        <item quantity="zero">Изменить тип не получится — у вас уже %1$d публичных каналов</item>
+        <item quantity="one">Түрүн өзгөртүүгө мүмкүн эмес — сизде буга чейин %1$d ачык канал бар</item>
+        <item quantity="two">Изменить тип не получится — у вас уже %1$d публичных канала</item>
+        <item quantity="few">Изменить тип не получится — у вас уже %1$d публичных канала</item>
+        <item quantity="many">Изменить тип не получится — у вас уже %1$d публичных каналов</item>
+    </plurals>
+    <plurals name="profile_members_list_delete_from_channel_snackbar">
+        <item quantity="other">Сиз катталуучуларды өчүрдүңүз</item>
+        <item quantity="one">Сиз катталуучуну алып салдыңыз</item>
+    </plurals>
+    <plurals name="profile_members_list_delete_from_chat_snackbar">
+        <item quantity="other">Сиз катышуууларды алып салдыңыз</item>
+        <item quantity="one">Сиз катышуучуну алып салдыңыз</item>
+    </plurals>
+    <plurals name="profile_members_list_restore_in_channel_snackbar">
+        <item quantity="other">Сиз катталучуларды коштуңуз</item>
+        <item quantity="one">Сиз катталучуну коштуңуз</item>
+    </plurals>
+    <plurals name="profile_members_list_restore_in_chat_snackbar">
+        <item quantity="other">Сиз байланыштарды коштуңуз</item>
+        <item quantity="one">Сиз байланышты коштуңуз</item>
+    </plurals>
+    <plurals name="subscribers_count">
+        <item quantity="other">%s подписчиков</item>
+        <item quantity="one">%s подписчик</item>
+        <item quantity="few">%s подписчика</item>
+        <item quantity="many">%s подписчиков</item>
+    </plurals>
+    <plurals name="to_chats">
+        <item quantity="other">%d чатка</item>
+        <item quantity="zero">в %d чатов</item>
+        <item quantity="one">%d чатка</item>
+        <item quantity="two">в %d чата</item>
+        <item quantity="few">в %d чата</item>
+        <item quantity="many">в %d чатов</item>
+    </plurals>
+    <plurals name="tt_chat_subtitle_count">
+        <item quantity="other">%d катышуучу</item>
+        <item quantity="zero">%d катышуучу</item>
+        <item quantity="one">%d катышуучу</item>
+        <item quantity="two">%d катышуучу</item>
+        <item quantity="few">%d катышуучу</item>
+        <item quantity="many">%d катышуучу</item>
+    </plurals>
+    <plurals name="tt_dates_days_past">
+        <item quantity="other">%d күн мурун</item>
+        <item quantity="zero">%d күн мурун</item>
+        <item quantity="one">%d күн мурун</item>
+        <item quantity="two">%d күн мурун</item>
+        <item quantity="few">%d күн мурун</item>
+        <item quantity="many">%d күн мурун</item>
+    </plurals>
+    <plurals name="tt_dates_hours_past">
+        <item quantity="other">%d саат мурун</item>
+        <item quantity="zero">%d саат мурун</item>
+        <item quantity="one">%d саат мурун</item>
+        <item quantity="two">%d саат мурун</item>
+        <item quantity="few">%d саат мурун</item>
+        <item quantity="many">%d саат мурун</item>
+    </plurals>
+    <plurals name="tt_dates_minutes_past">
+        <item quantity="other">%d мүнөт мурун</item>
+        <item quantity="zero">%d мүнөт мурун</item>
+        <item quantity="one">%d мүнөт мурун</item>
+        <item quantity="two">%d мүнөт мурун</item>
+        <item quantity="few">%d мүнөт мурун</item>
+        <item quantity="many">%d мүнөт мурун</item>
+    </plurals>
+    <plurals name="tt_dates_months_past">
+        <item quantity="other">%d ай мурун</item>
+        <item quantity="zero">%d ай мурун</item>
+        <item quantity="one">%d ай мурун</item>
+        <item quantity="two">%d ай мурун</item>
+        <item quantity="few">%d ай мурун</item>
+        <item quantity="many">%d ай мурун</item>
+    </plurals>
+    <plurals name="tt_dates_weeks_past">
+        <item quantity="other">%d жума мурун</item>
+        <item quantity="zero">%d недель назад</item>
+        <item quantity="one">%d жума мурун</item>
+        <item quantity="two">%d недели назад</item>
+        <item quantity="few">%d недели назад</item>
+        <item quantity="many">%d недель назад</item>
+    </plurals>
+    <plurals name="tt_duration_minutes">
+        <item quantity="other">%d мүнөт</item>
+        <item quantity="zero">%d минут</item>
+        <item quantity="one">%d мүнөт</item>
+        <item quantity="two">%d минуты</item>
+        <item quantity="few">%d минуты</item>
+        <item quantity="many">%d минут</item>
+    </plurals>
+    <plurals name="tt_duration_seconds">
+        <item quantity="other">%d секунд</item>
+        <item quantity="zero">%d секунд</item>
+        <item quantity="one">%d секунд</item>
+        <item quantity="two">%d секунды</item>
+        <item quantity="few">%d секунды</item>
+        <item quantity="many">%d секунд</item>
+    </plurals>
+    <plurals name="tt_new_messages">
+        <item quantity="other">%d билдирүү</item>
+        <item quantity="zero">%d билдирүү</item>
+        <item quantity="one">%d билдирүү</item>
+        <item quantity="two">%d билдирүү</item>
+        <item quantity="few">%d билдирүү</item>
+        <item quantity="many">%d билдирүү</item>
+    </plurals>
+    <plurals name="you_sent_messages">
+        <item quantity="other">Сиз билдирүүлөрдү жөнөттүңүз</item>
+        <item quantity="zero">Вы отправили сообщения</item>
+        <item quantity="one">@string/tt_you_send_message</item>
+        <item quantity="two">Вы отправили сообщения</item>
+        <item quantity="few">Вы отправили сообщения</item>
+        <item quantity="many">Вы отправили сообщения</item>
+    </plurals>
+</resources>

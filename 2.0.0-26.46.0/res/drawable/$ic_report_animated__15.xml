@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <objectAnimator android:interpolator="@android:anim/linear_interpolator" android:duration="83" android:startOffset="117" android:valueFrom="M-999-999H999V999H-999ZM-10.67-29.33V29.33a10.67 10.67 0 0 0 21.34 0V-29.33a10.67 10.67 0 0 0-21.34 0Z" android:valueTo="M-999-999H999V999H-999ZM-10.67-29.33V-29.32a10.67 10.67 0 0 0 21.34 0V-29.33a10.67 10.67 0 0 0-21.34 0Z" android:valueType="pathType" android:propertyName="pathData" />
+    <objectAnimator android:interpolator="@drawable/$ic_report_animated__16" android:duration="167" android:startOffset="367" android:valueFrom="M-999-999H999V999H-999ZM-10.67-29.33V-29.32a10.67 10.67 0 0 0 21.34 0V-29.33a10.67 10.67 0 0 0-21.34 0Z" android:valueTo="M-999-999H999V999H-999ZM-10.67-29.33V29.33a10.67 10.67 0 0 0 21.34 0V-29.33a10.67 10.67 0 0 0-21.34 0Z" android:valueType="pathType" android:propertyName="pathData" />
+</set>

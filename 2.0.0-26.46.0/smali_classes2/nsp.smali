@@ -1,0 +1,70 @@
+.class public final Lnsp;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lm7e;
+
+
+# static fields
+.field public static final a:Lnsp;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 3
+
+    new-instance v0, Lnsp;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    sput-object v0, Lnsp;->a:Lnsp;
+
+    new-instance v0, Locp;
+
+    const/4 v1, 0x1
+
+    invoke-direct {v0, v1}, Locp;-><init>(I)V
+
+    const-class v1, Lfdp;
+
+    invoke-static {v1, v0}, Lxkn;->e(Ljava/lang/Class;Locp;)Ljava/util/HashMap;
+
+    move-result-object v0
+
+    const/4 v2, 0x2
+
+    invoke-static {v0, v2}, Lxkn;->h(Ljava/util/HashMap;I)Locp;
+
+    move-result-object v0
+
+    invoke-static {v1, v0}, Lxkn;->e(Ljava/lang/Class;Locp;)Ljava/util/HashMap;
+
+    move-result-object v0
+
+    const/4 v2, 0x3
+
+    invoke-static {v0, v2}, Lxkn;->h(Ljava/util/HashMap;I)Locp;
+
+    move-result-object v0
+
+    invoke-static {v1, v0}, Lxkn;->e(Ljava/lang/Class;Locp;)Ljava/util/HashMap;
+
+    move-result-object v0
+
+    invoke-static {v0}, Lxkn;->k(Ljava/util/HashMap;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final synthetic a(Ljava/lang/Object;Ljava/lang/Object;)V
+    .locals 0
+
+    invoke-static {p1}, Lj76;->f(Ljava/lang/Object;)Ljava/lang/ClassCastException;
+
+    move-result-object p0
+
+    throw p0
+.end method

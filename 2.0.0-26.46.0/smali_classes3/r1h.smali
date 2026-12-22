@@ -1,0 +1,89 @@
+.class public final synthetic Lr1h;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lu69;
+
+
+# instance fields
+.field public final synthetic a:Lne3;
+
+
+# direct methods
+.method public constructor <init>(Lne3;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lr1h;->a:Lne3;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a()Ll69;
+    .locals 7
+
+    new-instance v0, Lw69;
+
+    const-string v5, "cancel()V"
+
+    const/4 v6, 0x0
+
+    const/4 v1, 0x0
+
+    iget-object v2, p0, Lr1h;->a:Lne3;
+
+    const-class v3, Lne3;
+
+    const-string v4, "cancel"
+
+    invoke-direct/range {v0 .. v6}, Lw69;-><init>(ILjava/lang/Object;Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+
+    return-object v0
+.end method
+
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 1
+
+    instance-of v0, p1, Lr1h;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {p0}, Lr1h;->a()Ll69;
+
+    move-result-object p0
+
+    check-cast p1, Lu69;
+
+    invoke-interface {p1}, Lu69;->a()Ll69;
+
+    move-result-object p1
+
+    invoke-virtual {p0, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    move-result p0
+
+    return p0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public final hashCode()I
+    .locals 0
+
+    invoke-virtual {p0}, Lr1h;->a()Ll69;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
+
+    move-result p0
+
+    return p0
+.end method

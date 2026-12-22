@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set
+  xmlns:android="http://schemas.android.com/apk/res/android"
+  xmlns:a="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <objectAnimator a:duration="133" a:valueFrom="0.44" a:valueTo="0.44" a:propertyName="trimPathStart" />
+    <objectAnimator a:interpolator="@drawable/$ic_notifications_on_avd__17" a:duration="117" a:startOffset="133" a:valueFrom="0.44" a:valueTo="0" a:propertyName="trimPathStart" />
+    <objectAnimator a:interpolator="@drawable/$ic_notifications_on_avd__18" a:duration="183" a:startOffset="250" a:valueFrom="0" a:valueTo="0.05" a:propertyName="trimPathStart" />
+    <objectAnimator a:interpolator="@drawable/$ic_notifications_on_avd__19" a:duration="183" a:startOffset="433" a:valueFrom="0.05" a:valueTo="0" a:propertyName="trimPathStart" />
+    <objectAnimator a:duration="167" a:startOffset="617" a:valueFrom="0" a:valueTo="0" a:propertyName="trimPathStart" />
+    <objectAnimator a:duration="83" a:valueFrom="1" a:valueTo="1" a:propertyName="trimPathEnd" />
+    <objectAnimator a:interpolator="@drawable/$ic_notifications_on_avd__20" a:duration="133" a:startOffset="83" a:valueFrom="1" a:valueTo="0.96" a:propertyName="trimPathEnd" />
+    <objectAnimator a:interpolator="@drawable/$ic_notifications_on_avd__21" a:duration="217" a:startOffset="217" a:valueFrom="0.96" a:valueTo="1" a:propertyName="trimPathEnd" />
+    <objectAnimator a:interpolator="@drawable/$ic_notifications_on_avd__22" a:duration="183" a:startOffset="433" a:valueFrom="1" a:valueTo="0.98" a:propertyName="trimPathEnd" />
+    <objectAnimator a:interpolator="@drawable/$ic_notifications_on_avd__23" a:duration="167" a:startOffset="617" a:valueFrom="0.98" a:valueTo="1" a:propertyName="trimPathEnd" />
+</set>

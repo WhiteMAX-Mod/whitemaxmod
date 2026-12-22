@@ -1,0 +1,313 @@
+.class public final enum Lvj4;
+.super Ljava/lang/Enum;
+.source "SourceFile"
+
+
+# static fields
+.field public static final enum b:Lvj4;
+
+.field public static final enum c:Lvj4;
+
+.field public static final enum d:Lvj4;
+
+.field public static final enum e:Lvj4;
+
+.field public static final enum f:Lvj4;
+
+.field public static final enum g:Lvj4;
+
+.field public static final enum h:Lvj4;
+
+
+# instance fields
+.field public final a:Ljava/lang/String;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 3
+
+    new-instance v0, Lvj4;
+
+    const-string v1, "ACTIVE"
+
+    const/4 v2, 0x0
+
+    invoke-direct {v0, v1, v2, v1}, Lvj4;-><init>(Ljava/lang/String;ILjava/lang/String;)V
+
+    sput-object v0, Lvj4;->b:Lvj4;
+
+    new-instance v0, Lvj4;
+
+    const-string v1, "LEFT"
+
+    const/4 v2, 0x1
+
+    invoke-direct {v0, v1, v2, v1}, Lvj4;-><init>(Ljava/lang/String;ILjava/lang/String;)V
+
+    sput-object v0, Lvj4;->c:Lvj4;
+
+    new-instance v0, Lvj4;
+
+    const-string v1, "REMOVED"
+
+    const/4 v2, 0x2
+
+    invoke-direct {v0, v1, v2, v1}, Lvj4;-><init>(Ljava/lang/String;ILjava/lang/String;)V
+
+    sput-object v0, Lvj4;->d:Lvj4;
+
+    new-instance v0, Lvj4;
+
+    const-string v1, "BLOCKED"
+
+    const/4 v2, 0x3
+
+    invoke-direct {v0, v1, v2, v1}, Lvj4;-><init>(Ljava/lang/String;ILjava/lang/String;)V
+
+    sput-object v0, Lvj4;->e:Lvj4;
+
+    new-instance v0, Lvj4;
+
+    const-string v1, "REMOVING"
+
+    const/4 v2, 0x4
+
+    invoke-direct {v0, v1, v2, v1}, Lvj4;-><init>(Ljava/lang/String;ILjava/lang/String;)V
+
+    sput-object v0, Lvj4;->f:Lvj4;
+
+    new-instance v0, Lvj4;
+
+    const-string v1, "CLOSED"
+
+    const/4 v2, 0x5
+
+    invoke-direct {v0, v1, v2, v1}, Lvj4;-><init>(Ljava/lang/String;ILjava/lang/String;)V
+
+    sput-object v0, Lvj4;->g:Lvj4;
+
+    new-instance v0, Lvj4;
+
+    const-string v1, "HIDDEN"
+
+    const/4 v2, 0x6
+
+    invoke-direct {v0, v1, v2, v1}, Lvj4;-><init>(Ljava/lang/String;ILjava/lang/String;)V
+
+    sput-object v0, Lvj4;->h:Lvj4;
+
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/lang/String;ILjava/lang/String;)V
+    .locals 0
+
+    invoke-direct {p0, p1, p2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    iput-object p3, p0, Lvj4;->a:Ljava/lang/String;
+
+    return-void
+.end method
+
+.method public static d(Ljava/lang/String;)Lvj4;
+    .locals 2
+
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-virtual {p0}, Ljava/lang/String;->hashCode()I
+
+    move-result v0
+
+    const/4 v1, -0x1
+
+    sparse-switch v0, :sswitch_data_0
+
+    goto :goto_0
+
+    :sswitch_0
+    const-string v0, "HIDDEN"
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    const/4 v1, 0x6
+
+    goto :goto_0
+
+    :sswitch_1
+    const-string v0, "CLOSED"
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    const/4 v1, 0x5
+
+    goto :goto_0
+
+    :sswitch_2
+    const-string v0, "ACTIVE"
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    const/4 v1, 0x4
+
+    goto :goto_0
+
+    :sswitch_3
+    const-string v0, "REMOVED"
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    const/4 v1, 0x3
+
+    goto :goto_0
+
+    :sswitch_4
+    const-string v0, "BLOCKED"
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    const/4 v1, 0x2
+
+    goto :goto_0
+
+    :sswitch_5
+    const-string v0, "REMOVING"
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    const/4 v1, 0x1
+
+    goto :goto_0
+
+    :sswitch_6
+    const-string v0, "LEFT"
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    const/4 v1, 0x0
+
+    :cond_0
+    :goto_0
+    packed-switch v1, :pswitch_data_0
+
+    const-string v0, "No such value "
+
+    const-string v1, " for ChatStatus"
+
+    invoke-static {v0, p0, v1}, Lish;->o(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {p0}, Lu3i;->q(Ljava/lang/String;)V
+
+    const/4 p0, 0x0
+
+    return-object p0
+
+    :pswitch_0
+    sget-object p0, Lvj4;->h:Lvj4;
+
+    return-object p0
+
+    :pswitch_1
+    sget-object p0, Lvj4;->g:Lvj4;
+
+    return-object p0
+
+    :pswitch_2
+    sget-object p0, Lvj4;->b:Lvj4;
+
+    return-object p0
+
+    :pswitch_3
+    sget-object p0, Lvj4;->d:Lvj4;
+
+    return-object p0
+
+    :pswitch_4
+    sget-object p0, Lvj4;->e:Lvj4;
+
+    return-object p0
+
+    :pswitch_5
+    sget-object p0, Lvj4;->f:Lvj4;
+
+    return-object p0
+
+    :pswitch_6
+    sget-object p0, Lvj4;->c:Lvj4;
+
+    return-object p0
+
+    :sswitch_data_0
+    .sparse-switch
+        0x239807 -> :sswitch_6
+        0x1014f441 -> :sswitch_5
+        0x29846dcc -> :sswitch_4
+        0x6bdfa440 -> :sswitch_3
+        0x72c27306 -> :sswitch_2
+        0x76a8d56c -> :sswitch_1
+        0x7f0191aa -> :sswitch_0
+    .end sparse-switch
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_6
+        :pswitch_5
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method
+
+
+# virtual methods
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "ChatStatus{value=\'"
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object p0, p0, Lvj4;->a:Ljava/lang/String;
+
+    const-string v1, "\'}"
+
+    invoke-static {v0, p0, v1}, Lish;->q(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method

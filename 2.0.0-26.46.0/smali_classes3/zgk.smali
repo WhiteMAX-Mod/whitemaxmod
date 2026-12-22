@@ -1,0 +1,82 @@
+.class public final Lzgk;
+.super Liyj;
+.source "SourceFile"
+
+# interfaces
+.implements Lnui;
+
+
+# instance fields
+.field public u:Llui;
+
+
+# direct methods
+.method public constructor <init>(Landroid/content/Context;)V
+    .locals 1
+
+    new-instance v0, Lohj;
+
+    invoke-direct {v0, p1}, Lohj;-><init>(Landroid/content/Context;)V
+
+    invoke-direct {p0, v0}, Lqth;-><init>(Landroid/view/View;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final D(Lx6b;)V
+    .locals 1
+
+    instance-of v0, p1, Lkui;
+
+    if-nez v0, :cond_0
+
+    return-void
+
+    :cond_0
+    move-object v0, p1
+
+    check-cast v0, Llui;
+
+    iput-object v0, p0, Lzgk;->u:Llui;
+
+    iget-object p0, p0, Lqth;->a:Landroid/view/View;
+
+    check-cast p0, Lohj;
+
+    check-cast p1, Lkui;
+
+    iget-object p1, p1, Lkui;->a:Lqhj;
+
+    invoke-virtual {p0, p1}, Lohj;->o(Lfhj;)V
+
+    return-void
+.end method
+
+.method public final g(Lchk;)V
+    .locals 3
+
+    iget-object v0, p0, Lqth;->a:Landroid/view/View;
+
+    if-eqz p1, :cond_0
+
+    new-instance v1, Lokj;
+
+    const/16 v2, 0x8
+
+    invoke-direct {v1, p0, p1, v2}, Lokj;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+
+    invoke-static {v0, v1}, Lcd7;->A(Landroid/view/View;Landroid/view/View$OnClickListener;)V
+
+    return-void
+
+    :cond_0
+    check-cast v0, Lohj;
+
+    const/4 p0, 0x0
+
+    invoke-virtual {v0, p0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+
+    return-void
+.end method

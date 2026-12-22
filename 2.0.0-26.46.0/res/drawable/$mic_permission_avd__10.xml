@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set
+  xmlns:a="http://schemas.android.com/apk/res/android" xmlns:b="http://schemas.android.com/aapt">
+    <objectAnimator a:interpolator="@drawable/$mic_permission_avd__11" a:duration="250" a:startOffset="250" a:valueFrom="0" a:valueTo="9" a:propertyName="rotation" />
+    <objectAnimator a:interpolator="@drawable/$mic_permission_avd__12" a:duration="983" a:startOffset="500" a:valueFrom="9.0" a:valueTo="0.0" a:propertyName="rotation" />
+</set>

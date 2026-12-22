@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set
+  xmlns:android="http://schemas.android.com/apk/res/android"
+  xmlns:a="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <objectAnimator a:interpolator="@drawable/$ic_notifications_on_avd__8" a:duration="122" a:propertyName="translateXY" a:pathData="M11.935 11.997C11.935 11.997 11.935 10.591 11.935 10.591" a:propertyXName="translateX" a:propertyYName="translateY" />
+    <objectAnimator a:interpolator="@drawable/$ic_notifications_on_avd__9" a:duration="224" a:startOffset="122" a:propertyName="translateXY" a:pathData="M11.935 10.591C11.935 10.591 11.935 13.404 11.935 13.404" a:propertyXName="translateX" a:propertyYName="translateY" />
+    <objectAnimator a:interpolator="@drawable/$ic_notifications_on_avd__10" a:duration="183" a:startOffset="346" a:propertyName="translateXY" a:pathData="M11.935 13.404C11.935 13.404 11.935 11.013 11.935 11.013" a:propertyXName="translateX" a:propertyYName="translateY" />
+    <objectAnimator a:interpolator="@drawable/$ic_notifications_on_avd__11" a:duration="163" a:startOffset="530" a:propertyName="translateXY" a:pathData="M11.935 11.013C11.935 11.013 11.935 11.997 11.935 11.997" a:propertyXName="translateX" a:propertyYName="translateY" />
+    <objectAnimator a:duration="41" a:valueFrom="0" a:valueTo="0" a:propertyName="rotation" />
+    <objectAnimator a:interpolator="@drawable/$ic_notifications_on_avd__12" a:duration="126" a:startOffset="41" a:valueFrom="0" a:valueTo="-6" a:propertyName="rotation" />
+    <objectAnimator a:interpolator="@drawable/$ic_notifications_on_avd__13" a:duration="217" a:startOffset="167" a:valueFrom="-6" a:valueTo="10" a:propertyName="rotation" />
+    <objectAnimator a:interpolator="@drawable/$ic_notifications_on_avd__14" a:duration="183" a:startOffset="383" a:valueFrom="10" a:valueTo="-4" a:propertyName="rotation" />
+    <objectAnimator a:interpolator="@drawable/$ic_notifications_on_avd__15" a:duration="167" a:startOffset="567" a:valueFrom="-4" a:valueTo="0" a:propertyName="rotation" />
+</set>

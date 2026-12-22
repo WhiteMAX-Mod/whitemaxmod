@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector a:drawable="@drawable/$ic_coin_avd__0"
+  xmlns:a="http://schemas.android.com/apk/res/android" xmlns:b="http://schemas.android.com/aapt">
+    <target a:name="m" a:animation="@drawable/$ic_coin_avd__1" />
+    <target a:name="a" a:animation="@drawable/$ic_coin_avd__10" />
+    <target a:name="a" a:animation="@drawable/$ic_coin_avd__19" />
+</animated-vector>

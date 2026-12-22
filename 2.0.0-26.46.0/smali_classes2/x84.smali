@@ -1,0 +1,193 @@
+.class public final Lx84;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# instance fields
+.field public final a:Lg81;
+
+.field public final b:Lvbe;
+
+.field public c:Ljava/lang/String;
+
+.field public d:I
+
+.field public final e:Lr16;
+
+.field public final f:Ljava/util/ArrayList;
+
+.field public g:Lv84;
+
+.field public h:Z
+
+.field public i:J
+
+.field public j:J
+
+.field public k:I
+
+.field public l:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>(Lg81;Lvbe;Lll9;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lx84;->a:Lg81;
+
+    iput-object p2, p0, Lx84;->b:Lvbe;
+
+    const/4 p1, 0x0
+
+    iput-object p1, p0, Lx84;->c:Ljava/lang/String;
+
+    const/4 p1, 0x0
+
+    iput p1, p0, Lx84;->d:I
+
+    invoke-static {}, Lj9i;->b()Lcal;
+
+    move-result-object p1
+
+    iget-object p2, p3, Lll9;->e:Lll9;
+
+    invoke-static {p1, p2}, Lgod;->S(Ln76;Ln76;)Ln76;
+
+    move-result-object p1
+
+    invoke-static {p1}, Lhco;->a(Ln76;)Lr16;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lx84;->e:Lr16;
+
+    new-instance p1, Ljava/util/ArrayList;
+
+    invoke-direct {p1}, Ljava/util/ArrayList;-><init>()V
+
+    iput-object p1, p0, Lx84;->f:Ljava/util/ArrayList;
+
+    const/4 p1, 0x1
+
+    iput-boolean p1, p0, Lx84;->h:Z
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Ly16;)Ljava/lang/Object;
+    .locals 4
+
+    instance-of v0, p1, Lw84;
+
+    if-eqz v0, :cond_0
+
+    move-object v0, p1
+
+    check-cast v0, Lw84;
+
+    iget v1, v0, Lw84;->f:I
+
+    const/high16 v2, -0x80000000
+
+    and-int v3, v1, v2
+
+    if-eqz v3, :cond_0
+
+    sub-int/2addr v1, v2
+
+    iput v1, v0, Lw84;->f:I
+
+    goto :goto_0
+
+    :cond_0
+    new-instance v0, Lw84;
+
+    invoke-direct {v0, p0, p1}, Lw84;-><init>(Lx84;Ly16;)V
+
+    :goto_0
+    iget-object p1, v0, Lw84;->d:Ljava/lang/Object;
+
+    iget v1, v0, Lw84;->f:I
+
+    const/4 v2, 0x1
+
+    if-eqz v1, :cond_2
+
+    if-ne v1, v2, :cond_1
+
+    invoke-static {p1}, Lok6;->E(Ljava/lang/Object;)V
+
+    goto :goto_1
+
+    :cond_1
+    const-string p0, "call to \'resume\' before \'invoke\' with coroutine"
+
+    invoke-static {p0}, Lu3i;->p(Ljava/lang/String;)V
+
+    const/4 p0, 0x0
+
+    return-object p0
+
+    :cond_2
+    invoke-static {p1}, Lok6;->E(Ljava/lang/Object;)V
+
+    iput v2, v0, Lw84;->f:I
+
+    iget-object p0, p0, Lx84;->a:Lg81;
+
+    invoke-static {p0, v0}, Lybm;->p(Ldn8;Lw16;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    sget-object p0, La86;->a:La86;
+
+    if-ne p1, p0, :cond_3
+
+    return-object p0
+
+    :cond_3
+    :goto_1
+    check-cast p1, Ljs3;
+
+    iget-wide p0, p1, Ljs3;->a:J
+
+    new-instance v0, Ljava/lang/Long;
+
+    invoke-direct {v0, p0, p1}, Ljava/lang/Long;-><init>(J)V
+
+    return-object v0
+.end method
+
+.method public final b()V
+    .locals 3
+
+    const-wide/16 v0, 0x0
+
+    iput-wide v0, p0, Lx84;->i:J
+
+    const/4 v2, 0x0
+
+    iput v2, p0, Lx84;->k:I
+
+    iput v2, p0, Lx84;->d:I
+
+    iget-object v2, p0, Lx84;->f:Ljava/util/ArrayList;
+
+    invoke-virtual {v2}, Ljava/util/ArrayList;->clear()V
+
+    iput-wide v0, p0, Lx84;->j:J
+
+    const/4 v0, 0x0
+
+    iput-object v0, p0, Lx84;->c:Ljava/lang/String;
+
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, Lx84;->h:Z
+
+    return-void
+.end method

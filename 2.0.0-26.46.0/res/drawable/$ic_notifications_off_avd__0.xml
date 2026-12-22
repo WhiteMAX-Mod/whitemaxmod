@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector a:height="24.0dip" a:width="24.0dip" a:viewportWidth="24.0" a:viewportHeight="24.0"
+  xmlns:android="http://schemas.android.com/apk/res/android"
+  xmlns:a="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <group a:name="b">
+        <group a:name="c" a:scaleX="0.04688" a:scaleY="0.04688" a:translateX="11.935" a:translateY="11.997">
+            <group a:name="d" a:scaleX="21.38989" a:scaleY="21.38989" a:translateY="160.0">
+                <path a:name="e" a:fillColor="#ffffffff" a:pathData="M0-2.5C1.38-2.5 2.5-1.38 2.5 0C2.5 1.38 1.38 2.5 0 2.5C-1.38 2.5-2.5 1.38-2.5 0C-2.5-1.38-1.38-2.5 0-2.5c" />
+            </group>
+            <group a:name="f" a:scaleX="21.38989" a:scaleY="21.38989" a:translateX="-0.194" a:translateY="92.219">
+                <path a:name="g" a:pathData="M5 2.3C7.5 1.84 8.08 .98 8.08 .18C8.08-1.01 6.82-2.3 0-2.3C-6.82-2.3-8.08-1.01-8.08 .18C-8.08 .98-7.5 1.84-5 2.3" a:strokeColor="#ffffffff" a:strokeWidth="2.0" a:strokeLineCap="round" a:strokeLineJoin="round" />
+            </group>
+            <group a:name="h" a:scaleX="21.38989" a:scaleY="21.38989" a:translateX="-136.529" a:translateY="-7.544">
+                <path a:name="i" a:pathData="M1.6-4.35C1.21-3.41 .84-2.29 .49-.97C-.13 1.37 .49-.05-1.6 4.35" a:strokeColor="#ffffffff" a:strokeWidth="2.0" a:strokeLineCap="round" a:strokeLineJoin="round" />
+            </group>
+            <group a:name="j" a:scaleX="21.38989" a:scaleY="21.38989" a:translateY="-53.333">
+                <path a:name="k" a:pathData="M-4.83-2.14C-4.27-3.5-3.66-4.5-3-5.19C-2.12-6.11-1.13-6.5 0-6.5C2.57-6.5 4.4-4.49 5.91 1.18C6.43 3.13 6.08 2.47 7.17 4.75C7.38 5.21 7.66 5.77 8 6.5" a:strokeColor="#ffffffff" a:strokeWidth="2.0" a:strokeLineCap="round" a:strokeLineJoin="round" />
+            </group>
+            <group a:name="l" a:scaleX="21.38989" a:scaleY="21.38989">
+                <path a:name="m" a:fillColor="#ffffffff" a:pathData="M8 8C8 8-8-8-8-8" a:trimPathStart="1.0" />
+                <path a:name="n" a:pathData="M8 8C8 8-8-8-8-8" a:strokeColor="#ffffffff" a:strokeWidth="2.0" a:trimPathStart="1.0" a:strokeLineCap="round" a:strokeLineJoin="round" />
+            </group>
+        </group>
+    </group>
+    <group a:name="o" />
+</vector>

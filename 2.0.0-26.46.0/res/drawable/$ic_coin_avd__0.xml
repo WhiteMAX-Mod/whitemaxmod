@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector a:height="24.0dip" a:width="24.0dip" a:alpha="0.84" a:viewportWidth="24.0" a:viewportHeight="24.0"
+  xmlns:a="http://schemas.android.com/apk/res/android" xmlns:b="http://schemas.android.com/aapt">
+    <path a:name="m" a:pathData="M15.3 21a6 9 0 1 0 0-18a6 9 0 1 0 0 18M10 21a6 9 0 0 1 0-18M10 21h5.1M4.8 15.1h4.2M4.9 8.8h4.2M10 3h4.9" a:strokeColor="#ff060708" a:strokeWidth="2.0" />
+    <path a:name="a" a:pathData="M14.7 6.4a2.65 5.56 0 0 1 0 11.11" a:strokeColor="#ff060708" a:strokeWidth="1.4" a:strokeLineCap="round" />
+</vector>

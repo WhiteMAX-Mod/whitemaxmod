@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector a:drawable="@drawable/$ic_notifications_on_avd__0"
+  xmlns:android="http://schemas.android.com/apk/res/android"
+  xmlns:a="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <target a:name="d" a:animation="@drawable/$ic_notifications_on_avd__1" />
+    <target a:name="c" a:animation="@drawable/$ic_notifications_on_avd__7" />
+    <target a:name="g" a:animation="@drawable/$ic_notifications_on_avd__16" />
+    <target a:name="k" a:animation="@drawable/$ic_notifications_on_avd__24" />
+    <target a:name="m" a:animation="@drawable/$ic_notifications_on_avd__27" />
+    <target a:name="n" a:animation="@drawable/$ic_notifications_on_avd__29" />
+    <target a:name="o" a:animation="@drawable/$ic_notifications_on_avd__31" />
+</animated-vector>

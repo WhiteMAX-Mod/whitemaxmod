@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set
+  xmlns:a="http://schemas.android.com/apk/res/android" xmlns:b="http://schemas.android.com/aapt">
+    <objectAnimator a:interpolator="@android:interpolator/linear" a:duration="167" a:startOffset="500">
+        <propertyValuesHolder a:propertyName="trimPathStart">
+            <keyframe a:value="0" a:fraction="0.0" />
+            <keyframe a:value="0.96407" a:interpolator="@drawable/$camera_permission_avd__14" a:fraction="0.8862275" />
+            <keyframe a:value="0.97632" a:fraction="0.9083762" />
+            <keyframe a:value="0.97679" a:fraction="0.9101796" />
+            <keyframe a:value="0.98298" a:fraction="0.9341317" />
+            <keyframe a:value="0.98917" a:fraction="0.9580838" />
+            <keyframe a:value="0.99536" a:fraction="0.9820359" />
+            <keyframe a:value="1" a:fraction="1.0" />
+        </propertyValuesHolder>
+        <propertyValuesHolder a:propertyName="trimPathEnd">
+            <keyframe a:value="0.87" a:fraction="0.0" />
+            <keyframe a:value="0.87" a:fraction="0.497006" />
+            <keyframe a:value="0.9706" a:fraction="0.8862275" />
+            <keyframe a:value="0.97632" a:fraction="0.9083762" />
+            <keyframe a:value="0.97721" a:fraction="0.9101796" />
+            <keyframe a:value="0.98754" a:fraction="0.9341317" />
+            <keyframe a:value="0.99487" a:fraction="0.9580838" />
+            <keyframe a:value="0.99904" a:fraction="0.9820359" />
+            <keyframe a:value="1" a:fraction="1.0" />
+        </propertyValuesHolder>
+    </objectAnimator>
+    <objectAnimator a:interpolator="@drawable/$camera_permission_avd__15" a:duration="1500" a:valueFrom="1" a:valueTo="0" a:propertyName="strokeAlpha" />
+</set>

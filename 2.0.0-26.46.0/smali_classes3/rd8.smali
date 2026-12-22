@@ -1,0 +1,297 @@
+.class public final Lrd8;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lru/ok/android/onelog/OneLogAppender;
+
+
+# instance fields
+.field public final a:Lw65;
+
+.field public final b:Ljava/util/concurrent/locks/ReentrantLock;
+
+.field public c:J
+
+
+# direct methods
+.method public constructor <init>(Lw65;Ljava/util/concurrent/locks/ReentrantLock;)V
+    .locals 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const-wide/16 v0, -0x1
+
+    iput-wide v0, p0, Lrd8;->c:J
+
+    iput-object p1, p0, Lrd8;->a:Lw65;
+
+    iput-object p2, p0, Lrd8;->b:Ljava/util/concurrent/locks/ReentrantLock;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Lru/ok/android/onelog/OneLogItem;)V
+    .locals 6
+
+    iget-object v0, p0, Lrd8;->a:Lw65;
+
+    invoke-virtual {v0}, Lw65;->get()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/io/File;
+
+    :try_start_0
+    iget-object v1, p0, Lrd8;->b:Ljava/util/concurrent/locks/ReentrantLock;
+
+    invoke-virtual {v1}, Ljava/util/concurrent/locks/ReentrantLock;->lock()V
+
+    sget-object v1, Lkbe;->e:Lkbe;
+
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-static {v0}, Lfj8;->d(Ljava/io/File;)V
+
+    new-instance v1, Ljava/io/FileOutputStream;
+
+    const/4 v2, 0x1
+
+    invoke-direct {v1, v0, v2}, Ljava/io/FileOutputStream;-><init>(Ljava/io/File;Z)V
+    :try_end_0
+    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_4
+
+    :try_start_1
+    invoke-virtual {v0}, Ljava/io/File;->length()J
+
+    move-result-wide v2
+
+    const-wide/16 v4, 0x0
+
+    cmp-long v2, v2, v4
+
+    if-lez v2, :cond_0
+
+    sget-object v2, Lfj8;->a:[B
+
+    invoke-virtual {v1, v2}, Ljava/io/FileOutputStream;->write([B)V
+
+    :cond_0
+    new-instance v2, Le0g;
+
+    new-instance v3, Li2f;
+
+    invoke-direct {v3, v1}, Li2f;-><init>(Ljava/io/OutputStream;)V
+
+    invoke-direct {v2, v3}, Le0g;-><init>(Ljava/io/Writer;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_2
+
+    :try_start_2
+    invoke-static {v2, p1}, Lfqp;->b(Lx1;Lru/ok/android/onelog/OneLogItem;)V
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_0
+
+    :try_start_3
+    invoke-virtual {v2}, Le0g;->close()V
+    :try_end_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_2
+
+    :try_start_4
+    invoke-virtual {v1}, Ljava/io/FileOutputStream;->close()V
+    :try_end_4
+    .catch Ljava/io/IOException; {:try_start_4 .. :try_end_4} :catch_0
+    .catchall {:try_start_4 .. :try_end_4} :catchall_4
+
+    goto :goto_2
+
+    :catchall_0
+    move-exception p1
+
+    :try_start_5
+    invoke-virtual {v2}, Le0g;->close()V
+    :try_end_5
+    .catchall {:try_start_5 .. :try_end_5} :catchall_1
+
+    goto :goto_0
+
+    :catchall_1
+    move-exception v2
+
+    :try_start_6
+    invoke-virtual {p1, v2}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
+
+    :goto_0
+    throw p1
+    :try_end_6
+    .catchall {:try_start_6 .. :try_end_6} :catchall_2
+
+    :catchall_2
+    move-exception p1
+
+    :try_start_7
+    invoke-virtual {v1}, Ljava/io/FileOutputStream;->close()V
+    :try_end_7
+    .catchall {:try_start_7 .. :try_end_7} :catchall_3
+
+    goto :goto_1
+
+    :catchall_3
+    move-exception v1
+
+    :try_start_8
+    invoke-virtual {p1, v1}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
+
+    :goto_1
+    throw p1
+    :try_end_8
+    .catch Ljava/io/IOException; {:try_start_8 .. :try_end_8} :catch_0
+    .catchall {:try_start_8 .. :try_end_8} :catchall_4
+
+    :catch_0
+    :try_start_9
+    invoke-virtual {v0}, Ljava/io/File;->delete()Z
+
+    sget-object p1, Lkbe;->e:Lkbe;
+
+    iget-object p1, p1, Lkbe;->d:Lnep;
+    :try_end_9
+    .catchall {:try_start_9 .. :try_end_9} :catchall_4
+
+    :goto_2
+    invoke-virtual {v0}, Ljava/io/File;->length()J
+
+    move-result-wide v0
+
+    iput-wide v0, p0, Lrd8;->c:J
+
+    iget-object p0, p0, Lrd8;->b:Ljava/util/concurrent/locks/ReentrantLock;
+
+    invoke-virtual {p0}, Ljava/util/concurrent/locks/ReentrantLock;->unlock()V
+
+    return-void
+
+    :catchall_4
+    move-exception p1
+
+    invoke-virtual {v0}, Ljava/io/File;->length()J
+
+    move-result-wide v0
+
+    iput-wide v0, p0, Lrd8;->c:J
+
+    iget-object p0, p0, Lrd8;->b:Ljava/util/concurrent/locks/ReentrantLock;
+
+    invoke-virtual {p0}, Ljava/util/concurrent/locks/ReentrantLock;->unlock()V
+
+    throw p1
+.end method
+
+.method public final c()V
+    .locals 5
+
+    iget-object v0, p0, Lrd8;->b:Ljava/util/concurrent/locks/ReentrantLock;
+
+    iget-object v1, p0, Lrd8;->a:Lw65;
+
+    invoke-virtual {v1}, Lw65;->get()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ljava/io/File;
+
+    :try_start_0
+    invoke-virtual {v0}, Ljava/util/concurrent/locks/ReentrantLock;->lock()V
+
+    invoke-virtual {v1}, Ljava/io/File;->exists()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_0
+
+    invoke-static {v1}, Lfj8;->b(Ljava/io/File;)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    :cond_0
+    invoke-virtual {v1}, Ljava/io/File;->length()J
+
+    move-result-wide v1
+
+    iput-wide v1, p0, Lrd8;->c:J
+
+    invoke-virtual {v0}, Ljava/util/concurrent/locks/ReentrantLock;->unlock()V
+
+    return-void
+
+    :catchall_0
+    move-exception v2
+
+    invoke-virtual {v1}, Ljava/io/File;->length()J
+
+    move-result-wide v3
+
+    iput-wide v3, p0, Lrd8;->c:J
+
+    invoke-virtual {v0}, Ljava/util/concurrent/locks/ReentrantLock;->unlock()V
+
+    throw v2
+.end method
+
+.method public final d()J
+    .locals 5
+
+    iget-object v0, p0, Lrd8;->b:Ljava/util/concurrent/locks/ReentrantLock;
+
+    iget-wide v1, p0, Lrd8;->c:J
+
+    const-wide/16 v3, 0x0
+
+    cmp-long v3, v1, v3
+
+    if-ltz v3, :cond_0
+
+    return-wide v1
+
+    :cond_0
+    iget-object v1, p0, Lrd8;->a:Lw65;
+
+    invoke-virtual {v1}, Lw65;->get()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ljava/io/File;
+
+    :try_start_0
+    invoke-virtual {v0}, Ljava/util/concurrent/locks/ReentrantLock;->lock()V
+
+    invoke-virtual {v1}, Ljava/io/File;->length()J
+
+    move-result-wide v1
+
+    iput-wide v1, p0, Lrd8;->c:J
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    invoke-virtual {v0}, Ljava/util/concurrent/locks/ReentrantLock;->unlock()V
+
+    iget-wide v0, p0, Lrd8;->c:J
+
+    return-wide v0
+
+    :catchall_0
+    move-exception p0
+
+    invoke-virtual {v0}, Ljava/util/concurrent/locks/ReentrantLock;->unlock()V
+
+    throw p0
+.end method
+
+.method public final flush()V
+    .locals 0
+
+    return-void
+.end method

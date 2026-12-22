@@ -1,0 +1,17 @@
+.class public abstract Ltva;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# static fields
+.field public static final synthetic a:I
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    sget-object v0, Lds3;->a:[C
+
+    return-void
+.end method

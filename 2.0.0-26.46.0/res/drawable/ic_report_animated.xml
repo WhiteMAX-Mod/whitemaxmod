@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector android:drawable="@drawable/$ic_report_animated__0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <target android:name="mark" android:animation="@drawable/$ic_report_animated__1" />
+    <target android:name="bg" android:animation="@drawable/$ic_report_animated__4" />
+    <target android:name="barMask" android:animation="@drawable/$ic_report_animated__15" />
+    <target android:name="dot" android:animation="@drawable/$ic_report_animated__17" />
+    <target android:name="dotInv" android:animation="@drawable/$ic_report_animated__18" />
+    <target android:name="dotMask" android:animation="@drawable/$ic_report_animated__19" />
+</animated-vector>

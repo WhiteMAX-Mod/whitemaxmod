@@ -1,0 +1,850 @@
+.class public final Lhd9;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# instance fields
+.field public final a:Ljava/lang/String;
+
+.field public final b:Lbza;
+
+
+# direct methods
+.method public constructor <init>(Lbza;)V
+    .locals 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const-class v0, Lhd9;
+
+    invoke-virtual {v0}, Ljava/lang/Class;->getName()Ljava/lang/String;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lhd9;->a:Ljava/lang/String;
+
+    iput-object p1, p0, Lhd9;->b:Lbza;
+
+    return-void
+.end method
+
+.method public static c(Lyic;Lkd4;)I
+    .locals 3
+
+    const/4 v0, 0x0
+
+    if-eqz p1, :cond_0
+
+    iget-wide v1, p0, Lyic;->c:J
+
+    invoke-virtual {p1, v1, v2}, Lkd4;->a(J)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_0
+
+    return v0
+
+    :cond_0
+    iget p0, p0, Lyic;->C:I
+
+    and-int/lit8 p1, p0, 0x8
+
+    if-eqz p1, :cond_1
+
+    const/4 v0, 0x1
+
+    :cond_1
+    and-int/lit8 p0, p0, 0x10
+
+    if-eqz p0, :cond_2
+
+    or-int/lit8 v0, v0, 0x2
+
+    :cond_2
+    return v0
+.end method
+
+
+# virtual methods
+.method public final a(JLjava/util/List;Lw16;)Ljava/lang/Object;
+    .locals 23
+
+    move-object/from16 v0, p0
+
+    move-wide/from16 v1, p1
+
+    move-object/from16 v3, p3
+
+    move-object/from16 v4, p4
+
+    sget-object v5, Lreb;->d:Lreb;
+
+    instance-of v6, v4, Lgd9;
+
+    if-eqz v6, :cond_0
+
+    move-object v6, v4
+
+    check-cast v6, Lgd9;
+
+    iget v7, v6, Lgd9;->m:I
+
+    const/high16 v8, -0x80000000
+
+    and-int v9, v7, v8
+
+    if-eqz v9, :cond_0
+
+    sub-int/2addr v7, v8
+
+    iput v7, v6, Lgd9;->m:I
+
+    goto :goto_0
+
+    :cond_0
+    new-instance v6, Lgd9;
+
+    invoke-direct {v6, v0, v4}, Lgd9;-><init>(Lhd9;Lw16;)V
+
+    :goto_0
+    iget-object v4, v6, Lgd9;->k:Ljava/lang/Object;
+
+    sget-object v7, La86;->a:La86;
+
+    iget v8, v6, Lgd9;->m:I
+
+    const/4 v11, 0x3
+
+    const/4 v12, 0x2
+
+    const-string v13, ", messages:"
+
+    const/4 v14, 0x0
+
+    const-wide/16 v16, 0x0
+
+    const/4 v9, 0x1
+
+    if-eqz v8, :cond_4
+
+    if-eq v8, v9, :cond_3
+
+    if-eq v8, v12, :cond_2
+
+    if-ne v8, v11, :cond_1
+
+    iget-wide v1, v6, Lgd9;->d:J
+
+    iget-object v3, v6, Lgd9;->i:Lald;
+
+    iget-object v7, v6, Lgd9;->f:Lwkd;
+
+    iget-object v6, v6, Lgd9;->e:Ljava/util/List;
+
+    check-cast v6, Ljava/util/List;
+
+    invoke-static {v4}, Lok6;->E(Ljava/lang/Object;)V
+
+    move-object/from16 v18, v5
+
+    goto/16 :goto_7
+
+    :cond_1
+    const-string v0, "call to \'resume\' before \'invoke\' with coroutine"
+
+    invoke-static {v0}, Lu3i;->p(Ljava/lang/String;)V
+
+    return-object v14
+
+    :cond_2
+    iget v1, v6, Lgd9;->j:I
+
+    iget-wide v2, v6, Lgd9;->d:J
+
+    iget-object v8, v6, Lgd9;->i:Lald;
+
+    iget-object v9, v6, Lgd9;->h:[J
+
+    iget-object v10, v6, Lgd9;->f:Lwkd;
+
+    iget-object v12, v6, Lgd9;->e:Ljava/util/List;
+
+    check-cast v12, Ljava/util/List;
+
+    invoke-static {v4}, Lok6;->E(Ljava/lang/Object;)V
+
+    move-object v14, v12
+
+    move v12, v1
+
+    move-wide v1, v2
+
+    move-object v3, v8
+
+    move-object v8, v14
+
+    move-object v14, v10
+
+    move-object v10, v9
+
+    move-object v9, v14
+
+    const/4 v14, 0x0
+
+    goto/16 :goto_5
+
+    :cond_3
+    iget v1, v6, Lgd9;->j:I
+
+    iget-wide v2, v6, Lgd9;->d:J
+
+    iget-object v8, v6, Lgd9;->g:[J
+
+    iget-object v9, v6, Lgd9;->f:Lwkd;
+
+    iget-object v10, v6, Lgd9;->e:Ljava/util/List;
+
+    check-cast v10, Ljava/util/List;
+
+    invoke-static {v4}, Lok6;->E(Ljava/lang/Object;)V
+
+    move v12, v1
+
+    move-wide v1, v2
+
+    move-object v3, v10
+
+    const/4 v14, 0x0
+
+    goto/16 :goto_3
+
+    :cond_4
+    invoke-static {v4}, Lok6;->E(Ljava/lang/Object;)V
+
+    new-instance v4, Lwkd;
+
+    invoke-interface {v3}, Ljava/util/List;->size()I
+
+    move-result v8
+
+    invoke-direct {v4, v8}, Lwkd;-><init>(I)V
+
+    invoke-interface {v3}, Ljava/util/List;->size()I
+
+    move-result v8
+
+    new-array v8, v8, [J
+
+    move-object v10, v3
+
+    check-cast v10, Ljava/util/Collection;
+
+    invoke-interface {v10}, Ljava/util/Collection;->size()I
+
+    move-result v10
+
+    const/4 v11, 0x0
+
+    const/4 v12, 0x0
+
+    :goto_1
+    if-ge v11, v10, :cond_6
+
+    invoke-interface {v3, v11}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v19
+
+    move-object/from16 v9, v19
+
+    check-cast v9, Lyic;
+
+    iget-wide v14, v9, Lyic;->b:J
+
+    cmp-long v21, v14, v16
+
+    if-eqz v21, :cond_5
+
+    add-int/lit8 v9, v12, 0x1
+
+    aput-wide v14, v8, v12
+
+    move v12, v9
+
+    goto :goto_2
+
+    :cond_5
+    iget-wide v14, v9, Ll31;->a:J
+
+    const/4 v9, 0x0
+
+    invoke-virtual {v4, v9, v14, v15}, Lwkd;->g(IJ)V
+
+    :goto_2
+    add-int/lit8 v11, v11, 0x1
+
+    goto :goto_1
+
+    :cond_6
+    if-nez v12, :cond_8
+
+    iget-object v0, v0, Lhd9;->a:Ljava/lang/String;
+
+    sget-object v6, Lv5p;->f:Lzke;
+
+    if-eqz v6, :cond_7
+
+    invoke-virtual {v6, v5}, Lzke;->c(Lreb;)Z
+
+    move-result v7
+
+    if-eqz v7, :cond_7
+
+    invoke-interface {v3}, Ljava/util/List;->size()I
+
+    move-result v3
+
+    const-string v7, "GetMessagePinType: all messages without server ids in chat:"
+
+    invoke-static {v3, v1, v2, v7, v13}, Lyr9;->r(IJLjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    const/4 v2, 0x0
+
+    invoke-virtual {v6, v5, v0, v1, v2}, Lzke;->d(Lreb;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    :cond_7
+    return-object v4
+
+    :cond_8
+    iget-object v9, v0, Lhd9;->b:Lbza;
+
+    invoke-interface {v9}, Lbza;->getValue()Ljava/lang/Object;
+
+    move-result-object v9
+
+    check-cast v9, Ljd4;
+
+    move-object v10, v3
+
+    check-cast v10, Ljava/util/List;
+
+    iput-object v10, v6, Lgd9;->e:Ljava/util/List;
+
+    iput-object v4, v6, Lgd9;->f:Lwkd;
+
+    iput-object v8, v6, Lgd9;->g:[J
+
+    iput-wide v1, v6, Lgd9;->d:J
+
+    iput v12, v6, Lgd9;->j:I
+
+    const/4 v10, 0x1
+
+    iput v10, v6, Lgd9;->m:I
+
+    invoke-virtual {v9}, Ljd4;->f()Lbc4;
+
+    move-result-object v9
+
+    iget-object v9, v9, Lbc4;->a:Lf9i;
+
+    new-instance v11, Lx23;
+
+    const/16 v14, 0xa
+
+    invoke-direct {v11, v1, v2, v14}, Lx23;-><init>(JB)V
+
+    const/4 v14, 0x0
+
+    invoke-static {v6, v9, v10, v14, v11}, Lkk0;->B(Lw16;Lf9i;ZZLv59;)Ljava/lang/Object;
+
+    move-result-object v9
+
+    if-eq v9, v7, :cond_d
+
+    move-object/from16 v22, v9
+
+    move-object v9, v4
+
+    move-object/from16 v4, v22
+
+    :goto_3
+    check-cast v4, Ljava/lang/Boolean;
+
+    invoke-virtual {v4}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result v4
+
+    if-nez v4, :cond_a
+
+    iget-object v0, v0, Lhd9;->a:Ljava/lang/String;
+
+    sget-object v4, Lv5p;->f:Lzke;
+
+    if-eqz v4, :cond_9
+
+    invoke-virtual {v4, v5}, Lzke;->c(Lreb;)Z
+
+    move-result v6
+
+    if-eqz v6, :cond_9
+
+    invoke-interface {v3}, Ljava/util/List;->size()I
+
+    move-result v3
+
+    const-string v6, "GetMessagePinType: pins is empty in chat:"
+
+    invoke-static {v3, v1, v2, v6, v13}, Lyr9;->r(IJLjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    const/4 v2, 0x0
+
+    invoke-virtual {v4, v5, v0, v1, v2}, Lzke;->d(Lreb;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    :cond_9
+    return-object v9
+
+    :cond_a
+    array-length v4, v8
+
+    if-ne v12, v4, :cond_b
+
+    move-object v4, v8
+
+    goto :goto_4
+
+    :cond_b
+    invoke-static {v8, v12}, Ljava/util/Arrays;->copyOf([JI)[J
+
+    move-result-object v4
+
+    :goto_4
+    new-instance v8, Lald;
+
+    array-length v10, v4
+
+    invoke-direct {v8, v10}, Lald;-><init>(I)V
+
+    iget-object v10, v0, Lhd9;->b:Lbza;
+
+    invoke-interface {v10}, Lbza;->getValue()Ljava/lang/Object;
+
+    move-result-object v10
+
+    check-cast v10, Ljd4;
+
+    move-object v11, v3
+
+    check-cast v11, Ljava/util/List;
+
+    iput-object v11, v6, Lgd9;->e:Ljava/util/List;
+
+    iput-object v9, v6, Lgd9;->f:Lwkd;
+
+    const/4 v11, 0x0
+
+    iput-object v11, v6, Lgd9;->g:[J
+
+    iput-object v4, v6, Lgd9;->h:[J
+
+    iput-object v8, v6, Lgd9;->i:Lald;
+
+    iput-wide v1, v6, Lgd9;->d:J
+
+    iput v12, v6, Lgd9;->j:I
+
+    const/4 v11, 0x2
+
+    iput v11, v6, Lgd9;->m:I
+
+    invoke-virtual {v10, v1, v2, v4, v6}, Ljd4;->t(J[JLw16;)Ljava/lang/Object;
+
+    move-result-object v10
+
+    if-eq v10, v7, :cond_d
+
+    move-object/from16 v22, v8
+
+    move-object v8, v3
+
+    move-object/from16 v3, v22
+
+    move-object/from16 v22, v10
+
+    move-object v10, v4
+
+    move-object/from16 v4, v22
+
+    :goto_5
+    check-cast v4, Llld;
+
+    iget-object v11, v4, Llld;->a:[Ljava/lang/Object;
+
+    iget v4, v4, Llld;->b:I
+
+    move v15, v14
+
+    :goto_6
+    if-ge v15, v4, :cond_c
+
+    aget-object v18, v11, v15
+
+    move-object/from16 v14, v18
+
+    check-cast v14, Lxa4;
+
+    move/from16 v20, v4
+
+    move-object/from16 v18, v5
+
+    iget-wide v4, v14, Lxa4;->b:J
+
+    invoke-virtual {v3, v4, v5, v14}, Lald;->l(JLjava/lang/Object;)V
+
+    add-int/lit8 v15, v15, 0x1
+
+    move-object/from16 v5, v18
+
+    move/from16 v4, v20
+
+    goto :goto_6
+
+    :cond_c
+    move-object/from16 v18, v5
+
+    iget v4, v3, Lald;->e:I
+
+    array-length v5, v10
+
+    if-ge v4, v5, :cond_f
+
+    iget-object v4, v0, Lhd9;->b:Lbza;
+
+    invoke-interface {v4}, Lbza;->getValue()Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, Ljd4;
+
+    move-object v5, v8
+
+    check-cast v5, Ljava/util/List;
+
+    iput-object v5, v6, Lgd9;->e:Ljava/util/List;
+
+    iput-object v9, v6, Lgd9;->f:Lwkd;
+
+    const/4 v11, 0x0
+
+    iput-object v11, v6, Lgd9;->g:[J
+
+    iput-object v11, v6, Lgd9;->h:[J
+
+    iput-object v3, v6, Lgd9;->i:Lald;
+
+    iput-wide v1, v6, Lgd9;->d:J
+
+    iput v12, v6, Lgd9;->j:I
+
+    const/4 v5, 0x3
+
+    iput v5, v6, Lgd9;->m:I
+
+    invoke-virtual {v4, v1, v2, v6}, Ljd4;->n(JLw16;)Ljava/lang/Object;
+
+    move-result-object v4
+
+    if-ne v4, v7, :cond_e
+
+    :cond_d
+    return-object v7
+
+    :cond_e
+    move-object v6, v8
+
+    move-object v7, v9
+
+    :goto_7
+    check-cast v4, Lkd4;
+
+    move-object v8, v6
+
+    move-object v9, v7
+
+    goto :goto_8
+
+    :cond_f
+    const/4 v4, 0x0
+
+    :goto_8
+    move-object v5, v8
+
+    check-cast v5, Ljava/util/Collection;
+
+    invoke-interface {v5}, Ljava/util/Collection;->size()I
+
+    move-result v5
+
+    const/4 v15, 0x0
+
+    :goto_9
+    if-ge v15, v5, :cond_12
+
+    invoke-interface {v8, v15}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v6
+
+    check-cast v6, Lyic;
+
+    iget-wide v10, v6, Lyic;->b:J
+
+    cmp-long v7, v10, v16
+
+    if-eqz v7, :cond_11
+
+    invoke-virtual {v3, v10, v11}, Lald;->e(J)Ljava/lang/Object;
+
+    move-result-object v7
+
+    check-cast v7, Lxa4;
+
+    if-eqz v7, :cond_10
+
+    iget v7, v7, Lxa4;->g:I
+
+    goto :goto_a
+
+    :cond_10
+    invoke-static {v6, v4}, Lhd9;->c(Lyic;Lkd4;)I
+
+    move-result v7
+
+    :goto_a
+    iget-wide v10, v6, Ll31;->a:J
+
+    invoke-virtual {v9, v7, v10, v11}, Lwkd;->g(IJ)V
+
+    :cond_11
+    add-int/lit8 v15, v15, 0x1
+
+    goto :goto_9
+
+    :cond_12
+    iget-object v0, v0, Lhd9;->a:Ljava/lang/String;
+
+    sget-object v3, Lv5p;->f:Lzke;
+
+    if-eqz v3, :cond_13
+
+    move-object/from16 v4, v18
+
+    invoke-virtual {v3, v4}, Lzke;->c(Lreb;)Z
+
+    move-result v5
+
+    if-eqz v5, :cond_13
+
+    invoke-interface {v8}, Ljava/util/List;->size()I
+
+    move-result v5
+
+    const-string v6, "GetMessagePinType: pins exist in chat:"
+
+    invoke-static {v5, v1, v2, v6, v13}, Lyr9;->r(IJLjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    const/4 v11, 0x0
+
+    invoke-virtual {v3, v4, v0, v1, v11}, Lzke;->d(Lreb;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    :cond_13
+    return-object v9
+.end method
+
+.method public final b(JLy16;Lyic;)Ljava/lang/Object;
+    .locals 11
+
+    instance-of v0, p3, Lfd9;
+
+    if-eqz v0, :cond_0
+
+    move-object v0, p3
+
+    check-cast v0, Lfd9;
+
+    iget v1, v0, Lfd9;->j:I
+
+    const/high16 v2, -0x80000000
+
+    and-int v3, v1, v2
+
+    if-eqz v3, :cond_0
+
+    sub-int/2addr v1, v2
+
+    iput v1, v0, Lfd9;->j:I
+
+    :goto_0
+    move-object v6, v0
+
+    goto :goto_1
+
+    :cond_0
+    new-instance v0, Lfd9;
+
+    invoke-direct {v0, p0, p3}, Lfd9;-><init>(Lhd9;Ly16;)V
+
+    goto :goto_0
+
+    :goto_1
+    iget-object p3, v6, Lfd9;->h:Ljava/lang/Object;
+
+    iget v0, v6, Lfd9;->j:I
+
+    iget-object v7, p0, Lhd9;->b:Lbza;
+
+    const/4 v8, 0x0
+
+    const/4 v9, 0x2
+
+    const/4 v1, 0x1
+
+    sget-object v10, La86;->a:La86;
+
+    if-eqz v0, :cond_3
+
+    if-eq v0, v1, :cond_2
+
+    if-ne v0, v9, :cond_1
+
+    iget-object p0, v6, Lfd9;->g:Lyic;
+
+    iget-object p1, v6, Lfd9;->f:Lhd9;
+
+    invoke-static {p3}, Lok6;->E(Ljava/lang/Object;)V
+
+    move-object p4, p0
+
+    move-object p0, p1
+
+    goto :goto_3
+
+    :cond_1
+    const-string p0, "call to \'resume\' before \'invoke\' with coroutine"
+
+    invoke-static {p0}, Lu3i;->p(Ljava/lang/String;)V
+
+    return-object v8
+
+    :cond_2
+    iget-wide p1, v6, Lfd9;->d:J
+
+    iget-object p4, v6, Lfd9;->e:Lyic;
+
+    invoke-static {p3}, Lok6;->E(Ljava/lang/Object;)V
+
+    goto :goto_2
+
+    :cond_3
+    invoke-static {p3}, Lok6;->E(Ljava/lang/Object;)V
+
+    iget-wide v2, p4, Lyic;->b:J
+
+    const-wide/16 v4, 0x0
+
+    cmp-long p3, v2, v4
+
+    if-nez p3, :cond_4
+
+    new-instance p0, Lfwf;
+
+    const/4 p1, 0x0
+
+    invoke-direct {p0, p1}, Lfwf;-><init>(I)V
+
+    return-object p0
+
+    :cond_4
+    invoke-interface {v7}, Lbza;->getValue()Ljava/lang/Object;
+
+    move-result-object p3
+
+    check-cast p3, Ljd4;
+
+    iget-wide v4, p4, Lyic;->b:J
+
+    iput-object p4, v6, Lfd9;->e:Lyic;
+
+    iput-wide p1, v6, Lfd9;->d:J
+
+    iput v1, v6, Lfd9;->j:I
+
+    move-wide v2, p1
+
+    move-object v1, p3
+
+    invoke-virtual/range {v1 .. v6}, Ljd4;->s(JJLy16;)Ljava/lang/Object;
+
+    move-result-object p3
+
+    if-eq p3, v10, :cond_6
+
+    move-wide p1, v2
+
+    :goto_2
+    check-cast p3, Lxa4;
+
+    if-eqz p3, :cond_5
+
+    iget p0, p3, Lxa4;->g:I
+
+    goto :goto_4
+
+    :cond_5
+    invoke-interface {v7}, Lbza;->getValue()Ljava/lang/Object;
+
+    move-result-object p3
+
+    check-cast p3, Ljd4;
+
+    iput-object v8, v6, Lfd9;->e:Lyic;
+
+    iput-object p0, v6, Lfd9;->f:Lhd9;
+
+    iput-object p4, v6, Lfd9;->g:Lyic;
+
+    iput-wide p1, v6, Lfd9;->d:J
+
+    iput v9, v6, Lfd9;->j:I
+
+    invoke-virtual {p3, p1, p2, v6}, Ljd4;->n(JLw16;)Ljava/lang/Object;
+
+    move-result-object p3
+
+    if-ne p3, v10, :cond_7
+
+    :cond_6
+    return-object v10
+
+    :cond_7
+    :goto_3
+    check-cast p3, Lkd4;
+
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-static {p4, p3}, Lhd9;->c(Lyic;Lkd4;)I
+
+    move-result p0
+
+    :goto_4
+    new-instance p1, Lfwf;
+
+    invoke-direct {p1, p0}, Lfwf;-><init>(I)V
+
+    return-object p1
+.end method

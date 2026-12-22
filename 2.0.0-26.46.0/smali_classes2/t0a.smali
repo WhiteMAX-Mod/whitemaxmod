@@ -1,0 +1,121 @@
+.class public final synthetic Lt0a;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lh09;
+
+
+# instance fields
+.field public final synthetic a:B
+
+.field public final synthetic b:Ljava/lang/Object;
+
+
+# direct methods
+.method public synthetic constructor <init>(Ljava/lang/Object;B)V
+    .locals 0
+
+    iput-byte p2, p0, Lt0a;->a:B
+
+    iput-object p1, p0, Lt0a;->b:Ljava/lang/Object;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Li09;)V
+    .locals 3
+
+    iget-byte v0, p0, Lt0a;->a:B
+
+    iget-object p0, p0, Lt0a;->b:Ljava/lang/Object;
+
+    packed-switch v0, :pswitch_data_0
+
+    check-cast p0, Lbii;
+
+    iget-object v0, p0, Lbii;->a:Ljava/lang/Object;
+
+    monitor-enter v0
+
+    :try_start_0
+    iget v1, p0, Lbii;->b:I
+
+    add-int/lit8 v1, v1, -0x1
+
+    iput v1, p0, Lbii;->b:I
+
+    iget-boolean v2, p0, Lbii;->c:Z
+
+    if-eqz v2, :cond_0
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {p0}, Lbii;->close()V
+
+    :cond_0
+    iget-object p0, p0, Lbii;->f:Lpil;
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    if-eqz p0, :cond_1
+
+    invoke-virtual {p0, p1}, Lpil;->a(Li09;)V
+
+    :cond_1
+    return-void
+
+    :goto_0
+    :try_start_1
+    monitor-exit v0
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    throw p0
+
+    :catchall_0
+    move-exception p0
+
+    goto :goto_0
+
+    :pswitch_0
+    check-cast p0, Lu0a;
+
+    iget-object p0, p0, Lu0a;->e:Ljava/lang/Object;
+
+    check-cast p0, Ljava/lang/ref/WeakReference;
+
+    invoke-virtual {p0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Lv0a;
+
+    if-eqz p0, :cond_2
+
+    iget-object p1, p0, Lv0a;->v:Ljava/util/concurrent/Executor;
+
+    new-instance v0, Lsn7;
+
+    const/16 v1, 0x10
+
+    invoke-direct {v0, p0, v1}, Lsn7;-><init>(Ljava/lang/Object;B)V
+
+    invoke-interface {p1, v0}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
+
+    :cond_2
+    return-void
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method

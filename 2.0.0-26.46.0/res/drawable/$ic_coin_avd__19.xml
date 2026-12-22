@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<objectAnimator a:interpolator="@android:anim/linear_interpolator" a:duration="2000"
+  xmlns:a="http://schemas.android.com/apk/res/android" xmlns:b="http://schemas.android.com/aapt">
+    <propertyValuesHolder a:propertyName="strokeAlpha">
+        <keyframe a:value="1" a:fraction="0.0" />
+        <keyframe a:value="1" a:fraction="0.26099" />
+        <keyframe a:value="0" a:fraction="0.261" />
+        <keyframe a:value="0" a:fraction="0.29159" />
+        <keyframe a:value="1" a:fraction="0.2916" />
+        <keyframe a:value="1" a:fraction="0.55929" />
+        <keyframe a:value="0" a:fraction="0.5593" />
+        <keyframe a:value="0" a:fraction="0.58162" />
+        <keyframe a:value="1" a:fraction="0.58163" />
+        <keyframe a:value="1" a:fraction="1.0" />
+    </propertyValuesHolder>
+</objectAnimator>
