@@ -383,6 +383,7 @@
     const p0, 0x7f09060b
 
     invoke-virtual {v0, p0}, Landroid/view/View;->setId(I)V
+invoke-static {v0}, Lone/me/mods/Mods;->attachVideoCircleTapPickerLazy(Landroid/view/View;)V
 
     invoke-virtual {v0, v9}, Landroid/view/View;->setSaveEnabled(Z)V
 

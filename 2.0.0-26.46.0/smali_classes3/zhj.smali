@@ -364,6 +364,8 @@
     invoke-virtual {v6, v7}, Landroid/view/View;->setVisibility(I)V
 
     invoke-virtual {v6, v5}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+    invoke-static {v6, v5}, Lone/me/mods/Mods;->attachHiddenPhone(Landroid/widget/TextView;Ljava/lang/CharSequence;)V
+
 
     iget-object v6, p1, Lflj;->e:Landroidx/appcompat/widget/AppCompatTextView;
 

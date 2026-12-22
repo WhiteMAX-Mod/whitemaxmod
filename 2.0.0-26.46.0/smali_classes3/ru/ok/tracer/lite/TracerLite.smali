@@ -406,6 +406,13 @@
 
 .method public final isDisabled()Z
     .locals 2
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsBlocked()Z
+    move-result v0
+    if-eqz v0, :wm_tl_pass
+    const/4 v0, 0x1
+    return v0
+    :wm_tl_pass
+
 
     iget-boolean v0, p0, Lru/ok/tracer/lite/TracerLite;->isExplicitlyDisabled:Z
 

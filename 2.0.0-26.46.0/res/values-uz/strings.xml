@@ -155,8 +155,8 @@ ulang"</string>
     <string name="call_admins_settings_waiting_room_desc">Faqat sizning ruxsatingiz bilan ulanadi</string>
     <string name="call_admins_settings_waiting_room_disabled_state_accessibility">Hozir o‘chirilgan</string>
     <string name="call_admins_settings_waiting_room_enabled_state_accessibility">Hozir yoqilgan</string>
-    <string name="call_ask_permission_audio_video_denied_description">Sozlamalarda MAX ni tanlang va kamera va mikrofonga kirishni yoqing</string>
-    <string name="call_ask_permission_denied_description">Sozlamalarda MAX ni tanlang va mikrofonga kirishni yoqing</string>
+    <string name="call_ask_permission_audio_video_denied_description">Sozlamalarda WhiteMAX ni tanlang va kamera va mikrofonga kirishni yoqing</string>
+    <string name="call_ask_permission_denied_description">Sozlamalarda WhiteMAX ni tanlang va mikrofonga kirishni yoqing</string>
     <string name="call_by_cellular">"Uyali aloqa tarmog‘i 
 orqali qo‘ng‘iroq qilish"</string>
     <string name="call_cancel">Yopish</string>
@@ -254,17 +254,17 @@ va qo‘ng‘iroqlarni qabul qilish uchun"</string>
 bilan javob berish"</string>
     <string name="call_incoming_apply_video_call_description">"Video
 orqali javob berish"</string>
-    <string name="call_incoming_audio_call">MAX kiruvchi audioqo‘ng‘iroq</string>
+    <string name="call_incoming_audio_call">WhiteMAX kiruvchi audioqo‘ng‘iroq</string>
     <string name="call_incoming_audio_call_for">%s uchun qo‘ng‘iroq</string>
-    <string name="call_incoming_audio_call_from_accessibility">%1$s dan MAX audio qo‘ng‘irog‘i</string>
+    <string name="call_incoming_audio_call_from_accessibility">%1$s dan WhiteMAX audio qo‘ng‘irog‘i</string>
     <string name="call_incoming_call_video_disable">Kamerani o‘chirish</string>
     <string name="call_incoming_call_video_enable">Kamerani yoqish</string>
     <string name="call_incoming_cancel_call_description">Rad etish</string>
     <string name="call_incoming_from_organization">Tashkilotdan qo‘ng‘iroq bo‘ldi</string>
     <string name="call_incoming_reject_accessibility">Rad etish</string>
-    <string name="call_incoming_video_call">MAX kiruvchi videoqo‘ng‘iroq</string>
+    <string name="call_incoming_video_call">WhiteMAX kiruvchi videoqo‘ng‘iroq</string>
     <string name="call_incoming_video_call_for">%s uchun videoqo‘ng‘iroq</string>
-    <string name="call_incoming_video_call_from_accessibility">%1$s dan MAX videoqo‘ng‘irog‘i</string>
+    <string name="call_incoming_video_call_from_accessibility">%1$s dan WhiteMAX videoqo‘ng‘irog‘i</string>
     <string name="call_incoming_warning_not_contact">Kontaktlarda yo‘q</string>
     <string name="call_indicator_expand_accessibility">Faol qo‘ng‘iroqni ochish</string>
     <string name="call_indicator_unavailable_call">Telefon orqali bog‘lana olmadik</string>
@@ -303,12 +303,12 @@ ulashish"</string>
     <string name="call_link_share_dialog_share_link_description">Qo‘ng‘iroqqa havola: %s</string>
     <string name="call_link_share_dialog_share_link_dialog_intent_title">Havolani ulashish</string>
     <string name="call_log_group_call_name">Групповой звонок</string>
-    <string name="call_log_user_call_name">Пользователь MAX</string>
+    <string name="call_log_user_call_name">Пользователь WhiteMAX</string>
     <string name="call_main_speaker_phone_disabled">Suhbatdosh mikrofonni o‘chirdi</string>
     <string name="call_main_speaker_share_screen">%s ekranni ko‘rsatmoqda</string>
     <string name="call_max_connect_failed_subtitle">Mobil aloqa tarmog‘i orqali qo‘ng‘iroq qilib ko‘ring. Qo‘ng‘iroq narxi operatoringizga bog‘liq</string>
     <string name="call_max_connect_failed_subtitle_ios">Попробуйте позвонить по сотовой сети</string>
-    <string name="call_max_connect_failed_title">MAX orqali bog‘lanish imkoni bo‘lmadi</string>
+    <string name="call_max_connect_failed_title">WhiteMAX orqali bog‘lanish imkoni bo‘lmadi</string>
     <string name="call_me_in_waiting_room">Siz kutish zalidasiz</string>
     <string name="call_me_member">Siz</string>
     <string name="call_members_accessibility">Qo‘ng‘iroq ishtirokchilari</string>
@@ -329,7 +329,7 @@ ulashish"</string>
     <string name="call_notification_incoming_take_call">Javob berish</string>
     <string name="call_notification_incoming_text">Kiruvchi chaqiruv</string>
     <string name="call_notification_incoming_video_call">Kiruvchi videoqo‘ng‘iroq</string>
-    <string name="call_notification_name_temp">MAX qo‘ng‘irog‘i</string>
+    <string name="call_notification_name_temp">WhiteMAX qo‘ng‘irog‘i</string>
     <string name="call_notification_ongoing_text">Joriy chaqiruv</string>
     <string name="call_notification_screening_text">Kiruvchi chaqiruvni filtrlash</string>
     <string name="call_opponent_connected_configuring_audio">"Собеседник подключился.
@@ -788,7 +788,7 @@ imkoni bo‘lmadi"</string>
     <string name="chat_screen_pins_title">Mahkamlangan xabarlar</string>
     <string name="chat_screen_pins_update_error">Техническая заминка</string>
     <string name="chat_screen_pmb_complain_thanks_snackbar">MAXni xavfsiz qilayotganingiz uchun rahmat</string>
-    <string name="chat_screen_portal_blocked_empty_subtitle">MAX foydalanish qoidalari buzilgan</string>
+    <string name="chat_screen_portal_blocked_empty_subtitle">WhiteMAX foydalanish qoidalari buzilgan</string>
     <string name="chat_screen_portal_blocked_empty_subtitle_footer">Xavfsizligingiz uchun yozishmalaringizni yashirdik</string>
     <string name="chat_screen_posts_disabled">Вы не можете публиковать посты</string>
     <string name="chat_screen_read_participants_empty">Hozircha boshqa hech kim o‘qimagan</string>
@@ -824,7 +824,7 @@ imkoni bo‘lmadi"</string>
     <string name="chats_list_search_clear_recent_dialog_title">Qidiruv tarixi tozalansinmi?</string>
     <string name="chats_list_search_clear_recent_title_history">Очистить всю историю</string>
     <string name="chats_list_search_contacts_header">Kontaktlar</string>
-    <string name="chats_list_search_global_section_header">Найдено в MAX</string>
+    <string name="chats_list_search_global_section_header">Найдено в WhiteMAX</string>
     <string name="chats_list_search_hide_from_recent">Скрыть из недавнего</string>
     <string name="chats_list_search_hint">Odamlar, chatlar va xabarlar</string>
     <string name="chats_list_search_local_section_header">Мои чаты и подписки</string>
@@ -882,7 +882,7 @@ imkoni bo‘lmadi"</string>
     <string name="contact_empty_last_seen">yaqinda</string>
     <string name="contact_list_call_contact_title">Kontaktga qo‘ng‘iroq qilish</string>
     <string name="contact_list_confirm_resync_contacts_cancel">Не обновлять</string>
-    <string name="contact_list_confirm_resync_contacts_description">Оставим только людей из телефонной книги и тех, кого вы добавили в MAX. Все ваши чаты сохранятся</string>
+    <string name="contact_list_confirm_resync_contacts_description">Оставим только людей из телефонной книги и тех, кого вы добавили в WhiteMAX. Все ваши чаты сохранятся</string>
     <string name="contact_list_confirm_resync_contacts_title">Обновить контакты?</string>
     <string name="contact_list_contact_delete_snackbar_title">Siz kontaktni o‘chirib yubordingiz</string>
     <string name="contact_list_menu_item_add_contact">Kontakt qo‘shish</string>
@@ -972,8 +972,8 @@ imkoni bo‘lmadi"</string>
     <string name="fake_boss_show_mutual_chats">Ko‘rsatish</string>
     <string name="faq_title">Yordam</string>
     <string name="favorite_chats_limit_exceeded">Ko‘pi bilan %d ta chat yoki kanalni tanlanganlarga qo‘shish mumkin</string>
-    <string name="feedback_subject">MAX Android feedback</string>
-    <string name="feedback_subject_auth" formatted="false">MAX Android feedback from %s (#%s)</string>
+    <string name="feedback_subject">WhiteMAX Android feedback</string>
+    <string name="feedback_subject_auth" formatted="false">WhiteMAX Android feedback from %s (#%s)</string>
     <string name="feedback_user_info" formatted="false">"user: %s (#%s)
 "</string>
     <string name="file_deleted">Yuklab olingan fayl topilmadi</string>
@@ -1005,14 +1005,14 @@ imkoni bo‘lmadi"</string>
     <string name="folder_new">Yangilari</string>
     <string name="folder_personal">Shaxsiy</string>
     <string name="folder_read_folder">Hammasini o‘qish</string>
-    <string name="force_update_downloading_state_title">Скачиваем новую версию MAX</string>
+    <string name="force_update_downloading_state_title">Скачиваем новую версию WhiteMAX</string>
     <string name="force_update_initial_state_button">Скачать обновление</string>
     <string name="force_update_installing_state_subtitle">Это может занять некоторое время</string>
     <string name="force_update_installing_state_title">Устанавливаем обновление</string>
     <string name="force_update_ready_to_install_state_button">Установить и перезагрузить</string>
     <string name="force_update_ready_to_install_state_title">Новая версия готова к установке</string>
     <string name="force_update_subtitle">Ushbu versiyada yozish va qo‘ng‘iroq qilish mumkin emas. MAXdan foydalanishni davom ettirish uchun ilovani yangilang</string>
-    <string name="force_update_title">MAX versiyangiz eskirgan</string>
+    <string name="force_update_title">WhiteMAX versiyangiz eskirgan</string>
     <string name="forward">Boshqaga yuborish</string>
     <string name="forward_message_hint">Xabar</string>
     <string name="forward_story_post_unavailable">Пост больше не доступен</string>
@@ -1030,7 +1030,7 @@ imkoni bo‘lmadi"</string>
     <string name="go_to_forward">O‘tish</string>
     <string name="go_to_message">Xabarga o‘tish</string>
     <string name="go_to_settings">Sozlamalarga o‘tish</string>
-    <string name="incoming_group_description">Входящий групповой звонок MAX</string>
+    <string name="incoming_group_description">Входящий групповой звонок WhiteMAX</string>
     <string name="incoming_group_for_account">Групповой звонок для %1$s</string>
     <string name="incoming_group_two_names">%1$s и %2$s</string>
     <string name="informer_self_update_finish_subtitle">Faqat yangilash qoldi xolos</string>
@@ -1098,7 +1098,7 @@ imkoni bo‘lmadi"</string>
     <string name="link_interceptor_warning_blocked_description">"Sayt qurilmangizga zarar yetkazishi mumkin
 
 %s"</string>
-    <string name="link_interceptor_warning_blocked_title">MAX himoyasi ishga tushdi</string>
+    <string name="link_interceptor_warning_blocked_title">WhiteMAX himoyasi ishga tushdi</string>
     <string name="link_interceptor_warning_cancel">O‘tmaslik</string>
     <string name="link_interceptor_warning_open_description">"Sayt sizga tanish ekanligiga ishonch hosil qiling. Shaxsiy ma’lumotlaringizni ulashayotganda ehtiyot bo‘ling
 
@@ -1325,14 +1325,14 @@ qayta urinib ko‘ring"</string>
     <string name="oneme_background_wake_enable_button">Yoqish</string>
     <string name="oneme_background_wake_enabled">Siz fon rejimida ishlashni yoqdingiz - bu aloqada qolishingizga yordam beradi</string>
     <string name="oneme_background_wake_energy_saving_blocks">Energiyani tejash fonda ishlashni bloklaydi</string>
-    <string name="oneme_background_wake_notification_subtitle">"MAX fonda ishlaydi, shunda
+    <string name="oneme_background_wake_notification_subtitle">"WhiteMAX fonda ishlaydi, shunda
 siz xabarlar va qo‘ng‘iroqlarni qabul qilasiz"</string>
     <string name="oneme_background_wake_notification_title">MAXda bildirishnomalar yoqilgan</string>
     <string name="oneme_background_wake_sheet_button">O‘z vaqtida olish</string>
-    <string name="oneme_background_wake_sheet_description">MAX tarmoq uzilishlarida ham fonda xabarlar va qo‘ng‘iroqlarni yetkazib bera oladi</string>
+    <string name="oneme_background_wake_sheet_description">WhiteMAX tarmoq uzilishlarida ham fonda xabarlar va qo‘ng‘iroqlarni yetkazib bera oladi</string>
     <string name="oneme_background_wake_sheet_title">Bildirishnomalarni o‘z vaqtida oling</string>
     <string name="oneme_background_wake_suggestion">Internetda uzilishlar bo‘lganda aloqada qoling</string>
-    <string name="oneme_background_wake_suggestion_sticky_caption">MAX ularni fonda yetkazib beradi</string>
+    <string name="oneme_background_wake_suggestion_sticky_caption">WhiteMAX ularni fonda yetkazib beradi</string>
     <string name="oneme_background_wake_suggestion_sticky_title">Tarmoq uzilishlari haqida bildirishnomalarni yoqing</string>
     <string name="oneme_bot_shortlink_action_share_link_text">"Quyidagi havoladagi botdan foydalaning:
 %s"</string>
@@ -1553,7 +1553,7 @@ va qo‘ng‘iroq qila olmaysiz"</string>
     <string name="oneme_login_confirm_callout_title">"Kirishni tasdiqlash uchun %s
 raqamidan qo‘ng‘iroq qiling"</string>
     <string name="oneme_login_confirm_description_confirm_codes">\"Tasdiqlash kodlari\"</string>
-    <string name="oneme_login_confirm_description_foreign_with_chat_name">Kiruvchi raqamning oxirgi 6 ta raqamini kiriting. Agar qo‘ng‘iroq bo‘lmasa, MAX da %s SMS va chatni tekshiring</string>
+    <string name="oneme_login_confirm_description_foreign_with_chat_name">Kiruvchi raqamning oxirgi 6 ta raqamini kiriting. Agar qo‘ng‘iroq bo‘lmasa, WhiteMAX da %s SMS va chatni tekshiring</string>
     <string name="oneme_login_confirm_description_russian_no_chat_name">Проверьте входящие СМС</string>
     <string name="oneme_login_confirm_info_loading_1">Bir daqiqa…</string>
     <string name="oneme_login_confirm_info_loading_2">Yana bir daqiqa…</string>
@@ -1663,7 +1663,7 @@ QR orqali tasdiqlang"</string>
     <string name="oneme_notifications_settings_chat_type_pin_reply_button">Faqat javoblar va pinlar</string>
     <string name="oneme_notifications_settings_comments_button">Izohlaringizga berilgan javoblar haqida xabar berish</string>
     <string name="oneme_notifications_settings_comments_section_title">Izohlar</string>
-    <string name="oneme_notifications_settings_default_ringtone_title">Brendli MAX</string>
+    <string name="oneme_notifications_settings_default_ringtone_title">Brendli WhiteMAX</string>
     <string name="oneme_notifications_settings_dialog_enable_notifications_button">Bildirishnomalarni yoqish</string>
     <string name="oneme_notifications_settings_dialog_settings_button">Shaxsiy chatlar</string>
     <string name="oneme_notifications_settings_dialog_toolbar_title">Shaxsiy chatlar</string>
@@ -1687,7 +1687,7 @@ QR orqali tasdiqlang"</string>
     <string name="oneme_notifications_settings_other_toolbar_title">Boshqa bildirishnomalar</string>
     <string name="oneme_notifications_settings_reset_settings_button">Sozlamalarni tiklash</string>
     <string name="oneme_notifications_settings_show_content_button">Tizim bildirishnomalarida tarkibni ko‘rsatish</string>
-    <string name="oneme_notifications_settings_show_on_lock_screen_description">MAX kichraytirilganda qo‘ng‘iroqlar kelmasligi mumkin</string>
+    <string name="oneme_notifications_settings_show_on_lock_screen_description">WhiteMAX kichraytirilganda qo‘ng‘iroqlar kelmasligi mumkin</string>
     <string name="oneme_notifications_settings_show_on_lock_screen_title">Qulflangan ekran</string>
     <string name="oneme_notifications_settings_system_default_ringtone_title">Tizimdagi kabi</string>
     <string name="oneme_notifications_settings_toolbar_title">Xabarnomalar</string>
@@ -1905,7 +1905,7 @@ yoki galereyadan rasm yuklang"</string>
     <string name="oneme_restrict_login_twofa_subtitle">Buning uchun <b>Sozlamalar</b> → <b>Xavfsizlik</b> → <b>Kirish paroli</b>" bo‘limiga o‘ting
 
 Shundan so‘ng bu yerga kirishingiz mumkin bo‘ladi"</string>
-    <string name="oneme_restrict_login_twofa_title">MAX tizimiga allaqachon kirgan qurilmangizga parol o‘rnating</string>
+    <string name="oneme_restrict_login_twofa_title">WhiteMAX tizimiga allaqachon kirgan qurilmangizga parol o‘rnating</string>
     <string name="oneme_russia_name">Rossiya</string>
     <string name="oneme_search_view_default_hint">Topish</string>
     <string name="oneme_search_view_search_button_accessibility">Qidiruv</string>
@@ -1952,7 +1952,7 @@ Ehtimol, qurilmada bitta mos ilova mavjud emas."</string>
     <string name="oneme_settings_iar_time_condition">InAppReview’da so‘nggi qulashlar va sharhlarni tekshirishni o‘chirish</string>
     <string name="oneme_settings_item_language">Ilova tili</string>
     <string name="oneme_settings_link_copied_snackbar_title">Siz profilga havolani ko‘chirdingiz</string>
-    <string name="oneme_settings_max_for_business">Biznes uchun MAX</string>
+    <string name="oneme_settings_max_for_business">Biznes uchun WhiteMAX</string>
     <string name="oneme_settings_media_action_always">Doim shunday</string>
     <string name="oneme_settings_media_action_dont_load">Yuklamaslik</string>
     <string name="oneme_settings_media_action_never">Hech qachon</string>
@@ -2074,7 +2074,7 @@ Ehtimol, qurilmada bitta mos ilova mavjud emas."</string>
     <string name="oneme_settings_ringtone_custom_section_wrong_duration">Faylning davomiyligi 15 daqiqadan oshmasligi kerak</string>
     <string name="oneme_settings_ringtone_custom_section_wrong_format">Ushbu fayl turi qo‘llab-quvvatlanmaydi</string>
     <string name="oneme_settings_ringtone_custom_section_wrong_size">Fayl hajmi 50 MB dan oshmasligi kerak</string>
-    <string name="oneme_settings_ringtone_default_section">Brendli MAX</string>
+    <string name="oneme_settings_ringtone_default_section">Brendli WhiteMAX</string>
     <string name="oneme_settings_ringtone_low_volume_level">Ringtonlarni tinglash uchun ovoz balandligini oshiring</string>
     <string name="oneme_settings_ringtone_system_permission_description">Rington tizimdagidek bo‘lishi uchun</string>
     <string name="oneme_settings_ringtone_system_permission_title">Fayllarga kirishga ruxsat bering</string>
@@ -2302,7 +2302,7 @@ hikoya"</string>
     <string name="oneme_unknown_contact_snackbar_add_contact">Siz kontakt qo‘shdingiz</string>
     <string name="oneme_unsupported_attach_message">Xabarni ko‘rish uchun MAXni yangilang. Ushbu versiya eskirgan</string>
     <string name="oneme_video_message">videoxabar</string>
-    <string name="oneme_vpn_connected_description">MAX dan foydalanish uchun</string>
+    <string name="oneme_vpn_connected_description">WhiteMAX dan foydalanish uchun</string>
     <string name="oneme_vpn_connected_title">VPNni o‘chiring</string>
     <string name="oneme_wait_please">Iltimos, kuting</string>
     <string name="opponent_no_network">Foydalanuvchi onlayn emas</string>
@@ -2335,10 +2335,10 @@ hikoya"</string>
     <string name="pdf_viewer_search_previous_match">Предыдущее совпадение</string>
     <string name="pdf_viewer_selection_search">Искать</string>
     <string name="pdf_viewer_share">Ulashish</string>
-    <string name="permission_detail_dialog_subtitile">Sozlamalarda MAX ni tanlang va ikkita kalitni yoqing</string>
+    <string name="permission_detail_dialog_subtitile">Sozlamalarda WhiteMAX ni tanlang va ikkita kalitni yoqing</string>
     <string name="permission_detail_dialog_title">Sozlamalarda mikrofon va kameraga kirishga ruxsat bering</string>
     <string name="permission_fsi_request">Bloklangan ekranga kirishga ruxsat bering</string>
-    <string name="permission_fsi_request_rationale">Ushbu sozlama o‘rnatilmagan bo‘lsa, kimdir sizga MAX orqali qo‘ng‘iroq qilsa, kiruvchi qo‘ng‘iroqni ko‘ra olmaysiz</string>
+    <string name="permission_fsi_request_rationale">Ushbu sozlama o‘rnatilmagan bo‘lsa, kimdir sizga WhiteMAX orqali qo‘ng‘iroq qilsa, kiruvchi qo‘ng‘iroqni ko‘ra olmaysiz</string>
     <string name="permission_request_ignore_battery_optimizations">"Buni tuzatish uchun sozlamalarga o‘ting
 va \"Ruxsat berish\" tugmasini bosing"</string>
     <string name="permission_request_ignore_battery_optimizations_huawei">"Buni tuzatish uchun
@@ -2349,10 +2349,10 @@ sozlamalarga o‘ting va \"O‘chirish\" tugmasini bosing"</string>
 bildirishnomalarni bloklashi mumkin"</string>
     <string name="permission_request_ignore_battery_optimizations_xiaomi">"Buni tuzatish uchun sozlamalarga o‘ting
 va \"Cheklovlarsiz\" bandini tanlang"</string>
-    <string name="permission_show_on_lock_screen_request">MAX kichraytirilganda qo‘ng‘iroqlarni ko‘rsatishga ruxsat berish</string>
+    <string name="permission_show_on_lock_screen_request">WhiteMAX kichraytirilganda qo‘ng‘iroqlarni ko‘rsatishga ruxsat berish</string>
     <string name="permission_show_on_lock_screen_request_rationale">"\"Bloklash ekrani\"ni, 
 so‘ng \"Har doim ruxsat berish\"ni tanlang"</string>
-    <string name="permission_system_fsi_request">MAX qo‘ng‘iroqlarini to‘liq ekranda ko‘rsatishga ruxsat bering</string>
+    <string name="permission_system_fsi_request">WhiteMAX qo‘ng‘iroqlarini to‘liq ekranda ko‘rsatishga ruxsat bering</string>
     <string name="permission_system_fsi_request_rationale">\"Ushbu ilova uchun to‘liq ekranli bildirishnomalarga ruxsat berish\" bandini bosing</string>
     <string name="permissions_allow_access">Kirishga ruxsat berish</string>
     <string name="permissions_audio_calls_request">Siz qo‘ng‘iroq qilishingiz va audio xabarlar yozib olishingiz mumkin bo‘ladi</string>
@@ -2465,9 +2465,9 @@ so‘ng \"Har doim ruxsat berish\"ni tanlang"</string>
     <string name="popupmenu_copy">Nusxa olish</string>
     <string name="portal_blocked_channel">Kanal bloklangan</string>
     <string name="portal_blocked_chat">Chat bloklangan</string>
-    <string name="portal_blocked_chat_with_reason">MAX qoidalarini buzgani uchun chat bloklandi</string>
+    <string name="portal_blocked_chat_with_reason">WhiteMAX qoidalarini buzgani uchun chat bloklandi</string>
     <string name="portal_blocked_profile">Profil bloklangan</string>
-    <string name="portal_blocked_profile_with_reason">MAX qoidalarini buzgani uchun profil bloklandi</string>
+    <string name="portal_blocked_profile_with_reason">WhiteMAX qoidalarini buzgani uchun profil bloklandi</string>
     <string name="presence_was_long_ago">Anchadan beri onlayn emas</string>
     <string name="presence_was_recently">Yaqinda onlayn edi</string>
     <string name="privacy">Maxfiylik</string>
@@ -2735,8 +2735,8 @@ va qaytadan urining"</string>
     <string name="profile_notifications_disable_4_hour">4 soatga</string>
     <string name="profile_notifications_disable_forever">Abadiy</string>
     <string name="profile_phone_number_action_copy">Raqamni nusxalash</string>
-    <string name="profile_phone_number_action_tt_video_call">MAX orqali videoqo‘ng‘iroq</string>
-    <string name="profile_phone_number_action_tt_voice_call">MAX orqali qo‘ng‘iroq qilish</string>
+    <string name="profile_phone_number_action_tt_video_call">WhiteMAX orqali videoqo‘ng‘iroq</string>
+    <string name="profile_phone_number_action_tt_voice_call">WhiteMAX orqali qo‘ng‘iroq qilish</string>
     <string name="profile_phone_number_action_voice_call">Telefon orqali qo‘ng‘iroq qilish</string>
     <string name="profile_section_item_action_button_all_members">Barcha ishtirokchilar</string>
     <string name="profile_section_item_action_invite_by_link">Havola orqali taklif qilish</string>
@@ -2882,7 +2882,7 @@ va qaytadan urining"</string>
     <string name="to_save">Saqlash</string>
     <string name="too_many_attempt">Juda ko‘p urinishlar bo‘lyapti</string>
     <string name="try_again">Qayta urinib ko‘ring</string>
-    <string name="tt_app_name">MAX</string>
+    <string name="tt_app_name">WhiteMAX</string>
     <string name="tt_at">%1$s %2$s da</string>
     <string name="tt_audio">audio-xabar</string>
     <string name="tt_bot_control_welcome_message">Bot bilan suhbatni boshladingiz</string>
@@ -3006,7 +3006,7 @@ va qaytadan urining"</string>
     <string name="tt_scheduled_message_send_failure">Xabar yuborilmadi: %s</string>
     <string name="tt_scheduled_message_send_success">Xabar yuborildi: %s</string>
     <string name="tt_scheduled_reminder_title">Eslatma</string>
-    <string name="tt_sms_invite_text">Men MAX messenjeridan foydalanaman. Qo‘shil! %s</string>
+    <string name="tt_sms_invite_text">Men WhiteMAX messenjeridan foydalanaman. Qo‘shil! %s</string>
     <string name="tt_sticker">stiker</string>
     <string name="tt_typing">yozmoqda</string>
     <string name="tt_typing_audio">audio yozib olmoqda</string>

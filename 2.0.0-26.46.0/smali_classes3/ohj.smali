@@ -2262,7 +2262,12 @@
 .end method
 
 .method public final o(Lfhj;)V
-    .locals 2
+    .locals 5
+    move-object/from16 v2, p0
+    invoke-interface/range {p1 .. p1}, Lx6b;->getItemId()J
+    move-result-wide v3
+    invoke-static/range {v2 .. v4}, Lone/me/mods/Mods;->onModViewBindStart(Landroid/view/View;J)V
+
 
     sget-object v0, Lohj;->H:[Lpwa;
 
@@ -2274,6 +2279,7 @@
 
     invoke-virtual {v1, p0, v0, p1}, Lm94;->w(Ljava/lang/Object;Lpwa;Ljava/lang/Object;)V
 
+    invoke-static/range {v2 .. v4}, Lone/me/mods/Mods;->styleModCardIfNeeded(Landroid/view/View;J)V
     return-void
 .end method
 
@@ -2741,7 +2747,9 @@
 .end method
 
 .method public final onThemeChanged(Lcse;)V
-    .locals 13
+    .locals 14
+    move-object/from16 v13, p0
+
 
     invoke-virtual {p0}, Lohj;->c()Lcse;
 
@@ -3210,6 +3218,7 @@
 
     invoke-static {}, Lu3i;->n()V
 
+    invoke-static/range {v13 .. v13}, Lone/me/mods/Mods;->restyleIfModView(Landroid/view/View;)V
     return-void
 
     :pswitch_0
@@ -3686,6 +3695,7 @@
     invoke-virtual {v3}, Landroid/view/View;->invalidate()V
 
     :cond_1b
+    invoke-static/range {v13 .. v13}, Lone/me/mods/Mods;->restyleIfModView(Landroid/view/View;)V
     return-void
 
     :pswitch_data_0

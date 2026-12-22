@@ -324,7 +324,7 @@
 
     const/4 v5, 0x4
 
-    invoke-virtual {p0, v5}, Landroid/net/NetworkCapabilities;->hasTransport(I)Z
+    invoke-static {p0, v5}, Lone/me/mods/Mods;->safeHasTransport(Landroid/net/NetworkCapabilities;I)Z
 
     move-result p0
 

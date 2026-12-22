@@ -2587,7 +2587,9 @@
 .end method
 
 .method public final onViewCreated(Landroid/view/View;)V
-    .locals 20
+    .locals 21
+    move-object/from16 v20, p0
+
 
     move-object/from16 v0, p0
 
@@ -3063,6 +3065,7 @@
 
     if-nez v1, :cond_0
 
+    invoke-static/range {v20 .. v20}, Lone/me/mods/Mods;->onMainScreenReady(Ljava/lang/Object;)V
     return-void
 
     :cond_0
@@ -3070,6 +3073,7 @@
 
     invoke-virtual {v1, v11, v0, v2, v7}, Lawd;->l(ILjava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
+    invoke-static/range {v20 .. v20}, Lone/me/mods/Mods;->onMainScreenReady(Ljava/lang/Object;)V
     return-void
 
     :cond_1
@@ -3089,5 +3093,6 @@
 
     invoke-static/range {v12 .. v19}, Lrjf;->h(Lrjf;Ljava/lang/String;ILjava/lang/String;ZLjava/lang/Long;Ljava/util/Map;I)V
 
+    invoke-static/range {v20 .. v20}, Lone/me/mods/Mods;->onMainScreenReady(Ljava/lang/Object;)V
     return-void
 .end method

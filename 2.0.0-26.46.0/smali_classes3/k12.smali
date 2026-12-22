@@ -117,6 +117,12 @@
 # virtual methods
 .method public final b(Llxl;Llxl;)V
     .locals 2
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v0
+    if-nez v0, :wm_allow_v
+    return-void
+    :wm_allow_v
+
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -163,6 +169,12 @@
 
 .method public final d(Lty7;Z)V
     .locals 7
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v0
+    if-nez v0, :wm_allow_v
+    return-void
+    :wm_allow_v
+
 
     iget-object v0, p0, Lk12;->i:Ljava/lang/String;
 
@@ -285,6 +297,12 @@
 
 .method public final e(Lauo;Ljava/lang/String;Ljava/lang/String;Lty7;)V
     .locals 21
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v0
+    if-nez v0, :wm_allow_v
+    return-void
+    :wm_allow_v
+
 
     move-object/from16 v0, p0
 
@@ -762,6 +780,12 @@
 
 .method public final g(Lsf2;)V
     .locals 8
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v0
+    if-nez v0, :wm_allow_v
+    return-void
+    :wm_allow_v
+
 
     iget-wide v0, p1, Lsf2;->a:J
 
@@ -812,6 +836,12 @@
 
 .method public final h(Ljava/lang/String;Lsy7;Lty7;)V
     .locals 1
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v0
+    if-nez v0, :wm_allow_v
+    return-void
+    :wm_allow_v
+
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -830,6 +860,12 @@
 
 .method public final i(Lsy7;Lty7;Liul;Ljava/lang/String;)V
     .locals 5
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v0
+    if-nez v0, :wm_allow_v
+    return-void
+    :wm_allow_v
+
 
     const-string v0, "Postpone event "
 

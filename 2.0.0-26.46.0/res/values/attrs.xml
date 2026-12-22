@@ -1893,4 +1893,5 @@
     <attr name="yearSelectedStyle" format="reference" />
     <attr name="yearStyle" format="reference" />
     <attr name="yearTodayStyle" format="reference" />
+    <attr name="state_dragged" format="boolean" />
 </resources>

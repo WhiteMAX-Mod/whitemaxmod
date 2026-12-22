@@ -290,7 +290,7 @@
 
     const-string v11, "26.46.0"
 
-    if-nez v8, :cond_1d
+    goto/32 :cond_1d
 
     instance-of v7, v7, Lo1j;
 

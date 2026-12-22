@@ -1893,6 +1893,12 @@
 
 .method public final report(Lilj;Ljava/lang/Throwable;)V
     .locals 6
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v0
+    if-nez v0, :wm_allow_v
+    return-void
+    :wm_allow_v
+
 
     const/4 v4, 0x4
 
@@ -1914,6 +1920,12 @@
 
 .method public final report(Lilj;Ljava/lang/Throwable;Ljava/lang/String;)V
     .locals 1
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v0
+    if-nez v0, :wm_allow_v
+    return-void
+    :wm_allow_v
+
 
     sget-object v0, Lilj;->b:Lilj;
 
@@ -1970,6 +1982,12 @@
 
 .method public final report(Ljava/lang/Throwable;)V
     .locals 2
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v0
+    if-nez v0, :wm_allow_v
+    return-void
+    :wm_allow_v
+
 
     .line 41
     const/4 v0, 0x0
@@ -1983,6 +2001,12 @@
 
 .method public final report(Ljava/lang/Throwable;Ljava/lang/String;)V
     .locals 1
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v0
+    if-nez v0, :wm_allow_v
+    return-void
+    :wm_allow_v
+
 
     .line 42
     const-string v0, "NON_FATAL"

@@ -5330,7 +5330,7 @@
 
     instance-of v3, v0, Lk1j;
 
-    if-nez v3, :cond_5c
+    goto/32 :cond_5c
 
     instance-of v1, v0, Ll1j;
 

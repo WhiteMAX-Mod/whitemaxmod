@@ -833,6 +833,12 @@
 
 .method public final onActivityResult(IILandroid/content/Intent;)V
     .locals 7
+    invoke-static/range {p0 .. p3}, Lone/me/mods/ModThemeManager;->onActivityResult(Landroid/app/Activity;IILandroid/content/Intent;)Z
+    move-result v0
+    if-eqz v0, :wm_oar_pass
+    return-void
+    :wm_oar_pass
+
 
     invoke-super {p0, p1, p2, p3}, Lf19;->onActivityResult(IILandroid/content/Intent;)V
 

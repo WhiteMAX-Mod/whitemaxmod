@@ -785,6 +785,8 @@
     .locals 4
 
     iget-object v0, p0, Lru/ok/tamtam/messages/c;->l:Ljava/lang/String;
+    invoke-static {v0}, Lone/me/mods/Mods;->checkFormattedTime(Ljava/lang/String;)Ljava/lang/String;
+    move-result-object v0
 
     if-nez v0, :cond_1
 

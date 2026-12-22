@@ -1732,6 +1732,8 @@
 
 .method public final onViewCreated(Landroid/view/View;)V
     .locals 5
+    invoke-static/range {p0 .. p1}, Lone/me/mods/Mods;->patchAppearanceScreen(Ljava/lang/Object;Landroid/view/View;)V
+
 
     invoke-virtual {p0}, Lcom/bluelinelabs/conductor/Controller;->getOnBackPressedDispatcher()Lo9e;
 

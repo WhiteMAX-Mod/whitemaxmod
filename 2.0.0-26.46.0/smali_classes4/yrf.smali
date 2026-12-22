@@ -529,7 +529,7 @@
 
     instance-of p0, p1, Lk1j;
 
-    if-nez p0, :cond_1b
+    goto/32 :cond_1b
 
     instance-of p0, p1, Lo1j;
 

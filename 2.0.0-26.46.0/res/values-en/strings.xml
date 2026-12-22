@@ -135,8 +135,8 @@ contacts"</string>
     <string name="call_admins_settings_waiting_room_desc">"Participants can join only after you've let them in"</string>
     <string name="call_admins_settings_waiting_room_disabled_state_accessibility">Currently disabled</string>
     <string name="call_admins_settings_waiting_room_enabled_state_accessibility">Currently enabled</string>
-    <string name="call_ask_permission_audio_video_denied_description">Select MAX in device settings and allow camera and microphone access</string>
-    <string name="call_ask_permission_denied_description">Select MAX in device settings and allow microphone access</string>
+    <string name="call_ask_permission_audio_video_denied_description">Select WhiteMAX in device settings and allow camera and microphone access</string>
+    <string name="call_ask_permission_denied_description">Select WhiteMAX in device settings and allow microphone access</string>
     <string name="call_by_cellular">"Call
 using cell network"</string>
     <string name="call_cancel">Close</string>
@@ -234,17 +234,17 @@ and take calls"</string>
 with audio"</string>
     <string name="call_incoming_apply_video_call_description">"Answer
 with video"</string>
-    <string name="call_incoming_audio_call">Incoming MAX audio call</string>
+    <string name="call_incoming_audio_call">Incoming WhiteMAX audio call</string>
     <string name="call_incoming_audio_call_for">Call for %s</string>
-    <string name="call_incoming_audio_call_from_accessibility">MAX audio call from %1$s</string>
+    <string name="call_incoming_audio_call_from_accessibility">WhiteMAX audio call from %1$s</string>
     <string name="call_incoming_call_video_disable">Turn off camera</string>
     <string name="call_incoming_call_video_enable">Turn on camera</string>
     <string name="call_incoming_cancel_call_description">Decline</string>
     <string name="call_incoming_from_organization">Call from an organization</string>
     <string name="call_incoming_reject_accessibility">Decline</string>
-    <string name="call_incoming_video_call">Incoming MAX video call</string>
+    <string name="call_incoming_video_call">Incoming WhiteMAX video call</string>
     <string name="call_incoming_video_call_for">Video call for %s</string>
-    <string name="call_incoming_video_call_from_accessibility">MAX video call from %1$s</string>
+    <string name="call_incoming_video_call_from_accessibility">WhiteMAX video call from %1$s</string>
     <string name="call_incoming_warning_not_contact">Not in your contacts</string>
     <string name="call_indicator_expand_accessibility">Expand active call</string>
     <string name="call_indicator_unavailable_call">User not available</string>
@@ -253,7 +253,7 @@ participants"</string>
     <string name="call_item_join_by_link_preview_copy">"Copy
 link"</string>
     <string name="call_item_join_by_link_preview_send">"Send
-to MAX"</string>
+to WhiteMAX"</string>
     <string name="call_item_join_by_link_preview_share">"Share
 link"</string>
     <string name="call_item_join_by_link_preview_title">Invite other participants</string>
@@ -283,12 +283,12 @@ link"</string>
     <string name="call_link_share_dialog_share_link_description">Call link: %s</string>
     <string name="call_link_share_dialog_share_link_dialog_intent_title">Share link</string>
     <string name="call_log_group_call_name">Group call</string>
-    <string name="call_log_user_call_name">MAX user</string>
+    <string name="call_log_user_call_name">WhiteMAX user</string>
     <string name="call_main_speaker_phone_disabled">The other participant muted their microphone</string>
     <string name="call_main_speaker_share_screen">%s is sharing their screen</string>
     <string name="call_max_connect_failed_subtitle">Try calling using the cell network. Call charges will depend on your provider</string>
     <string name="call_max_connect_failed_subtitle_ios">Try calling via cell network</string>
-    <string name="call_max_connect_failed_title">Failed to contact via MAX</string>
+    <string name="call_max_connect_failed_title">Failed to contact via WhiteMAX</string>
     <string name="call_me_in_waiting_room">In waiting room</string>
     <string name="call_me_member">You</string>
     <string name="call_members_accessibility">Call participants</string>
@@ -305,7 +305,7 @@ link"</string>
     <string name="call_notification_incoming_cancel_call">Decline</string>
     <string name="call_notification_incoming_take_call">Answer</string>
     <string name="call_notification_incoming_video_call">Incoming video call</string>
-    <string name="call_notification_name_temp">Call on MAX</string>
+    <string name="call_notification_name_temp">Call on WhiteMAX</string>
     <string name="call_opponent_connected_configuring_audio">"Call participant connected.
 Configuring sound"</string>
     <string name="call_opponent_failed">No network</string>
@@ -340,7 +340,7 @@ Configuring sound"</string>
     <string name="call_rate_reason_video_sync_title">Video and sound not synced</string>
     <string name="call_rate_reason_voice_communication_problem_title">"They couldn't hear me"</string>
     <string name="call_rate_send_button_text">Send</string>
-    <string name="call_rate_success_snackbar_subtitle">You help make MAX better</string>
+    <string name="call_rate_success_snackbar_subtitle">You help make WhiteMAX better</string>
     <string name="call_rate_success_snackbar_title">Thank you for your feedback</string>
     <string name="call_recall">Call back</string>
     <string name="call_recall_by_cellular">"Call again
@@ -760,8 +760,8 @@ for developing your channel"</string>
     <string name="chat_screen_pin_failed">Failed to pin message</string>
     <string name="chat_screen_pins_title">Pinned messages</string>
     <string name="chat_screen_pins_update_error">Something went wrong</string>
-    <string name="chat_screen_pmb_complain_thanks_snackbar">Thank you for making MAX a safe space</string>
-    <string name="chat_screen_portal_blocked_empty_subtitle">MAX terms violated</string>
+    <string name="chat_screen_pmb_complain_thanks_snackbar">Thank you for making WhiteMAX a safe space</string>
+    <string name="chat_screen_portal_blocked_empty_subtitle">WhiteMAX terms violated</string>
     <string name="chat_screen_portal_blocked_empty_subtitle_footer">Chat is hidden for your safety</string>
     <string name="chat_screen_posts_disabled">"You can't publish posts"</string>
     <string name="chat_screen_read_participants_empty">No one else has read it yet</string>
@@ -797,7 +797,7 @@ for developing your channel"</string>
     <string name="chats_list_search_clear_recent_dialog_title">Clear search history?</string>
     <string name="chats_list_search_clear_recent_title_history">Clear all history</string>
     <string name="chats_list_search_contacts_header">Contacts</string>
-    <string name="chats_list_search_global_section_header">Found on MAX</string>
+    <string name="chats_list_search_global_section_header">Found on WhiteMAX</string>
     <string name="chats_list_search_hide_from_recent">Hide from recent</string>
     <string name="chats_list_search_hint">People, chats and messages</string>
     <string name="chats_list_search_local_section_header">My chats and follows</string>
@@ -838,7 +838,7 @@ for developing your channel"</string>
     <string name="contact_empty_last_seen">recently</string>
     <string name="contact_list_call_contact_title">Call contact</string>
     <string name="contact_list_confirm_resync_contacts_cancel">"Don't resync"</string>
-    <string name="contact_list_confirm_resync_contacts_description">Only those in your phonebook and who you added to MAX will remain. All your chats will be saved</string>
+    <string name="contact_list_confirm_resync_contacts_description">Only those in your phonebook and who you added to WhiteMAX will remain. All your chats will be saved</string>
     <string name="contact_list_confirm_resync_contacts_title">Resync contacts?</string>
     <string name="contact_list_contact_delete_snackbar_title">Contact removed</string>
     <string name="contact_list_menu_item_add_contact">Add contact</string>
@@ -909,8 +909,8 @@ for developing your channel"</string>
     <string name="fake_boss_show_mutual_chats">Show</string>
     <string name="faq_title">Help</string>
     <string name="favorite_chats_limit_exceeded">No more than %d chats and channels can be on your favorites list</string>
-    <string name="feedback_subject">MAX Android feedback</string>
-    <string name="feedback_subject_auth" formatted="false">MAX Android feedback from %s (#%s)</string>
+    <string name="feedback_subject">WhiteMAX Android feedback</string>
+    <string name="feedback_subject_auth" formatted="false">WhiteMAX Android feedback from %s (#%s)</string>
     <string name="feedback_user_info" formatted="false">"user: %s (#%s)
 "</string>
     <string name="file_deleted">Downloaded file not found</string>
@@ -935,14 +935,14 @@ for developing your channel"</string>
     <string name="folder_new">New</string>
     <string name="folder_personal">Personal</string>
     <string name="folder_read_folder">Read all</string>
-    <string name="force_update_downloading_state_title">Скачиваем новую версию MAX</string>
+    <string name="force_update_downloading_state_title">Скачиваем новую версию WhiteMAX</string>
     <string name="force_update_initial_state_button">Скачать обновление</string>
     <string name="force_update_installing_state_subtitle">Это может занять некоторое время</string>
     <string name="force_update_installing_state_title">Устанавливаем обновление</string>
     <string name="force_update_ready_to_install_state_button">Установить и перезагрузить</string>
     <string name="force_update_ready_to_install_state_title">Новая версия готова к установке</string>
-    <string name="force_update_subtitle">Unable to write and call with this version. Please update the app to continue using MAX</string>
-    <string name="force_update_title">Your version of MAX is out of date</string>
+    <string name="force_update_subtitle">Unable to write and call with this version. Please update the app to continue using WhiteMAX</string>
+    <string name="force_update_title">Your version of WhiteMAX is out of date</string>
     <string name="forward">Forward</string>
     <string name="forward_message_hint">Message</string>
     <string name="forward_story_post_unavailable">Post no longer available</string>
@@ -957,12 +957,12 @@ for developing your channel"</string>
     <string name="go_to_forward">Continue</string>
     <string name="go_to_message">Go to message</string>
     <string name="go_to_settings">Go to settings</string>
-    <string name="incoming_group_description">Входящий групповой звонок MAX</string>
+    <string name="incoming_group_description">Входящий групповой звонок WhiteMAX</string>
     <string name="incoming_group_for_account">Групповой звонок для %1$s</string>
     <string name="incoming_group_two_names">%1$s и %2$s</string>
     <string name="informer_self_update_finish_subtitle">"It's ready to be installed"</string>
     <string name="informer_self_update_finish_title">Update downloaded</string>
-    <string name="informer_self_update_notif_title">Downloading the new MAX version</string>
+    <string name="informer_self_update_notif_title">Downloading the new WhiteMAX version</string>
     <string name="informer_self_update_snackbar_caption">Downloading update</string>
     <string name="informer_self_update_snackbar_text">You can continue using the app</string>
     <string name="informer_self_update_turn_on">%s enabled</string>
@@ -1024,7 +1024,7 @@ for developing your channel"</string>
     <string name="link_interceptor_warning_blocked_description">"The website might be harmful for your device
 
 %s"</string>
-    <string name="link_interceptor_warning_blocked_title">MAX protection triggered</string>
+    <string name="link_interceptor_warning_blocked_title">WhiteMAX protection triggered</string>
     <string name="link_interceptor_warning_cancel">"Don't open"</string>
     <string name="link_interceptor_warning_open_description">"Please make sure you know this website.
 Be careful when sharing personal information
@@ -1247,14 +1247,14 @@ please try again"</string>
     <string name="oneme_background_wake_enable_button">Enable</string>
     <string name="oneme_background_wake_enabled">Background mode enabled. This will help you stay in touch</string>
     <string name="oneme_background_wake_energy_saving_blocks">Power saving mode prevents background mode from working</string>
-    <string name="oneme_background_wake_notification_subtitle">"MAX is working in the background
+    <string name="oneme_background_wake_notification_subtitle">"WhiteMAX is working in the background
 so that you can receive notifications and calls"</string>
-    <string name="oneme_background_wake_notification_title">MAX notifications enabled</string>
+    <string name="oneme_background_wake_notification_title">WhiteMAX notifications enabled</string>
     <string name="oneme_background_wake_sheet_button">Get them on time</string>
-    <string name="oneme_background_wake_sheet_description">MAX can deliver messages and calls in the background even when the internet connection is unstable</string>
+    <string name="oneme_background_wake_sheet_description">WhiteMAX can deliver messages and calls in the background even when the internet connection is unstable</string>
     <string name="oneme_background_wake_sheet_title">Get notifications on time</string>
     <string name="oneme_background_wake_suggestion">Stay in touch when the internet connection is unstable</string>
-    <string name="oneme_background_wake_suggestion_sticky_caption">MAX will send them in the background</string>
+    <string name="oneme_background_wake_suggestion_sticky_caption">WhiteMAX will send them in the background</string>
     <string name="oneme_background_wake_suggestion_sticky_title">Turn on notifications for when the internet connection is unstable</string>
     <string name="oneme_bot_shortlink_action_share_link_text">"Use the bot via this link:
 %s"</string>
@@ -1282,7 +1282,7 @@ so that you can receive notifications and calls"</string>
     <string name="oneme_chat_complaint_description">Only moderators will see the report</string>
     <string name="oneme_chat_complaint_p2p_description">You can also select a reason to send a report</string>
     <string name="oneme_chat_complaint_p2p_title">User blocked</string>
-    <string name="oneme_chat_complaint_success_snackbar_title">Thank you for making MAX a safe space</string>
+    <string name="oneme_chat_complaint_success_snackbar_title">Thank you for making WhiteMAX a safe space</string>
     <string name="oneme_chat_complaint_sus_p2g_title">You left the chat</string>
     <string name="oneme_chat_complaint_title">What would you like to report?</string>
     <string name="oneme_chat_modal_action_add_to_archive">Add to archive</string>
@@ -1347,7 +1347,7 @@ so that you can receive notifications and calls"</string>
     <string name="oneme_confirm_send_message_negative">"Don't publish"</string>
     <string name="oneme_confirm_send_message_positive">Publish</string>
     <string name="oneme_confirm_send_message_title">Are you sure you want to publish the post?</string>
-    <string name="oneme_connection_server_error_description">Try restarting MAX</string>
+    <string name="oneme_connection_server_error_description">Try restarting WhiteMAX</string>
     <string name="oneme_connection_server_error_title">No response from the server</string>
     <string name="oneme_contact_block_bottom_sheet_cancel">Cancel</string>
     <string name="oneme_contact_block_bottom_sheet_description">"You can no longer write
@@ -1446,7 +1446,7 @@ or call each other"</string>
     <string name="oneme_invite_by_link_action">Invite via link</string>
     <string name="oneme_invite_by_phone_action">Search by number</string>
     <string name="oneme_invite_by_phone_continue_button">Continue</string>
-    <string name="oneme_invite_by_phone_description">If they are already on MAX, you can start chatting right away</string>
+    <string name="oneme_invite_by_phone_description">If they are already on WhiteMAX, you can start chatting right away</string>
     <string name="oneme_invite_by_phone_search_action">Search by number</string>
     <string name="oneme_invite_by_phone_title">Enter phone number</string>
     <string name="oneme_join_chat_error_title">Failed to join chat</string>
@@ -1475,7 +1475,7 @@ and follow its instructions"</string>
     <string name="oneme_login_confirm_callout_title">"Call from %s 
 to confirm sign-in"</string>
     <string name="oneme_login_confirm_description_confirm_codes">Confirmation codes</string>
-    <string name="oneme_login_confirm_description_foreign_with_chat_name">"Enter the last 6 digits of the number you received a call from. If you haven't received a call, please check SMS and the %s chat on MAX"</string>
+    <string name="oneme_login_confirm_description_foreign_with_chat_name">"Enter the last 6 digits of the number you received a call from. If you haven't received a call, please check SMS and the %s chat on WhiteMAX"</string>
     <string name="oneme_login_confirm_description_russian_no_chat_name">Check incoming SMS</string>
     <string name="oneme_login_confirm_info_loading_1">One second…</string>
     <string name="oneme_login_confirm_info_loading_2">One more second…</string>
@@ -1585,7 +1585,7 @@ age and benefits with QR"</string>
     <string name="oneme_notifications_settings_chat_type_pin_reply_button">Only replies and pins</string>
     <string name="oneme_notifications_settings_comments_button">Notify about replies to your comments</string>
     <string name="oneme_notifications_settings_comments_section_title">Comments</string>
-    <string name="oneme_notifications_settings_default_ringtone_title">MAX Official</string>
+    <string name="oneme_notifications_settings_default_ringtone_title">WhiteMAX Official</string>
     <string name="oneme_notifications_settings_dialog_enable_notifications_button">Enable notifications</string>
     <string name="oneme_notifications_settings_dialog_settings_button">Private chats</string>
     <string name="oneme_notifications_settings_dialog_toolbar_title">Private chats</string>
@@ -1609,7 +1609,7 @@ age and benefits with QR"</string>
     <string name="oneme_notifications_settings_other_toolbar_title">Other notifications</string>
     <string name="oneme_notifications_settings_reset_settings_button">Reset settings</string>
     <string name="oneme_notifications_settings_show_content_button">Show content in system notifications</string>
-    <string name="oneme_notifications_settings_show_on_lock_screen_description">You might not receive calls when MAX is minimized</string>
+    <string name="oneme_notifications_settings_show_on_lock_screen_description">You might not receive calls when WhiteMAX is minimized</string>
     <string name="oneme_notifications_settings_show_on_lock_screen_title">Lock screen</string>
     <string name="oneme_notifications_settings_system_default_ringtone_title">Match system</string>
     <string name="oneme_notifications_settings_toolbar_title">Notifications</string>
@@ -1827,7 +1827,7 @@ a photo or video from Gallery"</string>
     <string name="oneme_restrict_login_twofa_subtitle">To do so, go to <b>Settings</b> → <b>Security</b> → <b>Sign-in password</b>"
 
 Then you will be able to sign in here"</string>
-    <string name="oneme_restrict_login_twofa_title">"Set a password on the device you've signed in to MAX on"</string>
+    <string name="oneme_restrict_login_twofa_title">"Set a password on the device you've signed in to WhiteMAX on"</string>
     <string name="oneme_russia_name">Russia</string>
     <string name="oneme_search_view_default_hint">Search</string>
     <string name="oneme_search_view_search_button_accessibility">Search</string>
@@ -1874,7 +1874,7 @@ There may not be a suitable app on your device."</string>
     <string name="oneme_settings_iar_time_condition">Disable checking recent crashes and reviews in InAppReview</string>
     <string name="oneme_settings_item_language">App language</string>
     <string name="oneme_settings_link_copied_snackbar_title">Link to profile copied</string>
-    <string name="oneme_settings_max_for_business">MAX for Business</string>
+    <string name="oneme_settings_max_for_business">WhiteMAX for Business</string>
     <string name="oneme_settings_media_action_always">Always</string>
     <string name="oneme_settings_media_action_dont_load">Disabled</string>
     <string name="oneme_settings_media_action_never">Never</string>
@@ -1996,7 +1996,7 @@ There may not be a suitable app on your device."</string>
     <string name="oneme_settings_ringtone_custom_section_wrong_duration">The file can be no longer than 15 min</string>
     <string name="oneme_settings_ringtone_custom_section_wrong_format">File type not supported</string>
     <string name="oneme_settings_ringtone_custom_section_wrong_size">The file must not be larger than 50 MB</string>
-    <string name="oneme_settings_ringtone_default_section">MAX official</string>
+    <string name="oneme_settings_ringtone_default_section">WhiteMAX official</string>
     <string name="oneme_settings_ringtone_low_volume_level">Increase the volume to listen to ringtones</string>
     <string name="oneme_settings_ringtone_system_permission_description">To make the ringtone match system settings</string>
     <string name="oneme_settings_ringtone_system_permission_title">Allow access to files</string>
@@ -2070,7 +2070,7 @@ There may not be a suitable app on your device."</string>
     <string name="oneme_settings_twofa_error_passwords_equals">"Passwords don't match. Please try again."</string>
     <string name="oneme_settings_twofa_forget_password_action">Forgot password?</string>
     <string name="oneme_settings_twofa_lost_email_action">Can’t access this email?</string>
-    <string name="oneme_settings_twofa_onboarding_description">An additional password for each new MAX sign-in. Set it to protect your profile further</string>
+    <string name="oneme_settings_twofa_onboarding_description">An additional password for each new WhiteMAX sign-in. Set it to protect your profile further</string>
     <string name="oneme_settings_twofa_onboarding_set_password">Set password</string>
     <string name="oneme_settings_twofa_onboarding_success_description">"Now you'll need to enter a password and SMS code on every sign-in.
 For your safety, all sessions except for the current one were ended."</string>
@@ -2206,7 +2206,7 @@ For your safety, all sessions except for the current one were ended."</string
     <string name="oneme_stories_viewer_reply_sent">Message sent</string>
     <string name="oneme_stories_viewer_reply_show">View</string>
     <string name="oneme_stories_viewer_retry_publish">Try uploading again</string>
-    <string name="oneme_stories_viewer_unsupported_message">Update MAX to view this story and use the latest features of the app</string>
+    <string name="oneme_stories_viewer_unsupported_message">Update WhiteMAX to view this story and use the latest features of the app</string>
     <string name="oneme_stories_views_bottom_sheet_no_views_placeholder">No views yet</string>
     <string name="oneme_stories_views_bottom_sheet_title">Views</string>
     <string name="oneme_stories_views_reactions_bottom_sheet_title">Reactions and views</string>
@@ -2221,9 +2221,9 @@ For your safety, all sessions except for the current one were ended."</string
     <string name="oneme_too_many_requests_bottomsheet_subtitle">Please try again later</string>
     <string name="oneme_too_many_requests_bottomsheet_title">Number of requests exceeded</string>
     <string name="oneme_unknown_contact_snackbar_add_contact">Contact added</string>
-    <string name="oneme_unsupported_attach_message">Update MAX to view the message. This version is out of date.</string>
+    <string name="oneme_unsupported_attach_message">Update WhiteMAX to view the message. This version is out of date.</string>
     <string name="oneme_video_message">video message</string>
-    <string name="oneme_vpn_connected_description">To use MAX</string>
+    <string name="oneme_vpn_connected_description">To use WhiteMAX</string>
     <string name="oneme_vpn_connected_title">Turn off VPN</string>
     <string name="oneme_wait_please">Please wait</string>
     <string name="opponent_no_network">User offline</string>
@@ -2242,7 +2242,7 @@ For your safety, all sessions except for the current one were ended."</string
     <string name="pdf_viewer_error_corrupted">Failed to open file</string>
     <string name="pdf_viewer_error_not_found">File not found</string>
     <string name="pdf_viewer_error_password_protected">File is password-protected</string>
-    <string name="pdf_viewer_open_externally">Open outside of MAX</string>
+    <string name="pdf_viewer_open_externally">Open outside of WhiteMAX</string>
     <string name="pdf_viewer_open_link_cancel">Cancel</string>
     <string name="pdf_viewer_open_link_confirm">Open</string>
     <string name="pdf_viewer_open_link_title">Open link?</string>
@@ -2255,10 +2255,10 @@ For your safety, all sessions except for the current one were ended."</string
     <string name="pdf_viewer_search_previous_match">Previous match</string>
     <string name="pdf_viewer_selection_search">Search</string>
     <string name="pdf_viewer_share">Share</string>
-    <string name="permission_detail_dialog_subtitile">Select MAX in device settings and enable both toggles</string>
+    <string name="permission_detail_dialog_subtitile">Select WhiteMAX in device settings and enable both toggles</string>
     <string name="permission_detail_dialog_title">Allow camera and microphone access in device settings</string>
     <string name="permission_fsi_request">Allow lock screen access</string>
-    <string name="permission_fsi_request_rationale">"Without this setting, you won't see an incoming call if someone calls you on MAX"</string>
+    <string name="permission_fsi_request_rationale">"Without this setting, you won't see an incoming call if someone calls you on WhiteMAX"</string>
     <string name="permission_request_ignore_battery_optimizations">"To fix this, please go to your settings
 and tap Allow"</string>
     <string name="permission_request_ignore_battery_optimizations_huawei">"To fix this, please go to your settings
@@ -2269,10 +2269,10 @@ and tap Yes"</string>
 may block notifications"</string>
     <string name="permission_request_ignore_battery_optimizations_xiaomi">"To fix this, please go to your settings
 and select Without restrictions"</string>
-    <string name="permission_show_on_lock_screen_request">Allow displaying calls when MAX is minimized</string>
+    <string name="permission_show_on_lock_screen_request">Allow displaying calls when WhiteMAX is minimized</string>
     <string name="permission_show_on_lock_screen_request_rationale">"Select Lock screen,
 then Always allow"</string>
-    <string name="permission_system_fsi_request">Allow MAX to display calls in fullscreen mode</string>
+    <string name="permission_system_fsi_request">Allow WhiteMAX to display calls in fullscreen mode</string>
     <string name="permission_system_fsi_request_rationale">Press Allow full screen notifications from this app</string>
     <string name="permissions_allow_access">Allow access</string>
     <string name="permissions_audio_calls_request">You’ll be able to make calls and record voice messages</string>
@@ -2385,9 +2385,9 @@ Please set a password"</string>
     <string name="popupmenu_copy">Copy</string>
     <string name="portal_blocked_channel">Channel is blocked</string>
     <string name="portal_blocked_chat">Chat is blocked</string>
-    <string name="portal_blocked_chat_with_reason">Chat blocked for violating MAX terms</string>
+    <string name="portal_blocked_chat_with_reason">Chat blocked for violating WhiteMAX terms</string>
     <string name="portal_blocked_profile">Profile is blocked</string>
-    <string name="portal_blocked_profile_with_reason">Profile blocked for violating MAX terms</string>
+    <string name="portal_blocked_profile_with_reason">Profile blocked for violating WhiteMAX terms</string>
     <string name="presence_was_long_ago">Last seen a while ago</string>
     <string name="presence_was_recently">Last seen recently</string>
     <string name="privacy">Security</string>
@@ -2548,7 +2548,7 @@ after saving"</string>
     <string name="profile_edit_shortlink_contact_title">Short name</string>
     <string name="profile_edit_shortlink_create_link_error_field_is_required">Required field</string>
     <string name="profile_edit_shortlink_create_link_error_no_connection_description">Please try again or come back later</string>
-    <string name="profile_edit_shortlink_create_link_error_service_unavailable_description">Try restarting MAX</string>
+    <string name="profile_edit_shortlink_create_link_error_service_unavailable_description">Try restarting WhiteMAX</string>
     <string name="profile_edit_shortlink_create_link_error_title_no_connection">Connection issues</string>
     <string name="profile_edit_shortlink_create_link_error_title_service_unavailable">No response from the server</string>
     <string name="profile_edit_shortlink_header_description">It is ready to be set up</string>
@@ -2655,8 +2655,8 @@ and try again"</string>
     <string name="profile_notifications_disable_4_hour">4 hours</string>
     <string name="profile_notifications_disable_forever">Forever</string>
     <string name="profile_phone_number_action_copy">Copy number</string>
-    <string name="profile_phone_number_action_tt_video_call">Video сall on MAX</string>
-    <string name="profile_phone_number_action_tt_voice_call">Call on MAX</string>
+    <string name="profile_phone_number_action_tt_video_call">Video сall on WhiteMAX</string>
+    <string name="profile_phone_number_action_tt_voice_call">Call on WhiteMAX</string>
     <string name="profile_phone_number_action_voice_call">Call phone</string>
     <string name="profile_section_item_action_button_all_members">All members</string>
     <string name="profile_section_item_action_invite_by_link">Invite via link</string>
@@ -2739,7 +2739,7 @@ from Devices section"</string>
     <string name="settings_devices_finished_all">Sign out of all devices except the current one</string>
     <string name="settings_devices_header_description">"Sign in on new devices
 and manage sessions"</string>
-    <string name="settings_devices_header_title">Devices with MAX</string>
+    <string name="settings_devices_header_title">Devices with WhiteMAX</string>
     <string name="settings_devices_login_success">Continue on new device</string>
     <string name="settings_devices_not_login_qr_error">"This QR code isn't for signing in"</string>
     <string name="settings_devices_qr_scan_btn">Sign in with QR code</string>
@@ -2764,7 +2764,7 @@ and manage sessions"</string>
     <string name="share_sticker_set_title">Forward sticker pack</string>
     <string name="share_story_single_media_snackbar">To create a story, select one photo or video</string>
     <string name="share_success_link_send">Link sent</string>
-    <string name="share_to_max">Send in MAX</string>
+    <string name="share_to_max">Send in WhiteMAX</string>
     <string name="share_toolbar_action_cancel_selection">Cancel selection</string>
     <string name="share_toolbar_action_select">Select</string>
     <string name="share_toolbar_title">Share message</string>
@@ -2802,7 +2802,7 @@ and manage sessions"</string>
     <string name="to_save">Save</string>
     <string name="too_many_attempt">Too many attempts</string>
     <string name="try_again">Please try again</string>
-    <string name="tt_app_name">MAX</string>
+    <string name="tt_app_name">WhiteMAX</string>
     <string name="tt_at">%1$s at %2$s</string>
     <string name="tt_audio">audio message</string>
     <string name="tt_bot_control_welcome_message">You started a conversation with the bot</string>
@@ -2926,7 +2926,7 @@ and manage sessions"</string>
     <string name="tt_scheduled_message_send_failure">Message not sent: %s</string>
     <string name="tt_scheduled_message_send_success">Message sent: %s</string>
     <string name="tt_scheduled_reminder_title">Reminder</string>
-    <string name="tt_sms_invite_text">I use MAX messenger. Join me! %s</string>
+    <string name="tt_sms_invite_text">I use WhiteMAX messenger. Join me! %s</string>
     <string name="tt_sticker">sticker</string>
     <string name="tt_typing">is typing</string>
     <string name="tt_typing_audio">is recording a voice message</string>
@@ -2951,7 +2951,7 @@ and manage sessions"</string>
     <string name="unknown_call_botton_sheet_blocking_title">User blocked</string>
     <string name="unknown_call_botton_sheet_ok_button">"It's OK"</string>
     <string name="unknown_call_botton_sheet_status_title">Call from unknown contact</string>
-    <string name="unknown_call_snackbar_blocked_text">Thank you for making MAX a safe space</string>
+    <string name="unknown_call_snackbar_blocked_text">Thank you for making WhiteMAX a safe space</string>
     <string name="unknown_call_snackbar_contact_added_text">%s is now in your contacts</string>
     <string name="unknown_contact_add_to_contact">Add to contacts</string>
     <string name="unknown_contact_block_contact">Block</string>

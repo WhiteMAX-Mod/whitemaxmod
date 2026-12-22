@@ -1236,6 +1236,17 @@
 
 .method public final g(Lijl;ZJLqil;)V
     .locals 8
+    move-object/from16 v0, p1
+    invoke-virtual {v0}, Lijl;->k()S
+    move-result v0
+    const/4 v1, 0x5
+    if-ne v0, v1, :wm_op5_pass
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v0
+    if-nez v0, :wm_op5_pass
+    return-void
+    :wm_op5_pass
+
 
     instance-of v1, p1, Lqhb;
 
