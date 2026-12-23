@@ -12191,8 +12191,109 @@
     return-void
 .end method
 
+
+.method public static styleChangelogText(Landroid/view/View;J)V
+    .registers 9
+
+    const-wide/16 v0, 0x40a
+
+    cmp-long v0, p1, v0
+
+    if-nez v0, :cond_normal
+
+    const v0, 0x7f090699
+
+    invoke-virtual {p0, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_changelog_title
+
+    check-cast v0, Landroid/widget/TextView;
+
+    const/16 v1, 0x32
+
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setMaxLines(I)V
+
+    const/4 v1, 0x0
+
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setEllipsize(Landroid/text/TextUtils$TruncateAt;)V
+
+    invoke-virtual {v0}, Landroid/widget/TextView;->getText()Ljava/lang/CharSequence;
+
+    move-result-object v1
+
+    new-instance v2, Landroid/text/SpannableString;
+
+    invoke-direct {v2, v1}, Landroid/text/SpannableString;-><init>(Ljava/lang/CharSequence;)V
+
+    const v1, 0x7f0906a4
+
+    invoke-virtual {p0, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v1
+
+    check-cast v1, Landroid/widget/TextView;
+
+    invoke-virtual {v1}, Landroid/widget/TextView;->getCurrentTextColor()I
+
+    move-result v1
+
+    new-instance v3, Landroid/text/style/ForegroundColorSpan;
+
+    invoke-direct {v3, v1}, Landroid/text/style/ForegroundColorSpan;-><init>(I)V
+
+    invoke-virtual {v2}, Landroid/text/SpannableString;->length()I
+
+    move-result v4
+
+    const/4 v1, 0x0
+
+    const/16 v5, 0x21
+
+    invoke-virtual {v2, v3, v1, v4, v5}, Landroid/text/SpannableString;->setSpan(Ljava/lang/Object;III)V
+
+    invoke-virtual {v0, v2}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    :cond_changelog_title
+    const v0, 0x7f0906a4
+
+    invoke-virtual {p0, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_done
+
+    const/16 v1, 0x8
+
+    invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
+
+    return-void
+
+    :cond_normal
+    const v0, 0x7f090699
+
+    invoke-virtual {p0, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_done
+
+    check-cast v0, Landroid/widget/TextView;
+
+    const/4 v1, 0x3
+
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setMaxLines(I)V
+
+    :cond_done
+    return-void
+.end method
+
+
 .method public static styleModCardIfNeeded(Landroid/view/View;J)V
     .registers 15
+
+    invoke-static {p0, p1, p2}, Lone/me/mods/Mods;->styleChangelogText(Landroid/view/View;J)V
 
     .line 2027
     const/4 v0, 0x0
@@ -12230,6 +12331,30 @@
     const v3, 0x774d0002
 
     invoke-virtual {v1, v3, v2}, Landroid/view/ViewGroup;->setTag(ILjava/lang/Object;)V
+
+    const v3, 0x774d0004
+
+    const/4 v2, 0x0
+
+    invoke-virtual {v1, v3, v2}, Landroid/view/ViewGroup;->setTag(ILjava/lang/Object;)V
+
+    const-wide/16 v4, 0x407
+
+    cmp-long v2, p1, v4
+
+    if-nez v2, :cond_not_panic_marker
+
+    const v3, 0x774d0004
+
+    const/4 v2, 0x1
+
+    invoke-static {v2}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object v2
+
+    invoke-virtual {v1, v3, v2}, Landroid/view/ViewGroup;->setTag(ILjava/lang/Object;)V
+
+    :cond_not_panic_marker
 
     .line 2030
     const-wide/16 v2, -0x2711
@@ -12472,76 +12597,6 @@
     .line 2069
     :cond_ed
     :goto_ed
-    const-wide/16 v7, 0x407
-
-    cmp-long p1, p1, v7
-
-    if-nez p1, :cond_130
-
-    .line 2070
-    invoke-virtual {v1, v6}, Landroid/view/ViewGroup;->getTag(I)Ljava/lang/Object;
-
-    move-result-object p1
-
-    if-nez p1, :cond_100
-
-    .line 2071
-    invoke-virtual {v1}, Landroid/view/ViewGroup;->getBackground()Landroid/graphics/drawable/Drawable;
-
-    move-result-object p1
-
-    invoke-virtual {v1, v6, p1}, Landroid/view/ViewGroup;->setTag(ILjava/lang/Object;)V
-
-    .line 2073
-    :cond_100
-    invoke-virtual {v1}, Landroid/view/ViewGroup;->getResources()Landroid/content/res/Resources;
-
-    move-result-object p1
-
-    invoke-virtual {p1}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
-
-    move-result-object p1
-
-    iget p1, p1, Landroid/util/DisplayMetrics;->density:F
-
-    .line 2074
-    const/high16 p2, 0x41b00000    # 22.0f
-
-    mul-float/2addr p2, p1
-
-    .line 2075
-    new-instance v2, Landroid/graphics/drawable/GradientDrawable;
-
-    sget-object v4, Landroid/graphics/drawable/GradientDrawable$Orientation;->LEFT_RIGHT:Landroid/graphics/drawable/GradientDrawable$Orientation;
-
-    const v6, -0x48d4d5
-
-    const v7, -0x85e3e4
-
-    filled-new-array {v7, v6}, [I
-
-    move-result-object v6
-
-    invoke-direct {v2, v4, v6}, Landroid/graphics/drawable/GradientDrawable;-><init>(Landroid/graphics/drawable/GradientDrawable$Orientation;[I)V
-
-    .line 2079
-    invoke-virtual {v2, p2}, Landroid/graphics/drawable/GradientDrawable;->setCornerRadius(F)V
-
-    .line 2080
-    add-float/2addr p1, v3
-
-    float-to-int p1, p1
-
-    invoke-static {v5, p1}, Ljava/lang/Math;->max(II)I
-
-    move-result p1
-
-    const p2, 0x66ff8a80
-
-    invoke-virtual {v2, p1, p2}, Landroid/graphics/drawable/GradientDrawable;->setStroke(II)V
-
-    .line 2081
-    invoke-virtual {v1, v2}, Landroid/view/ViewGroup;->setBackground(Landroid/graphics/drawable/Drawable;)V
     :try_end_130
     .catchall {:try_start_c .. :try_end_130} :catchall_137
 
