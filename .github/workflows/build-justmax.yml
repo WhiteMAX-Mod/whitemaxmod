@@ -3,7 +3,8 @@ name: Build JustMax APK
 on:
   workflow_dispatch:
   push:
-    branches: [justmax-1.0]
+    branches:
+      - justmax-1.0
     paths:
       - "2.0.0-26.46.0/**"
       - ".github/workflows/build-justmax.yml"
@@ -11,11 +12,10 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
-    env:
-      HAS_KEYSTORE: ${{ secrets.JUSTMAX_KEYSTORE_BASE64 != '' }}
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: ${{ github.ref }}
           lfs: true
       - uses: actions/setup-java@v4
         with:
@@ -24,30 +24,13 @@ jobs:
       - uses: android-actions/setup-android@v3
       - name: Install apktool
         run: |
-          curl -L https://github.com/iBotPeaches/Apktool/releases/download/v2.12.0/apktool_2.12.0.jar -o apktool.jar
+          curl -fL https://github.com/iBotPeaches/Apktool/releases/download/v2.12.0/apktool_2.12.0.jar -o apktool.jar
           printf '#!/bin/sh\nexec java -jar "%s/apktool.jar" "$@"\n' "$PWD" > apktool
           chmod +x apktool
-      - name: Build APK
+      - name: Rebuild decoded MAX source
         run: ./apktool b 2.0.0-26.46.0 -f -o JustMax-1.0-unsigned.apk
-      - name: Sign APK (persistent JustMax key)
-        if: env.HAS_KEYSTORE == 'true'
-        env:
-          KEYSTORE_B64: ${{ secrets.JUSTMAX_KEYSTORE_BASE64 }}
-          STORE_PASSWORD: ${{ secrets.JUSTMAX_KEYSTORE_PASSWORD }}
-          KEY_ALIAS: ${{ secrets.JUSTMAX_KEY_ALIAS }}
-          KEY_PASSWORD: ${{ secrets.JUSTMAX_KEY_PASSWORD }}
-        run: |
-          echo "$KEYSTORE_B64" | base64 -d > justmax-release.jks
-          BUILD_TOOLS="$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)"
-          "$BUILD_TOOLS/zipalign" -f -p 4 JustMax-1.0-unsigned.apk JustMax-1.0-aligned.apk
-          "$BUILD_TOOLS/apksigner" sign --ks justmax-release.jks --ks-key-alias "$KEY_ALIAS" --ks-pass "pass:$STORE_PASSWORD" --key-pass "pass:$KEY_PASSWORD" --out JustMax-1.0.apk JustMax-1.0-aligned.apk
-          "$BUILD_TOOLS/apksigner" verify --verbose JustMax-1.0.apk
-          rm -f justmax-release.jks
-      - name: Keep unsigned APK for diagnostics when signing key is not configured
-        if: env.HAS_KEYSTORE != 'true'
-        run: cp JustMax-1.0-unsigned.apk JustMax-1.0.apk
       - uses: actions/upload-artifact@v4
         with:
-          name: JustMax-1.0-apk
-          path: JustMax-1.0.apk
+          name: JustMax-1.0-unsigned
+          path: JustMax-1.0-unsigned.apk
           if-no-files-found: error
