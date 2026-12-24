@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="37" android:compileSdkVersionCodename="17" android:installLocation="auto" package="ru.oneme.app" platformBuildVersionCode="37" platformBuildVersionName="17">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="37" android:compileSdkVersionCodename="17" android:installLocation="auto" package="com.justmax.app" platformBuildVersionCode="37" platformBuildVersionName="17">
     <uses-permission android:name="android.permission.USE_FULL_SCREEN_INTENT"/>
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
     <uses-permission android:name="android.permission.INTERNET"/>
@@ -94,7 +94,7 @@
     <uses-feature android:name="android.hardware.bluetooth" android:required="false"/>
     <uses-feature android:name="android.hardware.bluetooth_le" android:required="false"/>
     <supports-screens android:anyDensity="true" android:largeScreens="true" android:normalScreens="true" android:resizeable="true" android:smallScreens="true"/>
-    <permission android:name="ru.oneme.app.permission.settings.READ" android:protectionLevel="signature"/>
+    <permission android:name="com.justmax.app.permission.settings.READ" android:protectionLevel="signature"/>
     <uses-permission android:name="android.permission.MANAGE_OWN_CALLS"/>
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION"/>
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"/>
@@ -109,12 +109,12 @@
     <uses-permission android:name="android.permission.USE_FINGERPRINT"/>
     <uses-permission android:name="com.google.android.gms.permission.AD_ID"/>
     <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE"/>
-    <permission android:name="ru.oneme.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" android:protectionLevel="signature"/>
-    <uses-permission android:name="ru.oneme.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
+    <permission android:name="com.justmax.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" android:protectionLevel="signature"/>
+    <uses-permission android:name="com.justmax.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
     <uses-permission android:name="com.htc.launcher.permission.READ_SETTINGS"/>
     <uses-permission android:name="com.htc.launcher.permission.UPDATE_SHORTCUT"/>
     <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE"/>
-    <application android:allowBackup="false" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:enableOnBackInvokedCallback="true" android:extractNativeLibs="false" android:icon="@mipmap/ic_ny_launcher" android:label="@string/oneme_app_name" android:largeHeap="@bool/large_heap" android:localeConfig="@xml/locale_config" android:name="one.me.android.OneMeApplication" android:networkSecurityConfig="@xml/network_security_config" android:requestLegacyExternalStorage="true" android:theme="@style/OneMe.Launch">
+    <application android:allowBackup="false" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:enableOnBackInvokedCallback="true" android:extractNativeLibs="false" android:icon="@mipmap/wm_icon_blackwhite" android:label="@string/oneme_app_name" android:largeHeap="@bool/large_heap" android:localeConfig="@xml/locale_config" android:name="one.me.android.OneMeApplication" android:networkSecurityConfig="@xml/network_security_config" android:requestLegacyExternalStorage="true" android:theme="@style/OneMe.Launch">
         <profileable android:enabled="false" android:shell="false"/>
         <service android:enabled="false" android:name="one.me.android.concurrent.SingleCoreFeature$ToggleService"/>
         <service android:enabled="false" android:name="one.me.android.concurrent.WatchdogFeature$ToggleService"/>
@@ -143,13 +143,13 @@
             </intent-filter>
             <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts"/>
         </activity>
-        <activity-alias android:enabled="true" android:exported="true" android:icon="@mipmap/wm_icon_default" android:roundIcon="@mipmap/wm_icon_default" android:label="@string/oneme_app_name" android:taskAffinity="one.me.application" android:name="ru.oneme.app.WhiteMaxAliasDefault" android:targetActivity="one.me.android.MainActivity">
+        <activity-alias android:enabled="true" android:exported="true" android:icon="@mipmap/wm_icon_blackwhite" android:roundIcon="@mipmap/wm_icon_blackwhite" android:label="@string/oneme_app_name" android:taskAffinity="one.me.application" android:name="com.justmax.app.JustMaxAliasDefault" android:targetActivity="one.me.android.MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN"/>
                 <category android:name="android.intent.category.LAUNCHER"/>
             </intent-filter>
         </activity-alias>
-        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/wm_icon_blackwhite" android:roundIcon="@mipmap/wm_icon_blackwhite" android:label="@string/oneme_app_name" android:taskAffinity="one.me.application" android:name="ru.oneme.app.WhiteMaxAliasBlackwhite" android:targetActivity="one.me.android.MainActivity">
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/wm_icon_blackwhite" android:roundIcon="@mipmap/wm_icon_blackwhite" android:label="@string/oneme_app_name" android:taskAffinity="one.me.application" android:name="com.justmax.app.JustMaxAliasBlackwhite" android:targetActivity="one.me.android.MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN"/>
                 <category android:name="android.intent.category.LAUNCHER"/>
