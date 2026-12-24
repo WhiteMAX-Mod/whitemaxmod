@@ -13,11 +13,11 @@
 
 
 # static fields
-.field private static final API_LATEST:Ljava/lang/String; = "https://api.github.com/repos/WhiteMAX-Mod/whitemaxmod/releases/latest"
+.field private static final API_LATEST:Ljava/lang/String; = "https://api.github.com/repos/JustMax-Mod/justmaxmod/releases/latest"
 
-.field private static final DIRECT_APK_URL:Ljava/lang/String; = "https://github.com/WhiteMAX-Mod/whitemaxmod/releases/latest/download/whitemax.apk"
+.field private static final DIRECT_APK_URL:Ljava/lang/String; = "https://github.com/JustMax-Mod/justmaxmod/releases/latest/download/justmax.apk"
 
-.field private static final DIRECT_LATEST_URL:Ljava/lang/String; = "https://github.com/WhiteMAX-Mod/whitemaxmod/releases/latest"
+.field private static final DIRECT_LATEST_URL:Ljava/lang/String; = "https://github.com/JustMax-Mod/justmaxmod/releases/latest"
 
 .field private static final sDownloading:Ljava/util/concurrent/atomic/AtomicBoolean;
 
@@ -775,7 +775,7 @@
 
     const/4 v13, 0x0
 
-    const-string v3, "\u0417\u0430\u0433\u0440\u0443\u0437\u043a\u0430 whitemax.apk"
+    const-string v3, "\u0417\u0430\u0433\u0440\u0443\u0437\u043a\u0430 justmax.apk"
 
     const/4 v4, 0x0
 
@@ -855,14 +855,14 @@
     .end annotation
 
     .line 153
-    const-string v0, "whitemax.apk"
+    const-string v0, "justmax.apk"
 
-    const-string v1, "https://github.com/WhiteMAX-Mod/whitemaxmod/releases/latest/download/whitemax.apk"
+    const-string v1, "https://github.com/JustMax-Mod/justmaxmod/releases/latest/download/justmax.apk"
 
     const-string v2, ""
 
     :try_start_6
-    const-string v3, "https://api.github.com/repos/WhiteMAX-Mod/whitemaxmod/releases/latest"
+    const-string v3, "https://api.github.com/repos/JustMax-Mod/justmaxmod/releases/latest"
 
     invoke-static {v3}, Lone/me/mods/ModUpdater;->httpGetText(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1186,7 +1186,7 @@
     .line 209
     const-string v0, "User-Agent"
 
-    const-string v1, "WhiteMAX-Mod/2.0.0-26.46.0"
+    const-string v1, "JustMax-Mod/2.0.0-26.46.0"
 
     invoke-virtual {p0, v0, v1}, Ljava/net/HttpURLConnection;->setRequestProperty(Ljava/lang/String;Ljava/lang/String;)V
 
@@ -1580,7 +1580,7 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v1, "\u0423\u0441\u0442\u0430\u043d\u043e\u0432\u043b\u0435\u043d\u0430 \u0430\u043a\u0442\u0443\u0430\u043b\u044c\u043d\u0430\u044f \u0432\u0435\u0440\u0441\u0438\u044f WhiteMAX 2.0.0-26.46.0"
+    const-string v1, "\u0423\u0441\u0442\u0430\u043d\u043e\u0432\u043b\u0435\u043d\u0430 \u0430\u043a\u0442\u0443\u0430\u043b\u044c\u043d\u0430\u044f \u0432\u0435\u0440\u0441\u0438\u044f JustMax 2.0.0-26.46.0"
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -1784,7 +1784,7 @@
 
     move-result-object v0
 
-    const-string v5, "whitemax_update.tmp"
+    const-string v5, "justmax_update.tmp"
 
     invoke-direct {v4, v0, v5}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
 
@@ -1795,7 +1795,7 @@
 
     move-result-object v5
 
-    const-string v6, "whitemax.apk"
+    const-string v6, "justmax.apk"
 
     invoke-direct {v0, v5, v6}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
 
@@ -1847,7 +1847,7 @@
     .line 553
     const-string v10, "User-Agent"
 
-    const-string v11, "WhiteMAX-Mod/2.0.0-26.46.0"
+    const-string v11, "JustMax-Mod/2.0.0-26.46.0"
 
     invoke-virtual {v8, v10, v11}, Ljava/net/HttpURLConnection;->setRequestProperty(Ljava/lang/String;Ljava/lang/String;)V
 
@@ -2677,13 +2677,13 @@
     .line 144
     new-instance v0, Lone/me/mods/ModUpdater$ReleaseInfo;
 
-    const-string v1, "\u041f\u0440\u044f\u043c\u0430\u044f \u0437\u0430\u0433\u0440\u0443\u0437\u043a\u0430 whitemax.apk \u0441 GitHub."
+    const-string v1, "\u041f\u0440\u044f\u043c\u0430\u044f \u0437\u0430\u0433\u0440\u0443\u0437\u043a\u0430 justmax.apk \u0441 GitHub."
 
     const/4 v2, 0x1
 
     const-string v3, "latest"
 
-    const-string v4, "https://github.com/WhiteMAX-Mod/whitemaxmod/releases/latest/download/whitemax.apk"
+    const-string v4, "https://github.com/JustMax-Mod/justmaxmod/releases/latest/download/justmax.apk"
 
     invoke-direct {v0, v3, v4, v1, v2}, Lone/me/mods/ModUpdater$ReleaseInfo;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)V
 
@@ -3656,7 +3656,7 @@
     :try_start_2
     new-instance v1, Ljava/net/URL;
 
-    const-string v2, "https://github.com/WhiteMAX-Mod/whitemaxmod/releases/latest"
+    const-string v2, "https://github.com/JustMax-Mod/justmaxmod/releases/latest"
 
     invoke-direct {v1, v2}, Ljava/net/URL;-><init>(Ljava/lang/String;)V
 
@@ -3691,7 +3691,7 @@
     .line 189
     const-string v0, "User-Agent"
 
-    const-string v2, "WhiteMAX-Mod/2.0.0-26.46.0"
+    const-string v2, "JustMax-Mod/2.0.0-26.46.0"
 
     invoke-virtual {v1, v0, v2}, Ljava/net/HttpURLConnection;->setRequestProperty(Ljava/lang/String;Ljava/lang/String;)V
 
@@ -4057,7 +4057,7 @@
     .line 451
     if-eqz p3, :cond_b6
 
-    const-string v4, "\u0423\u0441\u0442\u0430\u043d\u043e\u0432\u0438\u0442\u044c whitemax.apk"
+    const-string v4, "\u0423\u0441\u0442\u0430\u043d\u043e\u0432\u0438\u0442\u044c justmax.apk"
 
     goto :goto_b8
 
@@ -4111,7 +4111,7 @@
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v3, "\u0414\u043e\u0441\u0442\u0443\u043f\u043d\u0430 \u0432\u0435\u0440\u0441\u0438\u044f WhiteMAX "
+    const-string v3, "\u0414\u043e\u0441\u0442\u0443\u043f\u043d\u0430 \u0432\u0435\u0440\u0441\u0438\u044f JustMax "
 
     invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
