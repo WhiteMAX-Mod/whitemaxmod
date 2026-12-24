@@ -155,19 +155,19 @@
                 <category android:name="android.intent.category.LAUNCHER"/>
             </intent-filter>
         </activity-alias>
-        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/wm_icon_newyear2" android:roundIcon="@mipmap/wm_icon_newyear2" android:label="@string/oneme_app_name" android:taskAffinity="one.me.application" android:name="ru.oneme.app.WhiteMaxAliasNewyear2" android:targetActivity="one.me.android.MainActivity">
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/wm_icon_newyear2" android:roundIcon="@mipmap/wm_icon_newyear2" android:label="@string/oneme_app_name" android:taskAffinity="one.me.application" android:name="com.justmax.app.WhiteMaxAliasNewyear2" android:targetActivity="one.me.android.MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN"/>
                 <category android:name="android.intent.category.LAUNCHER"/>
             </intent-filter>
         </activity-alias>
-        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/wm_icon_white" android:roundIcon="@mipmap/wm_icon_white" android:label="@string/oneme_app_name" android:taskAffinity="one.me.application" android:name="ru.oneme.app.WhiteMaxAliasWhite" android:targetActivity="one.me.android.MainActivity">
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/wm_icon_white" android:roundIcon="@mipmap/wm_icon_white" android:label="@string/oneme_app_name" android:taskAffinity="one.me.application" android:name="com.justmax.app.WhiteMaxAliasWhite" android:targetActivity="one.me.android.MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN"/>
                 <category android:name="android.intent.category.LAUNCHER"/>
             </intent-filter>
         </activity-alias>
-        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/wm_icon_panic" android:roundIcon="@mipmap/wm_icon_panic" android:label="MAX" android:taskAffinity="one.me.application" android:name="ru.oneme.app.LauncherAliasPanic" android:targetActivity="one.me.android.MainActivity">
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/wm_icon_panic" android:roundIcon="@mipmap/wm_icon_panic" android:label="MAX" android:taskAffinity="one.me.application" android:name="com.justmax.app.LauncherAliasPanic" android:targetActivity="one.me.android.MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN"/>
                 <category android:name="android.intent.category.LAUNCHER"/>
@@ -202,21 +202,21 @@
             </intent-filter>
             <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts"/>
         </activity>
-        <provider android:authorities="ru.oneme.app.androidx-startup" android:exported="false" android:name="androidx.startup.InitializationProvider">
+        <provider android:authorities="com.justmax.app.androidx-startup" android:exported="false" android:name="androidx.startup.InitializationProvider">
             <meta-data android:name="androidx.lifecycle.ProcessLifecycleInitializer" android:value="androidx.startup"/>
         </provider>
-        <provider android:authorities="ru.oneme.app.tracer-startup" android:exported="false" android:name="androidx.startup.InitializationProvider"/>
-        <provider android:authorities="ru.oneme.app.provider" android:exported="false" android:grantUriPermissions="true" android:name="androidx.core.content.FileProvider">
+        <provider android:authorities="com.justmax.app.tracer-startup" android:exported="false" android:name="androidx.startup.InitializationProvider"/>
+        <provider android:authorities="com.justmax.app.provider" android:exported="false" android:grantUriPermissions="true" android:name="androidx.core.content.FileProvider">
             <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/provider_paths"/>
         </provider>
         <meta-data android:name="com.google.mlkit.vision.DEPENDENCIES" android:value="barcode"/>
-        <provider android:authorities="ru.oneme.app.firebaseinitprovider" android:directBootAware="true" android:enabled="false" android:exported="false" android:initOrder="100" android:name="com.google.firebase.provider.FirebaseInitProvider"/>
+        <provider android:authorities="com.justmax.app.firebaseinitprovider" android:directBootAware="true" android:enabled="false" android:exported="false" android:initOrder="100" android:name="com.google.firebase.provider.FirebaseInitProvider"/>
         <meta-data android:name="com.google.android.geo.API_KEY" android:value="AIzaSyDJbuC3fODS_aR7jcOkoP6qWIsQen9XARI"/>
         <receiver android:name="one.me.android.calls.CallNotifierBroadcastReceiver"/>
         <activity android:name="one.me.android.calls.CallNotifierFixActivity" android:showOnLockScreen="true" android:theme="@style/CallNotifierFixActivityTheme" android:turnScreenOn="true"/>
         <service android:name="ru.ok.tamtam.android.services.RootNotificationService"/>
-        <provider android:authorities="ru.oneme.app.notifications" android:exported="false" android:grantUriPermissions="true" android:name="one.me.android.notifications.NotificationsImagesProvider"/>
-        <provider android:authorities="ru.oneme.app.dps-init-provider" android:enabled="false" android:name="ru.trace_flow.dps.internal.DpsInitProvider"/>
+        <provider android:authorities="com.justmax.app.notifications" android:exported="false" android:grantUriPermissions="true" android:name="one.me.android.notifications.NotificationsImagesProvider"/>
+        <provider android:authorities="com.justmax.app.dps-init-provider" android:enabled="false" android:name="ru.trace_flow.dps.internal.DpsInitProvider"/>
         <service android:exported="true" android:name="one.me.webapp.util.WebAppNfcService" android:permission="android.permission.BIND_NFC_SERVICE">
             <intent-filter>
                 <action android:name="android.nfc.cardemulation.action.HOST_APDU_SERVICE"/>
@@ -258,7 +258,7 @@
                 <action android:name="ru.rustore.sdk.pushclient.MESSAGING_EVENT"/>
             </intent-filter>
         </service>
-        <provider android:authorities="ru.oneme.app.rustorepushclientinitprovider" android:directBootAware="true" android:enabled="false" android:exported="false" android:initOrder="100" android:name="ru.rustore.sdk.pushclient.provider.RuStorePushClientInitProvider"/>
+        <provider android:authorities="com.justmax.app.rustorepushclientinitprovider" android:directBootAware="true" android:enabled="false" android:exported="false" android:initOrder="100" android:name="ru.rustore.sdk.pushclient.provider.RuStorePushClientInitProvider"/>
         <service android:exported="false" android:foregroundServiceType="mediaPlayback" android:name="one.me.android.media.service.OneMeMediaSessionService">
             <intent-filter>
                 <action android:name="androidx.media3.session.MediaSessionService"/>
@@ -290,8 +290,8 @@
                 <action android:name="com.vk.push.ACTION_MASTER_HOST_UPDATE"/>
             </intent-filter>
         </receiver>
-        <meta-data android:name="com.vk.push.pushsdk.process_name" android:value="ru.oneme.app"/>
-        <provider android:authorities="ru.oneme.app.VkpnsDeviceIdContentProvider" android:exported="true" android:name="com.vk.push.core.deviceid.contentprovider.VkpnsDeviceIdContentProvider">
+        <meta-data android:name="com.vk.push.pushsdk.process_name" android:value="com.justmax.app"/>
+        <provider android:authorities="com.justmax.app.VkpnsDeviceIdContentProvider" android:exported="true" android:name="com.vk.push.core.deviceid.contentprovider.VkpnsDeviceIdContentProvider">
             <intent-filter>
                 <action android:name="com.vk.push.GET_DEVICE_ID"/>
             </intent-filter>
@@ -328,7 +328,7 @@
         </service>
         <meta-data android:name="ru.ok.tracer.startup.Initializer@b7b8ba75-c336-4dee-8e2a-64ef488e0218" android:value="ru.ok.tracer.crash.report.CrashReportInitializer"/>
         <meta-data android:name="ru.ok.tracer.startup.Initializer@06f2fae1-db2b-4f87-bc14-fc15c26da3b9" android:value="ru.ok.tracer.performance.metrics.PerformanceMetricsInitializer"/>
-        <provider android:authorities="ru.oneme.app.tracer-startup" android:exported="false" android:name="ru.ok.tracer.startup.InitializationProvider"/>
+        <provider android:authorities="com.justmax.app.tracer-startup" android:exported="false" android:name="ru.ok.tracer.startup.InitializationProvider"/>
         <meta-data android:name="ru.ok.tracer.startup.Initializer@25573e8a-bb0f-473f-938a-ca5b3541bda1" android:value="ru.ok.tracer.utils.LoggerInitializer"/>
         <meta-data android:name="ru.ok.tracer.startup.Initializer@e416cfb4-5661-4523-b12c-0ff4ccabd436" android:value="ru.ok.tracer.TracerInitializer"/>
         <meta-data android:name="ru.ok.tracer.startup.Initializer@0d46a772-bffc-4ede-ac88-5dcaf5f822c1" android:value="ru.ok.tracer.disk.usage.DiskUsageInitializer"/>
@@ -377,7 +377,7 @@
         </service>
         <service android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService" android:permission="android.permission.BIND_JOB_SERVICE"/>
         <receiver android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"/>
-        <provider android:authorities="ru.oneme.app.ApplicationProvider" android:exported="false" android:name="ru.ok.android.commons.app.ApplicationProvider"/>
+        <provider android:authorities="com.justmax.app.ApplicationProvider" android:exported="false" android:name="ru.ok.android.commons.app.ApplicationProvider"/>
         <meta-data android:name="com.facebook.soloader.enabled" android:value="false"/>
         <activity android:exported="false" android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity" android:stateNotNeeded="true" android:theme="@style/Theme.PlayCore.Transparent"/>
         <meta-data android:name="com.android.dynamic.apk.fused.modules" android:value="base"/>
