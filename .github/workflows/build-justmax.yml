@@ -17,6 +17,8 @@ jobs:
         with:
           ref: ${{ github.ref }}
           lfs: true
+          sparse-checkout: |
+            2.0.0-26.46.0
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
