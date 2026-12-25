@@ -1,5 +1,5 @@
 version: 2.12.0
-apkFileName: 26.46.0.apk
+apkFileName: JustMax-1.0.apk
 usesFramework:
   ids:
   - 1
@@ -9,8 +9,8 @@ sdkInfo:
 packageInfo:
   forcedPackageId: 127
 versionInfo:
-  versionCode: 6964
-  versionName: 26.46.0
+  versionCode: 1
+  versionName: 1.0
 doNotCompress:
 - arsc
 - m4a

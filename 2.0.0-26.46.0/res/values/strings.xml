@@ -160,8 +160,8 @@
     <string name="call_admins_settings_waiting_room_desc">Подключение только после вашего разрешения</string>
     <string name="call_admins_settings_waiting_room_disabled_state_accessibility">Сейчас выключен</string>
     <string name="call_admins_settings_waiting_room_enabled_state_accessibility">Сейчас включен</string>
-    <string name="call_ask_permission_audio_video_denied_description">Выберите WhiteMAX в настройках и включите доступ к камере и микрофону</string>
-    <string name="call_ask_permission_denied_description">Выберите WhiteMAX в настройках и включите доступ к микрофону</string>
+    <string name="call_ask_permission_audio_video_denied_description">Выберите JustMax в настройках и включите доступ к камере и микрофону</string>
+    <string name="call_ask_permission_denied_description">Выберите JustMax в настройках и включите доступ к микрофону</string>
     <string name="call_by_cellular">"Позвонить
 по сотовой сети"</string>
     <string name="call_cancel">Закрыть</string>
@@ -259,17 +259,17 @@
 с аудио"</string>
     <string name="call_incoming_apply_video_call_description">"Ответить
 с видео"</string>
-    <string name="call_incoming_audio_call">Входящий аудиозвонок WhiteMAX</string>
+    <string name="call_incoming_audio_call">Входящий аудиозвонок JustMax</string>
     <string name="call_incoming_audio_call_for">Звонок для %s</string>
-    <string name="call_incoming_audio_call_from_accessibility">Аудиозвонок WhiteMAX от %1$s</string>
+    <string name="call_incoming_audio_call_from_accessibility">Аудиозвонок JustMax от %1$s</string>
     <string name="call_incoming_call_video_disable">Выключить камеру</string>
     <string name="call_incoming_call_video_enable">Включить камеру</string>
     <string name="call_incoming_cancel_call_description">Отклонить</string>
     <string name="call_incoming_from_organization">Звонок из организации</string>
     <string name="call_incoming_reject_accessibility">Отклонить</string>
-    <string name="call_incoming_video_call">Входящий видеозвонок WhiteMAX</string>
+    <string name="call_incoming_video_call">Входящий видеозвонок JustMax</string>
     <string name="call_incoming_video_call_for">Видеозвонок для %s</string>
-    <string name="call_incoming_video_call_from_accessibility">Видеозвонок WhiteMAX от %1$s</string>
+    <string name="call_incoming_video_call_from_accessibility">Видеозвонок JustMax от %1$s</string>
     <string name="call_incoming_warning_not_contact">Нет в контактах</string>
     <string name="call_indicator_expand_accessibility">Развернуть активный звонок</string>
     <string name="call_indicator_unavailable_call">Не смогли дозвониться</string>
@@ -278,7 +278,7 @@
     <string name="call_item_join_by_link_preview_copy">"Скопировать 
 ссылку"</string>
     <string name="call_item_join_by_link_preview_send">"Отправить 
-в WhiteMAX"</string>
+в JustMax"</string>
     <string name="call_item_join_by_link_preview_share">"Поделиться
 ссылкой"</string>
     <string name="call_item_join_by_link_preview_title">Пригласите других участников</string>
@@ -308,7 +308,7 @@
     <string name="call_link_share_dialog_share_link_description">Ссылка на звонок: %s</string>
     <string name="call_link_share_dialog_share_link_dialog_intent_title">Поделиться ссылкой</string>
     <string name="call_log_group_call_name">Групповой звонок</string>
-    <string name="call_log_user_call_name">Пользователь WhiteMAX</string>
+    <string name="call_log_user_call_name">Пользователь JustMax</string>
     <string name="call_main_speaker_phone_disabled">Собеседник отключил микрофон</string>
     <string name="call_main_speaker_share_screen">%s показывает экран</string>
     <string name="call_max_connect_failed_subtitle">Попробуйте позвонить по сотовой сети. Стоимость звонка зависит от вашего оператора</string>
@@ -334,7 +334,7 @@
     <string name="call_notification_incoming_take_call">Ответить</string>
     <string name="call_notification_incoming_text">Incoming call</string>
     <string name="call_notification_incoming_video_call">Входящий видеозвонок</string>
-    <string name="call_notification_name_temp">Звонок WhiteMAX</string>
+    <string name="call_notification_name_temp">Звонок JustMax</string>
     <string name="call_notification_ongoing_text">Ongoing call</string>
     <string name="call_notification_screening_text">Screening an incoming call</string>
     <string name="call_opponent_connected_configuring_audio">"Собеседник подключился.
@@ -371,7 +371,7 @@
     <string name="call_rate_reason_video_sync_title">Видео и звук не синхронизированы</string>
     <string name="call_rate_reason_voice_communication_problem_title">Меня не было слышно</string>
     <string name="call_rate_send_button_text">Отправить</string>
-    <string name="call_rate_success_snackbar_subtitle">Вы помогли сделать WhiteMAX лучше</string>
+    <string name="call_rate_success_snackbar_subtitle">Вы помогли сделать JustMax лучше</string>
     <string name="call_rate_success_snackbar_title">Спасибо за отзыв</string>
     <string name="call_recall">Перезвонить</string>
     <string name="call_recall_by_cellular">"Перезвонить
@@ -792,8 +792,8 @@
     <string name="chat_screen_pin_failed">Не удалось закрепить сообщение</string>
     <string name="chat_screen_pins_title">Закреплённые сообщения</string>
     <string name="chat_screen_pins_update_error">Техническая заминка</string>
-    <string name="chat_screen_pmb_complain_thanks_snackbar">Спасибо, что делаете WhiteMAX безопасным</string>
-    <string name="chat_screen_portal_blocked_empty_subtitle">Нарушены правила использования WhiteMAX</string>
+    <string name="chat_screen_pmb_complain_thanks_snackbar">Спасибо, что делаете JustMax безопасным</string>
+    <string name="chat_screen_portal_blocked_empty_subtitle">Нарушены правила использования JustMax</string>
     <string name="chat_screen_portal_blocked_empty_subtitle_footer">Для вашей безопасности скрыли переписку</string>
     <string name="chat_screen_posts_disabled">Вы не можете публиковать посты</string>
     <string name="chat_screen_read_participants_empty">Больше пока никто не прочитал</string>
@@ -829,7 +829,7 @@
     <string name="chats_list_search_clear_recent_dialog_title">Очистить историю поиска?</string>
     <string name="chats_list_search_clear_recent_title_history">Очистить всю историю</string>
     <string name="chats_list_search_contacts_header">Контакты</string>
-    <string name="chats_list_search_global_section_header">Найдено в WhiteMAX</string>
+    <string name="chats_list_search_global_section_header">Найдено в JustMax</string>
     <string name="chats_list_search_hide_from_recent">Скрыть из недавнего</string>
     <string name="chats_list_search_hint">Люди, чаты и сообщения</string>
     <string name="chats_list_search_local_section_header">Мои чаты и подписки</string>
@@ -887,7 +887,7 @@
     <string name="contact_empty_last_seen">недавно</string>
     <string name="contact_list_call_contact_title">Позвонить контакту</string>
     <string name="contact_list_confirm_resync_contacts_cancel">Не обновлять</string>
-    <string name="contact_list_confirm_resync_contacts_description">Оставим только людей из телефонной книги и тех, кого вы добавили в WhiteMAX. Все ваши чаты сохранятся</string>
+    <string name="contact_list_confirm_resync_contacts_description">Оставим только людей из телефонной книги и тех, кого вы добавили в JustMax. Все ваши чаты сохранятся</string>
     <string name="contact_list_confirm_resync_contacts_title">Обновить контакты?</string>
     <string name="contact_list_contact_delete_snackbar_title">Вы удалили контакт</string>
     <string name="contact_list_menu_item_add_contact">Добавить контакт</string>
@@ -977,8 +977,8 @@
     <string name="fake_boss_show_mutual_chats">Показать</string>
     <string name="faq_title">Помощь</string>
     <string name="favorite_chats_limit_exceeded">Добавить в избранное можно не более %d чатов и каналов</string>
-    <string name="feedback_subject">WhiteMAX Android feedback</string>
-    <string name="feedback_subject_auth" formatted="false">WhiteMAX Android feedback from %s (#%s)</string>
+    <string name="feedback_subject">JustMax Android feedback</string>
+    <string name="feedback_subject_auth" formatted="false">JustMax Android feedback from %s (#%s)</string>
     <string name="feedback_user_info" formatted="false">"user: %s (#%s)
 "</string>
     <string name="file_deleted">Скачанный файл не найден</string>
@@ -1010,14 +1010,14 @@
     <string name="folder_new">Новые</string>
     <string name="folder_personal">Личные</string>
     <string name="folder_read_folder">Прочитать всё</string>
-    <string name="force_update_downloading_state_title">Скачиваем новую версию WhiteMAX</string>
+    <string name="force_update_downloading_state_title">Скачиваем новую версию JustMax</string>
     <string name="force_update_initial_state_button">Скачать обновление</string>
     <string name="force_update_installing_state_subtitle">Это может занять некоторое время</string>
     <string name="force_update_installing_state_title">Устанавливаем обновление</string>
     <string name="force_update_ready_to_install_state_button">Установить и перезагрузить</string>
     <string name="force_update_ready_to_install_state_title">Новая версия готова к установке</string>
-    <string name="force_update_subtitle">Писать и звонить в этой версии не получится. Обновите приложение, чтобы продолжить использовать WhiteMAX</string>
-    <string name="force_update_title">Ваша версия WhiteMAX устарела</string>
+    <string name="force_update_subtitle">Писать и звонить в этой версии не получится. Обновите приложение, чтобы продолжить использовать JustMax</string>
+    <string name="force_update_title">Ваша версия JustMax устарела</string>
     <string name="forward">Переслать</string>
     <string name="forward_message_hint">Сообщение</string>
     <string name="forward_story_post_unavailable">Пост больше не доступен</string>
@@ -1039,12 +1039,12 @@
     <string name="google_api_key">AIzaSyABuDYeeDXIOrKTXLkUj30Ii143ofPe63Q</string>
     <string name="google_app_id">1:659634599081:android:9605285443b661167225b8</string>
     <string name="google_storage_bucket">max-messenger-app.firebasestorage.app</string>
-    <string name="incoming_group_description">Входящий групповой звонок WhiteMAX</string>
+    <string name="incoming_group_description">Входящий групповой звонок JustMax</string>
     <string name="incoming_group_for_account">Групповой звонок для %1$s</string>
     <string name="incoming_group_two_names">%1$s и %2$s</string>
     <string name="informer_self_update_finish_subtitle">Осталось только обновить</string>
     <string name="informer_self_update_finish_title">Обновление загружено</string>
-    <string name="informer_self_update_notif_title">Загружаем новую версию WhiteMAX</string>
+    <string name="informer_self_update_notif_title">Загружаем новую версию JustMax</string>
     <string name="informer_self_update_snackbar_caption">Загружаем обновление</string>
     <string name="informer_self_update_snackbar_text">Можно продолжить пользоваться приложением</string>
     <string name="informer_self_update_turn_on">%s включено</string>
@@ -1107,7 +1107,7 @@
     <string name="link_interceptor_warning_blocked_description">"Сайт может навредить вашему устройству
 
 %s"</string>
-    <string name="link_interceptor_warning_blocked_title">Сработала защита WhiteMAX</string>
+    <string name="link_interceptor_warning_blocked_title">Сработала защита JustMax</string>
     <string name="link_interceptor_warning_cancel">Не переходить</string>
     <string name="link_interceptor_warning_open_description">"Убедитесь, что сайт вам знаком.
 Будьте внимательны, когда делитесь личной информацией
@@ -1301,7 +1301,7 @@
     <string name="notifications_disabled">Вы отключили уведомления</string>
     <string name="notifications_enabled">Вы включили уведомления</string>
     <string name="notifications_infinite">Навсегда</string>
-    <string name="one_me_selfservice_app_name">WhiteMAX</string>
+    <string name="one_me_selfservice_app_name">JustMax</string>
     <string name="one_me_selfservice_auto_blocker_snackbar_text">Не удалось установить обновление. Проверьте настройки безопасности устройства</string>
     <string name="one_me_selfservice_default_locale">ru</string>
     <string name="one_me_selfservice_push_action">Обновить</string>
@@ -1319,7 +1319,7 @@
     <string name="oneme_action_share_qr_code_error">Не удалось поделиться QR кодом</string>
     <string name="oneme_add_link_button">Добавить</string>
     <string name="oneme_add_link_title">Ссылка</string>
-    <string name="oneme_app_name">WhiteMAX</string>
+    <string name="oneme_app_name">JustMax</string>
     <string name="oneme_appearance_settings_dark_mode">Тёмная</string>
     <string name="oneme_appearance_settings_font_size_reset">Сбросить</string>
     <string name="oneme_appearance_settings_font_size_title">Размер текста</string>
@@ -1347,10 +1347,10 @@
 вы получали сообщения и звонки"</string>
     <string name="oneme_background_wake_notification_title">Уведомления в МАХ включены</string>
     <string name="oneme_background_wake_sheet_button">Получать вовремя</string>
-    <string name="oneme_background_wake_sheet_description">WhiteMAX сможет доставлять сообщения и звонки в фоне даже при перебоях сети</string>
+    <string name="oneme_background_wake_sheet_description">JustMax сможет доставлять сообщения и звонки в фоне даже при перебоях сети</string>
     <string name="oneme_background_wake_sheet_title">Получайте уведомления вовремя</string>
     <string name="oneme_background_wake_suggestion">Оставайтесь на связи при перебоях интернета</string>
-    <string name="oneme_background_wake_suggestion_sticky_caption">WhiteMAX доставит их в фоне</string>
+    <string name="oneme_background_wake_suggestion_sticky_caption">JustMax доставит их в фоне</string>
     <string name="oneme_background_wake_suggestion_sticky_title">Включите уведомления при перебоях сети</string>
     <string name="oneme_bot_shortlink_action_share_link_text">"Воспользуйся ботом по ссылке:
 %s"</string>
@@ -1378,7 +1378,7 @@
     <string name="oneme_chat_complaint_description">Жалобу увидят только модераторы</string>
     <string name="oneme_chat_complaint_p2p_description">Вы также можете выбрать причину, чтобы отправить жалобу</string>
     <string name="oneme_chat_complaint_p2p_title">Пользователь заблокирован</string>
-    <string name="oneme_chat_complaint_success_snackbar_title">Спасибо, что делаете WhiteMAX безопасным</string>
+    <string name="oneme_chat_complaint_success_snackbar_title">Спасибо, что делаете JustMax безопасным</string>
     <string name="oneme_chat_complaint_sus_p2g_title">Вы вышли из чата</string>
     <string name="oneme_chat_complaint_title">На что хотите пожаловаться?</string>
     <string name="oneme_chat_modal_action_add_to_archive">Добавить в архив</string>
@@ -1443,7 +1443,7 @@
     <string name="oneme_confirm_send_message_negative">Не отправлять</string>
     <string name="oneme_confirm_send_message_positive">Отправить</string>
     <string name="oneme_confirm_send_message_title">Вы уверены, что хотите отправить пост?</string>
-    <string name="oneme_connection_server_error_description">Попробуйте перезапустить WhiteMAX</string>
+    <string name="oneme_connection_server_error_description">Попробуйте перезапустить JustMax</string>
     <string name="oneme_connection_server_error_title">Нет ответа от сервера</string>
     <string name="oneme_contact_block_bottom_sheet_cancel">Отменить</string>
     <string name="oneme_contact_block_bottom_sheet_description">"Вы больше не сможете писать
@@ -1544,7 +1544,7 @@
     <string name="oneme_invite_by_link_action">Пригласить по ссылке</string>
     <string name="oneme_invite_by_phone_action">Найти по номеру</string>
     <string name="oneme_invite_by_phone_continue_button">Продолжить</string>
-    <string name="oneme_invite_by_phone_description">Если владелец уже в WhiteMAX, вы сможете сразу начать общаться</string>
+    <string name="oneme_invite_by_phone_description">Если владелец уже в JustMax, вы сможете сразу начать общаться</string>
     <string name="oneme_invite_by_phone_search_action">Найти по номеру</string>
     <string name="oneme_invite_by_phone_title">Введите номер телефона</string>
     <string name="oneme_join_chat_error_title">Не удалось вступить в чат</string>
@@ -1573,7 +1573,7 @@
     <string name="oneme_login_confirm_callout_title">"Позвоните с номера %s,
 чтобы подтвердить вход"</string>
     <string name="oneme_login_confirm_description_confirm_codes">«Коды подтверждения»</string>
-    <string name="oneme_login_confirm_description_foreign_with_chat_name">Введите последние 6 цифр входящего номера. Если звонка нет, проверьте СМС и чат %s в WhiteMAX</string>
+    <string name="oneme_login_confirm_description_foreign_with_chat_name">Введите последние 6 цифр входящего номера. Если звонка нет, проверьте СМС и чат %s в JustMax</string>
     <string name="oneme_login_confirm_description_russian_no_chat_name">Проверьте входящие СМС</string>
     <string name="oneme_login_confirm_info_loading_1">Секундочку…</string>
     <string name="oneme_login_confirm_info_loading_2">Ещё секундочку…</string>
@@ -1683,7 +1683,7 @@
     <string name="oneme_notifications_settings_chat_type_pin_reply_button">Только ответы и пины</string>
     <string name="oneme_notifications_settings_comments_button">Уведомлять об ответах на ваши комментарии</string>
     <string name="oneme_notifications_settings_comments_section_title">Комментарии</string>
-    <string name="oneme_notifications_settings_default_ringtone_title">Фирменный WhiteMAX</string>
+    <string name="oneme_notifications_settings_default_ringtone_title">Фирменный JustMax</string>
     <string name="oneme_notifications_settings_dialog_enable_notifications_button">Включить уведомления</string>
     <string name="oneme_notifications_settings_dialog_settings_button">Личные чаты</string>
     <string name="oneme_notifications_settings_dialog_toolbar_title">Личные чаты</string>
@@ -1707,7 +1707,7 @@
     <string name="oneme_notifications_settings_other_toolbar_title">Прочие уведомления</string>
     <string name="oneme_notifications_settings_reset_settings_button">Сбросить настройки</string>
     <string name="oneme_notifications_settings_show_content_button">Показывать содержимое в системных уведомлениях</string>
-    <string name="oneme_notifications_settings_show_on_lock_screen_description">Звонки могут не приходить, когда WhiteMAX свёрнут</string>
+    <string name="oneme_notifications_settings_show_on_lock_screen_description">Звонки могут не приходить, когда JustMax свёрнут</string>
     <string name="oneme_notifications_settings_show_on_lock_screen_title">Экран блокировки</string>
     <string name="oneme_notifications_settings_system_default_ringtone_title">Как в системе</string>
     <string name="oneme_notifications_settings_toolbar_title">Уведомления</string>
@@ -1926,7 +1926,7 @@
     <string name="oneme_restrict_login_twofa_subtitle">Для этого перейдите в <b>Настройки</b> → <b>Безопасность</b> → <b>Пароль для входа</b>"
 
 После этого вы сможете войти здесь"</string>
-    <string name="oneme_restrict_login_twofa_title">Установите пароль на устройстве, где вы уже вошли в WhiteMAX</string>
+    <string name="oneme_restrict_login_twofa_title">Установите пароль на устройстве, где вы уже вошли в JustMax</string>
     <string name="oneme_russia_name">Россия</string>
     <string name="oneme_search_view_default_hint">Найти</string>
     <string name="oneme_search_view_search_button_accessibility">Поиск</string>
@@ -1973,7 +1973,7 @@
     <string name="oneme_settings_iar_time_condition">Отключить проверку недавних крашей и ревью в InAppReview</string>
     <string name="oneme_settings_item_language">Язык приложения</string>
     <string name="oneme_settings_link_copied_snackbar_title">Вы скопировали ссылку на профиль</string>
-    <string name="oneme_settings_max_for_business">WhiteMAX для бизнеса</string>
+    <string name="oneme_settings_max_for_business">JustMax для бизнеса</string>
     <string name="oneme_settings_media_action_always">Всегда</string>
     <string name="oneme_settings_media_action_dont_load">Не загружать</string>
     <string name="oneme_settings_media_action_never">Никогда</string>
@@ -2095,7 +2095,7 @@
     <string name="oneme_settings_ringtone_custom_section_wrong_duration">Файл не должен иметь длительность больше 15 мин</string>
     <string name="oneme_settings_ringtone_custom_section_wrong_format">Этот тип файла не поддерживается</string>
     <string name="oneme_settings_ringtone_custom_section_wrong_size">Файл не должен весить больше 50 МБ</string>
-    <string name="oneme_settings_ringtone_default_section">Фирменный WhiteMAX</string>
+    <string name="oneme_settings_ringtone_default_section">Фирменный JustMax</string>
     <string name="oneme_settings_ringtone_low_volume_level">Увеличьте громкость звука, чтобы послушать рингтоны</string>
     <string name="oneme_settings_ringtone_system_permission_description">Чтобы рингтон стал как в системе</string>
     <string name="oneme_settings_ringtone_system_permission_title">Разрешите доступ к файлам</string>
@@ -2169,7 +2169,7 @@
     <string name="oneme_settings_twofa_error_passwords_equals">Пароли не совпадают, попробуйте ещё раз</string>
     <string name="oneme_settings_twofa_forget_password_action">Забыли пароль?</string>
     <string name="oneme_settings_twofa_lost_email_action">Нет доступа к почте?</string>
-    <string name="oneme_settings_twofa_onboarding_description">Дополнительный пароль для каждого нового входа в WhiteMAX. Установите его, чтобы ещё сильнее защитить профиль</string>
+    <string name="oneme_settings_twofa_onboarding_description">Дополнительный пароль для каждого нового входа в JustMax. Установите его, чтобы ещё сильнее защитить профиль</string>
     <string name="oneme_settings_twofa_onboarding_set_password">Установить пароль</string>
     <string name="oneme_settings_twofa_onboarding_success_description">"Теперь для входа в профиль каждый раз нужно вводить пароль и код из СМС.
 Для безопасности завершили все ваши сессии, кроме текущей"</string>
@@ -2305,7 +2305,7 @@
     <string name="oneme_stories_viewer_reply_sent">Отправили сообщение</string>
     <string name="oneme_stories_viewer_reply_show">Посмотреть</string>
     <string name="oneme_stories_viewer_retry_publish">Повторить загрузку</string>
-    <string name="oneme_stories_viewer_unsupported_message">Обновите WhiteMAX, чтобы увидеть эту историю и пользоваться новейшими функциями приложения</string>
+    <string name="oneme_stories_viewer_unsupported_message">Обновите JustMax, чтобы увидеть эту историю и пользоваться новейшими функциями приложения</string>
     <string name="oneme_stories_views_bottom_sheet_no_views_placeholder">Пока нет просмотров</string>
     <string name="oneme_stories_views_bottom_sheet_title">Просмотры</string>
     <string name="oneme_stories_views_reactions_bottom_sheet_title">Реакции и просмотры</string>
@@ -2321,11 +2321,11 @@
     <string name="oneme_too_many_requests_bottomsheet_subtitle">Попробуйте позже</string>
     <string name="oneme_too_many_requests_bottomsheet_title">Превышено количество запросов</string>
     <string name="oneme_unknown_contact_snackbar_add_contact">Вы добавили контакт</string>
-    <string name="oneme_unsupported_attach_message">Обновите WhiteMAX, чтобы увидеть сообщение. Эта версия устарела</string>
+    <string name="oneme_unsupported_attach_message">Обновите JustMax, чтобы увидеть сообщение. Эта версия устарела</string>
     <string name="oneme_user_agreement_link">https://legal.max.ru/ps</string>
     <string name="oneme_user_agreement_recom_link">https://legal.max.ru/recsysrules</string>
     <string name="oneme_video_message">видеосообщение</string>
-    <string name="oneme_vpn_connected_description">Чтобы пользоваться WhiteMAX</string>
+    <string name="oneme_vpn_connected_description">Чтобы пользоваться JustMax</string>
     <string name="oneme_vpn_connected_title">Отключите VPN</string>
     <string name="oneme_wait_please">Пожалуйста, подождите</string>
     <string name="opponent_no_network">Пользователь не в сети</string>
@@ -2349,7 +2349,7 @@
     <string name="pdf_viewer_error_corrupted">Не удалось открыть файл</string>
     <string name="pdf_viewer_error_not_found">Файл не найден</string>
     <string name="pdf_viewer_error_password_protected">Файл защищён паролем</string>
-    <string name="pdf_viewer_open_externally">Открыть вне WhiteMAX</string>
+    <string name="pdf_viewer_open_externally">Открыть вне JustMax</string>
     <string name="pdf_viewer_open_link_cancel">Отмена</string>
     <string name="pdf_viewer_open_link_confirm">Открыть</string>
     <string name="pdf_viewer_open_link_title">Открыть ссылку?</string>
@@ -2362,10 +2362,10 @@
     <string name="pdf_viewer_search_previous_match">Предыдущее совпадение</string>
     <string name="pdf_viewer_selection_search">Искать</string>
     <string name="pdf_viewer_share">Поделиться</string>
-    <string name="permission_detail_dialog_subtitile">Выберите WhiteMAX в настройках и включите два переключателя</string>
+    <string name="permission_detail_dialog_subtitile">Выберите JustMax в настройках и включите два переключателя</string>
     <string name="permission_detail_dialog_title">Разрешите доступ к микрофону и камере в настройках</string>
     <string name="permission_fsi_request">Разрешите доступ к заблокированному экрану</string>
-    <string name="permission_fsi_request_rationale">Без этой настройки вы не увидите входящий звонок, если кто-то позвонит вам в WhiteMAX</string>
+    <string name="permission_fsi_request_rationale">Без этой настройки вы не увидите входящий звонок, если кто-то позвонит вам в JustMax</string>
     <string name="permission_request_ignore_battery_optimizations">"Чтобы это исправить, перейдите
 к настройке и нажмите «Разрешить»"</string>
     <string name="permission_request_ignore_battery_optimizations_huawei">"Чтобы это исправить, перейдите
@@ -2376,10 +2376,10 @@
 блокировать уведомления"</string>
     <string name="permission_request_ignore_battery_optimizations_xiaomi">"Чтобы это исправить, перейдите
 к настройке и выберите «Без ограничений»"</string>
-    <string name="permission_show_on_lock_screen_request">Разрешите показывать звонки, когда WhiteMAX свёрнут</string>
+    <string name="permission_show_on_lock_screen_request">Разрешите показывать звонки, когда JustMax свёрнут</string>
     <string name="permission_show_on_lock_screen_request_rationale">"Выберите «Экран блокировки»,
 затем «Всегда разрешать»"</string>
-    <string name="permission_system_fsi_request">Разрешите показывать звонки WhiteMAX на весь экран</string>
+    <string name="permission_system_fsi_request">Разрешите показывать звонки JustMax на весь экран</string>
     <string name="permission_system_fsi_request_rationale">Нажмите «Разрешить для этого приложения полноэкранные уведомления»</string>
     <string name="permissions_allow_access">Разрешить доступ</string>
     <string name="permissions_audio_calls_request">Вы сможете звонить и записывать аудиосообщения</string>
@@ -2492,9 +2492,9 @@
     <string name="popupmenu_copy">Скопировать</string>
     <string name="portal_blocked_channel">Канал заблокирован</string>
     <string name="portal_blocked_chat">Чат заблокирован</string>
-    <string name="portal_blocked_chat_with_reason">Чат заблокирован за нарушение правил WhiteMAX</string>
+    <string name="portal_blocked_chat_with_reason">Чат заблокирован за нарушение правил JustMax</string>
     <string name="portal_blocked_profile">Профиль заблокирован</string>
-    <string name="portal_blocked_profile_with_reason">Профиль заблокирован за нарушение правил WhiteMAX</string>
+    <string name="portal_blocked_profile_with_reason">Профиль заблокирован за нарушение правил JustMax</string>
     <string name="presence_was_long_ago">Был(-а) давно</string>
     <string name="presence_was_recently">Был(-а) недавно</string>
     <string name="privacy">Безопасность</string>
@@ -2659,7 +2659,7 @@
     <string name="profile_edit_shortlink_contact_title">Ник</string>
     <string name="profile_edit_shortlink_create_link_error_field_is_required">Это поле нужно заполнить</string>
     <string name="profile_edit_shortlink_create_link_error_no_connection_description">Попробуйте снова или зайдите позже</string>
-    <string name="profile_edit_shortlink_create_link_error_service_unavailable_description">Попробуйте перезапустить WhiteMAX</string>
+    <string name="profile_edit_shortlink_create_link_error_service_unavailable_description">Попробуйте перезапустить JustMax</string>
     <string name="profile_edit_shortlink_create_link_error_title_no_connection">Проблемы с подключением</string>
     <string name="profile_edit_shortlink_create_link_error_title_service_unavailable">Нет ответа от сервера</string>
     <string name="profile_edit_shortlink_header_description">Теперь его можно настроить</string>
@@ -2766,8 +2766,8 @@
     <string name="profile_notifications_disable_4_hour">На 4 часа</string>
     <string name="profile_notifications_disable_forever">Навсегда</string>
     <string name="profile_phone_number_action_copy">Скопировать номер</string>
-    <string name="profile_phone_number_action_tt_video_call">Видеозвонок через WhiteMAX</string>
-    <string name="profile_phone_number_action_tt_voice_call">Позвонить через WhiteMAX</string>
+    <string name="profile_phone_number_action_tt_video_call">Видеозвонок через JustMax</string>
+    <string name="profile_phone_number_action_tt_voice_call">Позвонить через JustMax</string>
     <string name="profile_phone_number_action_voice_call">Позвонить по телефону</string>
     <string name="profile_section_item_action_button_all_members">Все участники</string>
     <string name="profile_section_item_action_invite_by_link">Пригласить по ссылке</string>
@@ -2851,7 +2851,7 @@
     <string name="settings_devices_finished_all">Выйти на всех устройствах, кроме этого</string>
     <string name="settings_devices_header_description">"Входите на новых устройствах
 и управляйте сессиями"</string>
-    <string name="settings_devices_header_title">Устройства с WhiteMAX</string>
+    <string name="settings_devices_header_title">Устройства с JustMax</string>
     <string name="settings_devices_login_success">Продолжите на новом устройстве</string>
     <string name="settings_devices_not_login_qr_error">Этот QR-код не для входа</string>
     <string name="settings_devices_qr_scan_btn">Войти по QR-коду</string>
@@ -2876,7 +2876,7 @@
     <string name="share_sticker_set_title">Переслать набор стикеров</string>
     <string name="share_story_single_media_snackbar">Для истории выберите одно фото или видео</string>
     <string name="share_success_link_send">Вы отправили ссылку</string>
-    <string name="share_to_max">Отправить в WhiteMAX</string>
+    <string name="share_to_max">Отправить в JustMax</string>
     <string name="share_toolbar_action_cancel_selection">Отменить выбор</string>
     <string name="share_toolbar_action_select">Выбрать</string>
     <string name="share_toolbar_title">Поделиться сообщением</string>
@@ -2917,7 +2917,7 @@
     <string name="tracer_environment">google</string>
     <string name="tracer_mapping_uuid">d996ee20-fdf8-11f1-9c33-0c152d90928f</string>
     <string name="try_again">Попробуйте ещё раз</string>
-    <string name="tt_app_name">WhiteMAX</string>
+    <string name="tt_app_name">JustMax</string>
     <string name="tt_at">%1$s в %2$s</string>
     <string name="tt_audio">аудиосообщение</string>
     <string name="tt_bot_control_welcome_message">Вы начали общение c ботом</string>
@@ -3044,7 +3044,7 @@
     <string name="tt_scheduled_message_send_failure">Сообщение не отправлено: %s</string>
     <string name="tt_scheduled_message_send_success">Сообщение отправлено: %s</string>
     <string name="tt_scheduled_reminder_title">Напоминание</string>
-    <string name="tt_sms_invite_text">Я пользуюсь мессенджером WhiteMAX. Присоединяйся! %s</string>
+    <string name="tt_sms_invite_text">Я пользуюсь мессенджером JustMax. Присоединяйся! %s</string>
     <string name="tt_sticker">стикер</string>
     <string name="tt_typing">печатает</string>
     <string name="tt_typing_audio">записывает аудио</string>
@@ -3069,7 +3069,7 @@
     <string name="unknown_call_botton_sheet_blocking_title">Пользователь заблокирован</string>
     <string name="unknown_call_botton_sheet_ok_button">Всё в порядке</string>
     <string name="unknown_call_botton_sheet_status_title">Звонил неизвестный контакт</string>
-    <string name="unknown_call_snackbar_blocked_text">Спасибо, что делаете WhiteMAX безопасным</string>
+    <string name="unknown_call_snackbar_blocked_text">Спасибо, что делаете JustMax безопасным</string>
     <string name="unknown_call_snackbar_contact_added_text">%s теперь в контактах</string>
     <string name="unknown_contact_add_to_contact">В контакты</string>
     <string name="unknown_contact_block_contact">Заблокировать</string>

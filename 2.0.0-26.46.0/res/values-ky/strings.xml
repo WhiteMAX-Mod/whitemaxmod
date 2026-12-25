@@ -254,17 +254,17 @@
 жооп берүү"</string>
     <string name="call_incoming_apply_video_call_description">"Видео менен
 жооп берүү"</string>
-    <string name="call_incoming_audio_call">WhiteMAX кириш аудиочалуусу</string>
+    <string name="call_incoming_audio_call">JustMax кириш аудиочалуусу</string>
     <string name="call_incoming_audio_call_for">%s үчүн чалуу</string>
-    <string name="call_incoming_audio_call_from_accessibility">%1$s колдонуучусунан WhiteMAX аудиочалуусу</string>
+    <string name="call_incoming_audio_call_from_accessibility">%1$s колдонуучусунан JustMax аудиочалуусу</string>
     <string name="call_incoming_call_video_disable">Камераны өчүрүү</string>
     <string name="call_incoming_call_video_enable">Камераны жандыруу</string>
     <string name="call_incoming_cancel_call_description">Четке кагуу</string>
     <string name="call_incoming_from_organization">Уюмдан чалуу келди</string>
     <string name="call_incoming_reject_accessibility">Четке кагуу</string>
-    <string name="call_incoming_video_call">WhiteMAX кириш видеочалуусу</string>
+    <string name="call_incoming_video_call">JustMax кириш видеочалуусу</string>
     <string name="call_incoming_video_call_for">%s үчүн видео чалуу</string>
-    <string name="call_incoming_video_call_from_accessibility">%1$s колдонуучусунан WhiteMAX видеочалуусу</string>
+    <string name="call_incoming_video_call_from_accessibility">%1$s колдонуучусунан JustMax видеочалуусу</string>
     <string name="call_incoming_warning_not_contact">Байланыштарда жок</string>
     <string name="call_indicator_expand_accessibility">Активдүү чалууну чоңойтуу</string>
     <string name="call_indicator_unavailable_call">Чалуу ишке ашкан жок</string>
@@ -308,7 +308,7 @@
     <string name="call_main_speaker_share_screen">%s экранын көрсөтүп жатат</string>
     <string name="call_max_connect_failed_subtitle">Мобилдик тармактан чалып көрүңүз. Чалуунун баасы операторуңузга жараша болот</string>
     <string name="call_max_connect_failed_subtitle_ios">Уюлдук тармак аркылуу чалып көрүңүз</string>
-    <string name="call_max_connect_failed_title">WhiteMAX аркылуу байланышуу ишке ашкан жок</string>
+    <string name="call_max_connect_failed_title">JustMax аркылуу байланышуу ишке ашкан жок</string>
     <string name="call_me_in_waiting_room">Сиз күтүү залындасыз</string>
     <string name="call_me_member">Сиз</string>
     <string name="call_members_accessibility">Чалуунун катышуучулары</string>
@@ -329,7 +329,7 @@
     <string name="call_notification_incoming_take_call">Жооп берүү</string>
     <string name="call_notification_incoming_text">Кирүүчү чалуу</string>
     <string name="call_notification_incoming_video_call">Кирүүчү видеочалуу</string>
-    <string name="call_notification_name_temp">WhiteMAX чалуусу</string>
+    <string name="call_notification_name_temp">JustMax чалуусу</string>
     <string name="call_notification_ongoing_text">Учурдагы чалуу</string>
     <string name="call_notification_screening_text">Кирүүчү чалууну иргөө</string>
     <string name="call_opponent_connected_configuring_audio">"Маектеш кошулду.
@@ -824,7 +824,7 @@
     <string name="chats_list_search_clear_recent_dialog_title">Издөө тарыхы тазалансынбы?</string>
     <string name="chats_list_search_clear_recent_title_history">Очистить всю историю</string>
     <string name="chats_list_search_contacts_header">Байланыштар</string>
-    <string name="chats_list_search_global_section_header">Найдено в WhiteMAX</string>
+    <string name="chats_list_search_global_section_header">Найдено в JustMax</string>
     <string name="chats_list_search_hide_from_recent">Скрыть из недавнего</string>
     <string name="chats_list_search_hint">Адамдар, чаттар жана билдирүүлөр</string>
     <string name="chats_list_search_local_section_header">Мои чаты и подписки</string>
@@ -972,8 +972,8 @@
     <string name="fake_boss_show_mutual_chats">Көрсөтүү</string>
     <string name="faq_title">Жардам</string>
     <string name="favorite_chats_limit_exceeded">Тандалмаларга %d ашпаган чат жана каналдарды гана кошууга болот</string>
-    <string name="feedback_subject">WhiteMAX Android кайтарым байланышы</string>
-    <string name="feedback_subject_auth" formatted="false">%s (#%s) колдонуучусунан WhiteMAX Android кайтарым байланышы</string>
+    <string name="feedback_subject">JustMax Android кайтарым байланышы</string>
+    <string name="feedback_subject_auth" formatted="false">%s (#%s) колдонуучусунан JustMax Android кайтарым байланышы</string>
     <string name="feedback_user_info" formatted="false">"колдонуучу: %s (#%s)
 "</string>
     <string name="file_deleted">Жүктөлүп алынган файл табылган жок</string>
@@ -1005,14 +1005,14 @@
     <string name="folder_new">Жаңылар</string>
     <string name="folder_personal">Жеке</string>
     <string name="folder_read_folder">Баарын окуу</string>
-    <string name="force_update_downloading_state_title">Скачиваем новую версию WhiteMAX</string>
+    <string name="force_update_downloading_state_title">Скачиваем новую версию JustMax</string>
     <string name="force_update_initial_state_button">Скачать обновление</string>
     <string name="force_update_installing_state_subtitle">Это может занять некоторое время</string>
     <string name="force_update_installing_state_title">Устанавливаем обновление</string>
     <string name="force_update_ready_to_install_state_button">Установить и перезагрузить</string>
     <string name="force_update_ready_to_install_state_title">Новая версия готова к установке</string>
     <string name="force_update_subtitle">Бул версияда жазууга жана чалууга мүмкүн эмес. MAXты колдонууну улантуу үчүн колдонмону жаңыртыңыз</string>
-    <string name="force_update_title">WhiteMAX версияңыз эскирди</string>
+    <string name="force_update_title">JustMax версияңыз эскирди</string>
     <string name="forward">Багыттоо</string>
     <string name="forward_message_hint">Билдирүү</string>
     <string name="forward_story_post_unavailable">Пост мындан ары жеткиликсиз</string>
@@ -1030,7 +1030,7 @@
     <string name="go_to_forward">Өтүү</string>
     <string name="go_to_message">Билдирүүгө өтүү</string>
     <string name="go_to_settings">Жөндөөлөргө өтүү</string>
-    <string name="incoming_group_description">Входящий групповой звонок WhiteMAX</string>
+    <string name="incoming_group_description">Входящий групповой звонок JustMax</string>
     <string name="incoming_group_for_account">Групповой звонок для %1$s</string>
     <string name="incoming_group_two_names">%1$s и %2$s</string>
     <string name="informer_self_update_finish_subtitle">Эми жаңыртуу гана калды</string>
@@ -1327,13 +1327,13 @@
     <string name="oneme_background_wake_enabled">Сиз фондо иштөөнү жандырдыңыз — бул байланышта болууга жардам берет</string>
     <string name="oneme_background_wake_energy_saving_blocks">Кубатты үнөмдөө фондо иштөөнү бөгөттөйт</string>
     <string name="oneme_background_wake_notification_subtitle">"Билдирүүлөрдү жана чалууларды алып турушуңуз үчүн
-WhiteMAX фондук режимде иштеп жатат"</string>
+JustMax фондук режимде иштеп жатат"</string>
     <string name="oneme_background_wake_notification_title">MAXта кабарламалар жандырылган</string>
     <string name="oneme_background_wake_sheet_button">Өз убагында алуу</string>
-    <string name="oneme_background_wake_sheet_description">Тармак үзгүлтүккө учураганда да, WhiteMAX билдирүүлөр менен чалууларды фондук режимде жеткире алат</string>
+    <string name="oneme_background_wake_sheet_description">Тармак үзгүлтүккө учураганда да, JustMax билдирүүлөр менен чалууларды фондук режимде жеткире алат</string>
     <string name="oneme_background_wake_sheet_title">Кабарламаларды өз убагында алыңыз</string>
     <string name="oneme_background_wake_suggestion">Интернет үзгүлтүккө учураганда да байланышта болуңуз</string>
-    <string name="oneme_background_wake_suggestion_sticky_caption">WhiteMAX аларды фондук режимде жеткирет</string>
+    <string name="oneme_background_wake_suggestion_sticky_caption">JustMax аларды фондук режимде жеткирет</string>
     <string name="oneme_background_wake_suggestion_sticky_title">Тармак үзгүлтүккө учураганда кабарламаларды жандырыңыз</string>
     <string name="oneme_bot_shortlink_action_share_link_text">"Шилтеме аркылуу ботту колдонуңуз: 
 %s"</string>
@@ -1662,7 +1662,7 @@ QR-код менен тастыктаңыз"</string>
     <string name="oneme_notifications_settings_chat_type_pin_reply_button">Жооптор жана бекитилгендер гана</string>
     <string name="oneme_notifications_settings_comments_button">Комментарийлериңизге жооптор жөнүндө кабарлоо</string>
     <string name="oneme_notifications_settings_comments_section_title">Комментарийлер</string>
-    <string name="oneme_notifications_settings_default_ringtone_title">Фирмалык WhiteMAX</string>
+    <string name="oneme_notifications_settings_default_ringtone_title">Фирмалык JustMax</string>
     <string name="oneme_notifications_settings_dialog_enable_notifications_button">Кабарламаларды жандыруу</string>
     <string name="oneme_notifications_settings_dialog_settings_button">Жеке чаттар</string>
     <string name="oneme_notifications_settings_dialog_toolbar_title">Жеке чаттар</string>
@@ -1686,7 +1686,7 @@ QR-код менен тастыктаңыз"</string>
     <string name="oneme_notifications_settings_other_toolbar_title">Башка кабарламалар</string>
     <string name="oneme_notifications_settings_reset_settings_button">Жөндөөлөрдү баштапкы абалга келтирүү</string>
     <string name="oneme_notifications_settings_show_content_button">Мазмунду тутумдук кабарламаларда көрсөтүү</string>
-    <string name="oneme_notifications_settings_show_on_lock_screen_description">WhiteMAX жыйыштырылып турганда чалуулар келбей калышы мүмкүн</string>
+    <string name="oneme_notifications_settings_show_on_lock_screen_description">JustMax жыйыштырылып турганда чалуулар келбей калышы мүмкүн</string>
     <string name="oneme_notifications_settings_show_on_lock_screen_title">Кулпуланган экран</string>
     <string name="oneme_notifications_settings_system_default_ringtone_title">Тутумдагыдай</string>
     <string name="oneme_notifications_settings_toolbar_title">Кабарламалар</string>
@@ -1951,7 +1951,7 @@ QR-код менен тастыктаңыз"</string>
     <string name="oneme_settings_iar_time_condition">InAppReviewдө акыркы кыйроолорду жана сын-пикирлерди текшерүүнү өчүрүү</string>
     <string name="oneme_settings_item_language">Колдонмо тили</string>
     <string name="oneme_settings_link_copied_snackbar_title">Сиз профилдин шилтемесин көчүрүп алдыңыз</string>
-    <string name="oneme_settings_max_for_business">Бизнес үчүн WhiteMAX</string>
+    <string name="oneme_settings_max_for_business">Бизнес үчүн JustMax</string>
     <string name="oneme_settings_media_action_always">Дайыма</string>
     <string name="oneme_settings_media_action_dont_load">Жүктөлбөсүн</string>
     <string name="oneme_settings_media_action_never">Эч качан</string>
@@ -2073,7 +2073,7 @@ QR-код менен тастыктаңыз"</string>
     <string name="oneme_settings_ringtone_custom_section_wrong_duration">Файлдын узактыгы 15 мүнөттөн ашпашы керек</string>
     <string name="oneme_settings_ringtone_custom_section_wrong_format">Файлдын бул түрү колдоого алынбайт</string>
     <string name="oneme_settings_ringtone_custom_section_wrong_size">Файлдын салмагы 50 МБ ашпашы керек</string>
-    <string name="oneme_settings_ringtone_default_section">Фирмалык WhiteMAX</string>
+    <string name="oneme_settings_ringtone_default_section">Фирмалык JustMax</string>
     <string name="oneme_settings_ringtone_low_volume_level">Рингтондорду угуу үчүн үндү катуулатыңыз</string>
     <string name="oneme_settings_ringtone_system_permission_description">Рингтон тутумдагыдай болушу үчүн</string>
     <string name="oneme_settings_ringtone_system_permission_title">Файлдарга кирүүгө уруксат бериңиз</string>
@@ -2334,10 +2334,10 @@ QR-код менен тастыктаңыз"</string>
     <string name="pdf_viewer_search_previous_match">Мурунку дал келүү</string>
     <string name="pdf_viewer_selection_search">Издөө</string>
     <string name="pdf_viewer_share">Бөлүшүү</string>
-    <string name="permission_detail_dialog_subtitile">Жөндөөлөрдөн WhiteMAX колдонмосун тандап, эки которгучту жандырыңыз</string>
+    <string name="permission_detail_dialog_subtitile">Жөндөөлөрдөн JustMax колдонмосун тандап, эки которгучту жандырыңыз</string>
     <string name="permission_detail_dialog_title">Жөндөөлөрдөн микрофонго жана камерага кирүүгө уруксат бериңиз</string>
     <string name="permission_fsi_request">Бөгөттөлгөн экранга кирүүгө уруксат бериңиз</string>
-    <string name="permission_fsi_request_rationale">Бул жөндөөсүз, кимдир бирөө сизге WhiteMAX аркылуу чалганда, кирүүчү чалууну көрө албайсыз</string>
+    <string name="permission_fsi_request_rationale">Бул жөндөөсүз, кимдир бирөө сизге JustMax аркылуу чалганда, кирүүчү чалууну көрө албайсыз</string>
     <string name="permission_request_ignore_battery_optimizations">"Муну оңдоо үчүн жөндөөлөргө өтүп,
 «Уруксат берүү» баскычын басыңыз"</string>
     <string name="permission_request_ignore_battery_optimizations_huawei">"Муну оңдоо үчүн жөндөөлөргө өтүп,
@@ -2348,10 +2348,10 @@ QR-код менен тастыктаңыз"</string>
 кабарламаларды бөгөттөшү мүмкүн"</string>
     <string name="permission_request_ignore_battery_optimizations_xiaomi">"Муну оңдоо үчүн жөндөөлөргө өтүп,
 «Чектөөсүз» дегенди тандаңыз"</string>
-    <string name="permission_show_on_lock_screen_request">WhiteMAX кичирейтилип турганда чалууларды көрсөтүүгө уруксат бериңиз</string>
+    <string name="permission_show_on_lock_screen_request">JustMax кичирейтилип турганда чалууларды көрсөтүүгө уруксат бериңиз</string>
     <string name="permission_show_on_lock_screen_request_rationale">"«Экранды бөгөттөөнү»,
 андан кийин «Ар дайым уруксат берүүнү» тандаңыз"</string>
-    <string name="permission_system_fsi_request">WhiteMAX чалууларын толук экранда көрсөтүүгө уруксат бериңиз</string>
+    <string name="permission_system_fsi_request">JustMax чалууларын толук экранда көрсөтүүгө уруксат бериңиз</string>
     <string name="permission_system_fsi_request_rationale">«Бул колдонмо үчүн толук экрандуу кабарламаларга уруксат берүү» баскычын басыңыз</string>
     <string name="permissions_allow_access">Кирүүгө уруксат берүү</string>
     <string name="permissions_audio_calls_request">Сиз чалууларды аткара аласыз жана үн билдирүүлөрүн жаздыра аласыз</string>
@@ -2734,8 +2734,8 @@ QR-код менен тастыктаңыз"</string>
     <string name="profile_notifications_disable_4_hour">4 саатка</string>
     <string name="profile_notifications_disable_forever">Дайыма</string>
     <string name="profile_phone_number_action_copy">Номерди көчүрүү</string>
-    <string name="profile_phone_number_action_tt_video_call">WhiteMAX аркылуу видеочалуу</string>
-    <string name="profile_phone_number_action_tt_voice_call">WhiteMAX аркылуу чалуу</string>
+    <string name="profile_phone_number_action_tt_video_call">JustMax аркылуу видеочалуу</string>
+    <string name="profile_phone_number_action_tt_voice_call">JustMax аркылуу чалуу</string>
     <string name="profile_phone_number_action_voice_call">Телефон аркылуу чалуу</string>
     <string name="profile_section_item_action_button_all_members">Бардык катышуучулар</string>
     <string name="profile_section_item_action_invite_by_link">Шилтеме аркылуу чакыруу</string>
@@ -2818,7 +2818,7 @@ QR-код аркылуу кирүүгө болот"</string>
     <string name="settings_devices_finished_all">Бул түзмөктөн башкасынын баарынан чыгуу</string>
     <string name="settings_devices_header_description">"Жаңы түзмөктөргө кирип,
 сессияларды башкарыңыз"</string>
-    <string name="settings_devices_header_title">WhiteMAX орнотулган түзмөктөр</string>
+    <string name="settings_devices_header_title">JustMax орнотулган түзмөктөр</string>
     <string name="settings_devices_login_success">Жаңы түзмөктө улантыңыз</string>
     <string name="settings_devices_not_login_qr_error">Бул QR-код кирүү үчүн эмес</string>
     <string name="settings_devices_qr_scan_btn">QR-код аркылуу кирүү</string>
@@ -2881,7 +2881,7 @@ QR-код аркылуу кирүүгө болот"</string>
     <string name="to_save">Сактоо</string>
     <string name="too_many_attempt">Аракеттер өтө көп</string>
     <string name="try_again">Кайра аракет кылып көрүңүз</string>
-    <string name="tt_app_name">WhiteMAX</string>
+    <string name="tt_app_name">JustMax</string>
     <string name="tt_at">%2$s %1$s</string>
     <string name="tt_audio">аудио билдирүү</string>
     <string name="tt_bot_control_welcome_message">Сиз бот менен сүйлөшүп баштадыңыз</string>
@@ -3005,7 +3005,7 @@ QR-код аркылуу кирүүгө болот"</string>
     <string name="tt_scheduled_message_send_failure">Билдирүү жөнөтүлгөн жок: %s</string>
     <string name="tt_scheduled_message_send_success">Билдирүү жөнөтүлдү: %s</string>
     <string name="tt_scheduled_reminder_title">Эскертүү</string>
-    <string name="tt_sms_invite_text">Мен WhiteMAX мессенджерин колдоном. Кошул! %s</string>
+    <string name="tt_sms_invite_text">Мен JustMax мессенджерин колдоном. Кошул! %s</string>
     <string name="tt_sticker">чаптама</string>
     <string name="tt_typing">жазып жатат</string>
     <string name="tt_typing_audio">аудио билдирүү жаздырып жатат</string>
