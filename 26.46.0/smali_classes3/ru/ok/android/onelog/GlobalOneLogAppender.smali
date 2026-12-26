@@ -1,0 +1,40 @@
+.class public Lru/ok/android/onelog/GlobalOneLogAppender;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lru/ok/android/onelog/OneLogAppender;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Lru/ok/android/onelog/OneLogItem;)V
+    .locals 0
+
+    sget-object p0, Lkbe;->e:Lkbe;
+
+    invoke-virtual {p0, p1}, Lkbe;->a(Lru/ok/android/onelog/OneLogItem;)V
+
+    return-void
+.end method
+
+.method public final flush()V
+    .locals 0
+
+    sget-object p0, Lkbe;->e:Lkbe;
+
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-static {}, Lx65;->e()V
+
+    return-void
+.end method
