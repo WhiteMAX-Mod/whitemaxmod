@@ -36,7 +36,8 @@
     invoke-static {v0}, Lone/me/mods/Mods;->shouldDropPing(Ljava/lang/String;)Z
     move-result v0
     if-eqz v0, :wm_off_pass
-    const/4 p2, 0x0
+    const/4 v0, 0x0
+    move/from16 p2, v0
     :wm_off_pass
 
 

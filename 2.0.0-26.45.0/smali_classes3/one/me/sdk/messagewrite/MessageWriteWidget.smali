@@ -3392,8 +3392,8 @@
 .end method
 
 .method public final onViewCreated(Landroid/view/View;)V
-    .locals 21
-    move-object/from16 v20, p1
+    .locals 20
+    invoke-static/range {p1 .. p1}, Lone/me/mods/Mods;->attachVideoCircleTapPickerFromRoot(Landroid/view/View;)V
 
 
     move-object/from16 v2, p0
@@ -4658,6 +4658,5 @@
     invoke-virtual {v0}, Landroid/view/View;->requestFocus()Z
 
     :cond_4
-    invoke-static/range {v20 .. v20}, Lone/me/mods/Mods;->attachVideoCircleTapPickerFromRoot(Landroid/view/View;)V
     return-void
 .end method

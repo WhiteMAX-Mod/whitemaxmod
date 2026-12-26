@@ -28,22 +28,22 @@
 .method constructor <init>(Ljava/lang/Object;Ljava/lang/reflect/Field;IZ)V
     .registers 5
 
-    .line 209
+    .line 386
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 210
+    .line 387
     iput-object p1, p0, Lone/me/mods/ModThemeManager$IntSlot;->owner:Ljava/lang/Object;
 
-    .line 211
+    .line 388
     iput-object p2, p0, Lone/me/mods/ModThemeManager$IntSlot;->field:Ljava/lang/reflect/Field;
 
-    .line 212
+    .line 389
     iput p3, p0, Lone/me/mods/ModThemeManager$IntSlot;->origVal:I
 
-    .line 213
+    .line 390
     iput-boolean p4, p0, Lone/me/mods/ModThemeManager$IntSlot;->isOutgoingPrimary:Z
 
-    .line 214
+    .line 391
     return-void
 .end method
 
@@ -52,7 +52,7 @@
 .method set(I)V
     .registers 4
 
-    .line 218
+    .line 395
     :try_start_0
     iget-object v0, p0, Lone/me/mods/ModThemeManager$IntSlot;->field:Ljava/lang/reflect/Field;
 
@@ -60,7 +60,7 @@
 
     invoke-virtual {v0, v1}, Ljava/lang/reflect/Field;->setAccessible(Z)V
 
-    .line 219
+    .line 396
     iget-object v0, p0, Lone/me/mods/ModThemeManager$IntSlot;->field:Ljava/lang/reflect/Field;
 
     iget-object v1, p0, Lone/me/mods/ModThemeManager$IntSlot;->owner:Ljava/lang/Object;
@@ -71,13 +71,13 @@
 
     goto :goto_f
 
-    .line 220
+    .line 397
     :catchall_e
     move-exception p1
 
     :goto_f
     nop
 
-    .line 221
+    .line 398
     return-void
 .end method

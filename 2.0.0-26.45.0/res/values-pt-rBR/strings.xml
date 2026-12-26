@@ -250,7 +250,7 @@ com áudio"</string>
 com vídeo"</string>
     <string name="call_incoming_audio_call">Chamada de áudio recebida WhiteMAX</string>
     <string name="call_incoming_audio_call_for">Chamada para %s</string>
-    <string name="call_incoming_audio_call_from_accessibility">Chamada de áudio WhiteMAX de %1$s</string>
+    <string name="call_incoming_audio_call_from_accessibility">Chamada de áudio MAX de %1$s</string>
     <string name="call_incoming_call_video_disable">Desativar câmera</string>
     <string name="call_incoming_call_video_enable">Ativar câmera</string>
     <string name="call_incoming_cancel_call_description">Recusar</string>
@@ -258,7 +258,7 @@ com vídeo"</string>
     <string name="call_incoming_reject_accessibility">Recusar</string>
     <string name="call_incoming_video_call">Chamada de vídeo WhiteMAX recebida</string>
     <string name="call_incoming_video_call_for">Videochamada para %s</string>
-    <string name="call_incoming_video_call_from_accessibility">Chamada de vídeo WhiteMAX de %1$s</string>
+    <string name="call_incoming_video_call_from_accessibility">Chamada de vídeo MAX de %1$s</string>
     <string name="call_incoming_warning_not_contact">Não está em contato</string>
     <string name="call_indicator_expand_accessibility">Expandir chamada ativa</string>
     <string name="call_indicator_unavailable_call">Não foi possível completar a chamada</string>
@@ -924,7 +924,7 @@ os arquivos"</string>
     <string name="faq_title">Ajuda</string>
     <string name="favorite_chats_limit_exceeded">Você pode adicionar no máximo %d chats e canais aos favoritos</string>
     <string name="feedback_subject">WhiteMAX Android feedback</string>
-    <string name="feedback_subject_auth" formatted="false">Feedback do WhiteMAX Android de %s (#%s)</string>
+    <string name="feedback_subject_auth" formatted="false">Feedback do MAX Android de %s (#%s)</string>
     <string name="feedback_user_info" formatted="false">"usuário: %s (#%s)
 "</string>
     <string name="file_deleted">Arquivo transferido não encontrado</string>
@@ -1486,7 +1486,7 @@ e siga as instruções que ele der"</string>
     <string name="oneme_login_confirm_callout_title">"Ligue do número %s
 pra confirmar o login"</string>
     <string name="oneme_login_confirm_description_confirm_codes">«Códigos de verificação»</string>
-    <string name="oneme_login_confirm_description_foreign_with_chat_name">Insira os últimos 6 dígitos do número do qual você recebeu uma chamada. Se você não recebeu uma chamada, verifique o SMS e o chat %s no WhiteMAX</string>
+    <string name="oneme_login_confirm_description_foreign_with_chat_name">Insira os últimos 6 dígitos do número do qual você recebeu uma chamada. Se você não recebeu uma chamada, verifique o SMS e o chat %s no MAX</string>
     <string name="oneme_login_confirm_description_russian_no_chat_name">Confira as mensagens SMS recebidas</string>
     <string name="oneme_login_confirm_info_loading_1">Só um instante…</string>
     <string name="oneme_login_confirm_info_loading_2">Mais um instante…</string>

@@ -30,7 +30,7 @@
         }
     .end annotation
 
-    .line 719
+    .line 860
     iput-object p1, p0, Lone/me/mods/Mods$1;->val$gl:Landroid/view/ViewTreeObserver$OnGlobalLayoutListener;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -43,14 +43,14 @@
 .method public onViewAttachedToWindow(Landroid/view/View;)V
     .registers 2
 
-    .line 720
+    .line 861
     return-void
 .end method
 
 .method public onViewDetachedFromWindow(Landroid/view/View;)V
     .registers 4
 
-    .line 723
+    .line 864
     :try_start_0
     invoke-virtual {p1}, Landroid/view/View;->getViewTreeObserver()Landroid/view/ViewTreeObserver;
 
@@ -64,23 +64,23 @@
 
     goto :goto_b
 
-    .line 724
+    .line 865
     :catchall_a
     move-exception v0
 
     :goto_b
     nop
 
-    .line 725
+    .line 866
     const v0, 0x774d0015
 
     const/4 v1, 0x0
 
     invoke-virtual {p1, v0, v1}, Landroid/view/View;->setTag(ILjava/lang/Object;)V
 
-    .line 726
+    .line 867
     invoke-virtual {p1, p0}, Landroid/view/View;->removeOnAttachStateChangeListener(Landroid/view/View$OnAttachStateChangeListener;)V
 
-    .line 727
+    .line 868
     return-void
 .end method

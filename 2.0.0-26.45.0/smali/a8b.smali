@@ -341,6 +341,13 @@
 
 .method public final c(Ljava/util/List;Ljava/util/List;Ljava/lang/Exception;Ljy5;)Ljava/lang/Object;
     .locals 7
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v0
+    if-nez v0, :wm_allow_s
+    sget-object v0, Lw5m;->a:Lw5m;
+    return-object v0
+    :wm_allow_s
+
 
     instance-of v0, p4, Lw7b;
 

@@ -30,7 +30,7 @@
     .line 0
     iget-object v0, p0, Lone/me/mods/Mods$$ExternalSyntheticLambda20;->f$0:Landroid/view/View;
 
-    invoke-static {v0}, Lone/me/mods/Mods;->lambda$watchSpherumFolderTabs$0(Landroid/view/View;)V
+    invoke-static {v0}, Lone/me/mods/Mods;->lambda$refreshAllVisibleListsNow$0(Landroid/view/View;)V
 
     return-void
 .end method

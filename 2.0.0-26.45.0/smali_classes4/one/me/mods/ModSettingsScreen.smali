@@ -24,6 +24,8 @@
 
 .field private static final ID_CHAT_BG:J = 0x3f4L
 
+.field private static final ID_CHAT_SNOW:J = 0x3f6L
+
 .field private static final ID_CHECK_UPDATE:J = 0x3eeL
 
 .field private static final ID_DEBUG_MODE:J = 0x3f1L
@@ -68,9 +70,13 @@
 # instance fields
 .field private final adapter:Lyo8;
 
+.field private concatAdapter:Ldg5;
+
 .field private final headerAdapter:Lzx1;
 
 .field private headerView:Lone/me/mods/ModHeaderView;
+
+.field private modHeaderAdapter:Lone/me/mods/ModSettingsScreen$ModHeaderAdapter;
 
 .field private recyclerView:Landroidx/recyclerview/widget/RecyclerView;
 
@@ -99,10 +105,10 @@
 .method static constructor <clinit>()V
     .registers 1
 
-    .line 83
-    new-instance v0, Lone/me/mods/ModSettingsScreen$$ExternalSyntheticLambda7;
+    .line 91
+    new-instance v0, Lone/me/mods/ModSettingsScreen$$ExternalSyntheticLambda6;
 
-    invoke-direct {v0}, Lone/me/mods/ModSettingsScreen$$ExternalSyntheticLambda7;-><init>()V
+    invoke-direct {v0}, Lone/me/mods/ModSettingsScreen$$ExternalSyntheticLambda6;-><init>()V
 
     invoke-static {v0}, Ljava/util/concurrent/Executors;->newSingleThreadExecutor(Ljava/util/concurrent/ThreadFactory;)Ljava/util/concurrent/ExecutorService;
 
@@ -116,7 +122,7 @@
 .method public constructor <init>()V
     .registers 4
 
-    .line 97
+    .line 107
     const/4 v0, 0x0
 
     move-object v1, v0
@@ -125,7 +131,7 @@
 
     invoke-direct {p0, v0}, Lone/me/settings/core/widget/SectionRecyclerWidget;-><init>(Landroid/os/Bundle;)V
 
-    .line 88
+    .line 96
     new-instance v0, Lyo8;
 
     sget-object v1, Lone/me/mods/ModSettingsScreen;->SHARED_EXEC:Ljava/util/concurrent/ExecutorService;
@@ -136,7 +142,7 @@
 
     iput-object v0, p0, Lone/me/mods/ModSettingsScreen;->adapter:Lyo8;
 
-    .line 90
+    .line 98
     new-instance v0, Lzx1;
 
     sget-object v1, Lone/me/mods/ModSettingsScreen;->SHARED_EXEC:Ljava/util/concurrent/ExecutorService;
@@ -147,17 +153,17 @@
 
     iput-object v0, p0, Lone/me/mods/ModSettingsScreen;->headerAdapter:Lzx1;
 
-    .line 98
+    .line 108
     return-void
 .end method
 
 .method public constructor <init>(Landroid/os/Bundle;)V
     .registers 4
 
-    .line 101
+    .line 111
     invoke-direct {p0, p1}, Lone/me/settings/core/widget/SectionRecyclerWidget;-><init>(Landroid/os/Bundle;)V
 
-    .line 88
+    .line 96
     new-instance p1, Lyo8;
 
     sget-object v0, Lone/me/mods/ModSettingsScreen;->SHARED_EXEC:Ljava/util/concurrent/ExecutorService;
@@ -168,7 +174,7 @@
 
     iput-object p1, p0, Lone/me/mods/ModSettingsScreen;->adapter:Lyo8;
 
-    .line 90
+    .line 98
     new-instance p1, Lzx1;
 
     sget-object v0, Lone/me/mods/ModSettingsScreen;->SHARED_EXEC:Ljava/util/concurrent/ExecutorService;
@@ -179,14 +185,14 @@
 
     iput-object p1, p0, Lone/me/mods/ModSettingsScreen;->headerAdapter:Lzx1;
 
-    .line 102
+    .line 112
     return-void
 .end method
 
 .method static synthetic lambda$b$2(Landroid/app/Activity;)V
     .registers 1
 
-    .line 394
+    .line 412
     invoke-static {p0}, Lone/me/mods/Mods;->activatePanicMode(Landroid/app/Activity;)V
 
     return-void
@@ -195,26 +201,26 @@
 .method static synthetic lambda$static$0(Ljava/lang/Runnable;)Ljava/lang/Thread;
     .registers 3
 
-    .line 84
+    .line 92
     new-instance v0, Ljava/lang/Thread;
 
     const-string v1, "whitemax-ui-diff"
 
     invoke-direct {v0, p0, v1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;Ljava/lang/String;)V
 
-    .line 85
+    .line 93
     const/4 p0, 0x1
 
     invoke-virtual {v0, p0}, Ljava/lang/Thread;->setDaemon(Z)V
 
-    .line 86
+    .line 94
     return-object v0
 .end method
 
 .method private makeHeader(JILjava/lang/String;)Lj7j;
     .registers 6
 
-    .line 250
+    .line 269
     new-instance p3, Lj7j;
 
     new-instance v0, Lone/me/sdk/textsource/TextSource$SimpleText;
@@ -231,7 +237,7 @@
 .method private makeIcon(Landroid/content/Context;Ljava/lang/String;)Ljta;
     .registers 4
 
-    .line 230
+    .line 249
     const-string v0, "drawable"
 
     invoke-static {p1, p2, v0}, Lone/me/mods/Mods;->getResId(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)I
@@ -248,7 +254,7 @@
 .method private makeItem(Landroid/content/Context;JILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Lone/me/settings/core/SettingsItem$EndViewType;)Lz9j;
     .registers 22
 
-    .line 236
+    .line 255
     move-object/from16 v0, p6
 
     new-instance v1, Lz9j;
@@ -261,7 +267,7 @@
 
     sget-object v5, Lone/me/sdk/textsource/TextSource;->b:Lone/me/sdk/textsource/TextSource$SimpleText;
 
-    .line 241
+    .line 260
     if-eqz v0, :cond_15
 
     new-instance v2, Lone/me/sdk/textsource/TextSource$SimpleText;
@@ -276,7 +282,7 @@
     :goto_16
     move-object v7, v2
 
-    .line 242
+    .line 261
     move-object/from16 v0, p7
 
     invoke-direct {p0, p1, v0}, Lone/me/mods/ModSettingsScreen;->makeIcon(Landroid/content/Context;Ljava/lang/String;)Ljta;
@@ -301,17 +307,17 @@
 
     invoke-direct/range {v0 .. v12}, Lz9j;-><init>(JILone/me/sdk/textsource/TextSource;Lone/me/sdk/textsource/TextSource;ILone/me/sdk/textsource/TextSource;Ljta;Lone/me/settings/core/SettingsItem$EndViewType;Lm9j;ILone/me/sdk/textsource/TextSource;)V
 
-    .line 236
+    .line 255
     return-object v0
 .end method
 
 .method private makeSwitch(Landroid/content/Context;JILjava/lang/String;Ljava/lang/String;Ljava/lang/String;ZZ)Lz9j;
     .registers 11
 
-    .line 256
+    .line 275
     invoke-static {p2, p3, p8, p9}, Lone/me/mods/Mods;->registerSwitchState(JZZ)V
 
-    .line 257
+    .line 276
     move v0, p9
 
     new-instance p9, Lone/me/settings/core/SettingsItem$EndViewType$Switch;
@@ -342,13 +348,13 @@
 .method private popSelf()V
     .registers 2
 
-    .line 220
+    .line 239
     :try_start_0
     invoke-virtual {p0}, Lone/me/mods/ModSettingsScreen;->getRouter()Lcom/bluelinelabs/conductor/j;
 
     move-result-object v0
 
-    .line 221
+    .line 240
     if-eqz v0, :cond_e
 
     invoke-virtual {v0, p0}, Lcom/bluelinelabs/conductor/j;->C(Lcom/bluelinelabs/conductor/Controller;)Z
@@ -361,20 +367,20 @@
 
     return-void
 
-    .line 222
+    .line 241
     :catchall_d
     move-exception v0
 
     :cond_e
     nop
 
-    .line 224
+    .line 243
     :try_start_f
     invoke-virtual {p0}, Lone/me/mods/ModSettingsScreen;->getActivity()Landroid/app/Activity;
 
     move-result-object v0
 
-    .line 225
+    .line 244
     if-eqz v0, :cond_1a
 
     invoke-virtual {v0}, Landroid/app/Activity;->onBackPressed()V
@@ -383,7 +389,7 @@
 
     goto :goto_1a
 
-    .line 226
+    .line 245
     :catchall_19
     move-exception v0
 
@@ -391,14 +397,14 @@
     :goto_1a
     nop
 
-    .line 227
+    .line 246
     return-void
 .end method
 
 .method private refreshItems()V
     .registers 16
 
-    .line 262
+    .line 281
     invoke-virtual {p0}, Lone/me/mods/ModSettingsScreen;->getContext()Landroid/content/Context;
 
     move-result-object v0
@@ -419,37 +425,37 @@
     :goto_f
     move-object v2, v0
 
-    .line 263
+    .line 282
     new-instance v0, Ljava/util/ArrayList;
 
     invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
-    .line 265
-    invoke-static {}, Lone/me/mods/Mods;->isNoRead()Z
+    .line 284
+    invoke-static {}, Lone/me/mods/Mods;->isNoReadRaw()Z
 
     move-result v11
 
-    .line 266
-    invoke-static {}, Lone/me/mods/Mods;->isOffline()Z
+    .line 285
+    invoke-static {}, Lone/me/mods/Mods;->isOfflineRaw()Z
 
     move-result v12
 
-    .line 267
-    invoke-static {}, Lone/me/mods/Mods;->isAdBlockEnabled()Z
+    .line 286
+    invoke-static {}, Lone/me/mods/Mods;->isAdBlockEnabledRaw()Z
 
     move-result v13
 
-    .line 268
+    .line 287
     invoke-static {}, Lone/me/mods/Mods;->isDebugEnabled()Z
 
     move-result v10
 
-    .line 269
+    .line 288
     invoke-static {}, Lone/me/mods/Mods;->isAnalyticsBlocked()Z
 
     move-result v14
 
-    .line 272
+    .line 291
     const-string v8, "wm_ic_shield"
 
     sget-object v9, Lone/me/settings/core/SettingsItem$EndViewType$Arrow;->a:Lone/me/settings/core/SettingsItem$EndViewType$Arrow;
@@ -470,7 +476,7 @@
 
     invoke-virtual {v0, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 277
+    .line 296
     const/16 v3, 0xa
 
     const-string v4, "\u041f\u0440\u0438\u0432\u0430\u0442\u043d\u043e\u0441\u0442\u044c \u0438 \u0440\u0435\u043a\u043b\u0430\u043c\u0430"
@@ -483,13 +489,13 @@
 
     invoke-virtual {v0, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 278
+    .line 297
     nop
 
-    .line 279
+    .line 298
     if-eqz v10, :cond_55
 
-    .line 280
+    .line 299
     if-eqz v14, :cond_51
 
     const-string v3, "\u0422\u0435\u043b\u0435\u043c\u0435\u0442\u0440\u0438\u044f \u0438 \u0442\u0440\u0435\u043a\u0435\u0440\u044b \u0437\u0430\u0431\u043b\u043e\u043a\u0438\u0440\u043e\u0432\u0430\u043d\u044b"
@@ -504,7 +510,7 @@
 
     goto :goto_58
 
-    .line 281
+    .line 300
     :cond_55
     const-string v3, "\u0412\u043a\u043b\u044e\u0447\u0435\u043d\u043e \u043f\u043e \u0443\u043c\u043e\u043b\u0447\u0430\u043d\u0438\u044e"
 
@@ -513,7 +519,7 @@
     :goto_58
     nop
 
-    .line 278
+    .line 297
     const-wide/16 v3, 0x3f0
 
     const/16 v5, 0xa
@@ -532,10 +538,10 @@
 
     invoke-virtual {v0, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 283
+    .line 302
     nop
 
-    .line 284
+    .line 303
     if-eqz v11, :cond_70
 
     const-string v1, "\u0412\u043a\u043b\u044e\u0447\u0435\u043d\u043e \u2022 \u0441\u043e\u043e\u0431\u0449\u0435\u043d\u0438\u044f \u043d\u0435 \u043e\u0442\u043c\u0435\u0447\u0430\u044e\u0442\u0441\u044f \u043f\u0440\u043e\u0447\u0438\u0442\u0430\u043d\u043d\u044b\u043c\u0438"
@@ -548,7 +554,7 @@
     :goto_72
     move-object v7, v1
 
-    .line 283
+    .line 302
     const-wide/16 v3, 0x3e9
 
     const/16 v5, 0xa
@@ -569,10 +575,10 @@
 
     invoke-virtual {v0, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 286
+    .line 305
     nop
 
-    .line 287
+    .line 306
     if-eqz v12, :cond_8b
 
     const-string v1, "\u0412\u043a\u043b\u044e\u0447\u0435\u043d\u043e \u2022 \u043e\u043d\u043b\u0430\u0439\u043d \u0438 \u0432\u0441\u0435 \u0441\u0442\u0430\u0442\u0443\u0441\u044b \u0430\u043a\u0442\u0438\u0432\u043d\u043e\u0441\u0442\u0438 \u0441\u043a\u0440\u044b\u0442\u044b"
@@ -585,7 +591,7 @@
     :goto_8d
     move-object v7, v1
 
-    .line 286
+    .line 305
     const-wide/16 v3, 0x3ea
 
     const/16 v5, 0xa
@@ -606,10 +612,10 @@
 
     invoke-virtual {v0, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 289
+    .line 308
     nop
 
-    .line 290
+    .line 309
     if-eqz v13, :cond_a6
 
     const-string v1, "\u0412\u043a\u043b\u044e\u0447\u0435\u043d\u043e \u2022 \u0440\u0435\u043a\u043b\u0430\u043c\u0430 \u0432 \u043a\u0430\u043d\u0430\u043b\u0430\u0445 \u043e\u0442\u043a\u043b\u044e\u0447\u0435\u043d\u0430"
@@ -622,7 +628,7 @@
     :goto_a8
     move-object v7, v1
 
-    .line 289
+    .line 308
     const-wide/16 v3, 0x3f2
 
     const/16 v5, 0xa
@@ -643,15 +649,15 @@
 
     invoke-virtual {v0, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 292
-    invoke-static {}, Lone/me/mods/Mods;->isExactTimeEnabled()Z
+    .line 311
+    invoke-static {}, Lone/me/mods/Mods;->isExactTimeEnabledRaw()Z
 
     move-result v9
 
-    .line 293
+    .line 312
     nop
 
-    .line 294
+    .line 313
     if-eqz v9, :cond_c5
 
     const-string v1, "\u0412\u043a\u043b\u044e\u0447\u0435\u043d\u043e \u2022 \u0432\u0440\u0435\u043c\u044f \u0441\u043e\u043e\u0431\u0449\u0435\u043d\u0438\u0439 \u0441 \u0441\u0435\u043a\u0443\u043d\u0434\u0430\u043c\u0438 (\u0427\u0427:\u041c\u041c:\u0421\u0421)"
@@ -664,16 +670,16 @@
     :goto_c7
     move-object v7, v1
 
-    .line 293
+    .line 312
     const-wide/16 v3, 0x406
 
     const/16 v5, 0xa
 
-    const/4 v10, 0x1
-
     const-string v6, "\u0422\u043e\u0447\u043d\u043e\u0435 \u0432\u0440\u0435\u043c\u044f"
 
     const-string v8, "wm_ic_eye"
+
+    const/4 v10, 0x1
 
     move-object v1, p0
 
@@ -683,7 +689,7 @@
 
     invoke-virtual {v0, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 298
+    .line 317
     const/16 v3, 0x14
 
     const-string v4, "\u041a\u0430\u0441\u0442\u043e\u043c\u043d\u044b\u0435 \u0442\u0435\u043c\u044b \u0438 \u043e\u0444\u043e\u0440\u043c\u043b\u0435\u043d\u0438\u0435"
@@ -696,12 +702,12 @@
 
     invoke-virtual {v0, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 299
+    .line 318
     new-instance v9, Lone/me/settings/core/SettingsItem$EndViewType$Text;
 
     new-instance v3, Lone/me/sdk/textsource/TextSource$SimpleText;
 
-    .line 300
+    .line 319
     invoke-static {v2}, Lone/me/mods/ModThemeManager;->getCurrentBgSummary(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v4
@@ -710,7 +716,7 @@
 
     invoke-direct {v9, v3}, Lone/me/settings/core/SettingsItem$EndViewType$Text;-><init>(Lone/me/sdk/textsource/TextSource;)V
 
-    .line 299
+    .line 318
     const-wide/16 v3, 0x3f4    # 5.0E-321
 
     const/16 v5, 0x14
@@ -727,12 +733,12 @@
 
     invoke-virtual {v0, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 301
+    .line 320
     new-instance v9, Lone/me/settings/core/SettingsItem$EndViewType$Text;
 
     new-instance v1, Lone/me/sdk/textsource/TextSource$SimpleText;
 
-    .line 302
+    .line 321
     invoke-static {}, Lone/me/mods/ModThemeManager;->getCurrentColorsSummary()Ljava/lang/String;
 
     move-result-object v3
@@ -741,7 +747,7 @@
 
     invoke-direct {v9, v1}, Lone/me/settings/core/SettingsItem$EndViewType$Text;-><init>(Lone/me/sdk/textsource/TextSource;)V
 
-    .line 301
+    .line 320
     const-wide/16 v3, 0x3f5
 
     const-string v6, "\u0426\u0432\u0435\u0442\u0430 \u043e\u0444\u043e\u0440\u043c\u043b\u0435\u043d\u0438\u044f"
@@ -758,12 +764,52 @@
 
     invoke-virtual {v0, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 303
+    .line 322
+    invoke-static {}, Lone/me/mods/Mods;->isChatSnowEnabledRaw()Z
+
+    move-result v9
+
+    .line 323
+    nop
+
+    .line 324
+    if-eqz v9, :cond_12d
+
+    const-string v1, "\u0412\u043a\u043b\u044e\u0447\u0435\u043d\u043e \u2022 \u043f\u0430\u0434\u0430\u044e\u0449\u0438\u0439 \u0441\u043d\u0435\u0433 \u043f\u043e\u0432\u0435\u0440\u0445 \u0444\u043e\u043d\u0430 \u0447\u0430\u0442\u043e\u0432"
+
+    goto :goto_12f
+
+    :cond_12d
+    const-string v1, "\u0412\u044b\u043a\u043b\u044e\u0447\u0435\u043d\u043e \u2022 \u043f\u0430\u0434\u0430\u044e\u0449\u0438\u0439 \u0441\u043d\u0435\u0433 \u043d\u0430 \u0444\u043e\u043d\u0435 \u0447\u0430\u0442\u043e\u0432"
+
+    :goto_12f
+    move-object v7, v1
+
+    .line 323
+    const-wide/16 v3, 0x3f6
+
+    const/16 v5, 0x14
+
+    const/4 v10, 0x1
+
+    const-string v6, "\u0421\u043d\u0435\u0436\u0438\u043d\u043a\u0438 \u0432 \u0447\u0430\u0442\u0430\u0445"
+
+    const-string v8, "wm_ic_wallpaper"
+
+    move-object v1, p0
+
+    invoke-direct/range {v1 .. v10}, Lone/me/mods/ModSettingsScreen;->makeSwitch(Landroid/content/Context;JILjava/lang/String;Ljava/lang/String;Ljava/lang/String;ZZ)Lz9j;
+
+    move-result-object v3
+
+    invoke-virtual {v0, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 326
     new-instance v9, Lone/me/settings/core/SettingsItem$EndViewType$Text;
 
     new-instance v1, Lone/me/sdk/textsource/TextSource$SimpleText;
 
-    .line 304
+    .line 327
     invoke-static {v2}, Lone/me/mods/IconManager;->getCurrentLabel(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v3
@@ -772,7 +818,7 @@
 
     invoke-direct {v9, v1}, Lone/me/settings/core/SettingsItem$EndViewType$Text;-><init>(Lone/me/sdk/textsource/TextSource;)V
 
-    .line 303
+    .line 326
     const-wide/16 v3, 0x3eb
 
     const/4 v7, 0x0
@@ -789,7 +835,7 @@
 
     invoke-virtual {v0, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 307
+    .line 330
     const/16 v3, 0x19
 
     const-string v4, "\u0427\u0438\u0441\u0442\u043a\u0430 \u0438\u043d\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 (\u041d\u0430\u0441\u0442\u0440\u043e\u0439\u043a\u0438)"
@@ -802,15 +848,15 @@
 
     invoke-virtual {v0, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 308
+    .line 331
     nop
 
-    .line 309
+    .line 332
     invoke-static {}, Lone/me/mods/Mods;->isHideSpherum()Z
 
     move-result v9
 
-    .line 308
+    .line 331
     const-wide/16 v3, 0x3fd
 
     const/16 v5, 0x19
@@ -825,15 +871,15 @@
 
     invoke-virtual {v0, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 310
+    .line 333
     nop
 
-    .line 311
+    .line 334
     invoke-static {}, Lone/me/mods/Mods;->isHideInvite()Z
 
     move-result v9
 
-    .line 310
+    .line 333
     const-wide/16 v3, 0x3fe
 
     const-string v6, "\u0421\u043a\u0440\u044b\u0442\u044c \u00ab\u041f\u0440\u0438\u0433\u043b\u0430\u0441\u0438\u0442\u044c \u0434\u0440\u0443\u0437\u0435\u0439\u00bb"
@@ -846,15 +892,15 @@
 
     invoke-virtual {v0, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 312
+    .line 335
     nop
 
-    .line 313
+    .line 336
     invoke-static {}, Lone/me/mods/Mods;->isHideBusiness()Z
 
     move-result v9
 
-    .line 312
+    .line 335
     const-wide/16 v3, 0x3ff
 
     const-string v6, "\u0421\u043a\u0440\u044b\u0442\u044c \u00abWhiteMAX \u0434\u043b\u044f \u0431\u0438\u0437\u043d\u0435\u0441\u0430\u00bb"
@@ -867,15 +913,15 @@
 
     invoke-virtual {v0, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 314
+    .line 337
     nop
 
-    .line 315
+    .line 338
     invoke-static {}, Lone/me/mods/Mods;->isHideDigitalId()Z
 
     move-result v9
 
-    .line 314
+    .line 337
     const-wide/16 v3, 0x400
 
     const-string v6, "\u0421\u043a\u0440\u044b\u0442\u044c \u00ab\u0426\u0438\u0444\u0440\u043e\u0432\u043e\u0439 ID\u00bb"
@@ -888,15 +934,15 @@
 
     invoke-virtual {v0, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 316
+    .line 339
     nop
 
-    .line 317
+    .line 340
     invoke-static {}, Lone/me/mods/Mods;->isHideAddProfile()Z
 
     move-result v9
 
-    .line 316
+    .line 339
     const-wide/16 v3, 0x401
 
     const-string v6, "\u0421\u043a\u0440\u044b\u0442\u044c \u00ab\u0414\u043e\u0431\u0430\u0432\u0438\u0442\u044c \u043f\u0440\u043e\u0444\u0438\u043b\u044c\u00bb"
@@ -909,15 +955,15 @@
 
     invoke-virtual {v0, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 318
+    .line 341
     nop
 
-    .line 319
+    .line 342
     invoke-static {}, Lone/me/mods/Mods;->isHideStories()Z
 
     move-result v9
 
-    .line 318
+    .line 341
     const-wide/16 v3, 0x402
 
     const-string v6, "\u0421\u043a\u0440\u044b\u0442\u044c \u00ab\u041c\u043e\u0438 \u0438\u0441\u0442\u043e\u0440\u0438\u0438\u00bb"
@@ -930,15 +976,15 @@
 
     invoke-virtual {v0, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 320
+    .line 343
     nop
 
-    .line 321
+    .line 344
     invoke-static {}, Lone/me/mods/Mods;->isHideSupport()Z
 
     move-result v9
 
-    .line 320
+    .line 343
     const-wide/16 v3, 0x403
 
     const-string v6, "\u0421\u043a\u0440\u044b\u0442\u044c \u00ab\u041f\u043e\u043c\u043e\u0449\u044c\u00bb"
@@ -951,7 +997,7 @@
 
     invoke-virtual {v0, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 324
+    .line 347
     const/16 v3, 0x1e
 
     const-string v4, "\u0418\u043d\u0441\u0442\u0440\u0443\u043c\u0435\u043d\u0442\u044b"
@@ -964,7 +1010,7 @@
 
     invoke-virtual {v0, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 325
+    .line 348
     const-string v8, "wm_ic_dev"
 
     sget-object v9, Lone/me/settings/core/SettingsItem$EndViewType$Arrow;->a:Lone/me/settings/core/SettingsItem$EndViewType$Arrow;
@@ -983,7 +1029,7 @@
 
     invoke-virtual {v0, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 329
+    .line 352
     const/16 v3, 0x28
 
     const-string v4, "\u041e\u0431\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u044f"
@@ -996,15 +1042,15 @@
 
     invoke-virtual {v0, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 330
+    .line 353
     nop
 
-    .line 331
+    .line 354
     invoke-static {}, Lone/me/mods/Mods;->isAutoUpdateEnabled()Z
 
     move-result v9
 
-    .line 330
+    .line 353
     const-wide/16 v3, 0x3ed
 
     const/16 v5, 0x28
@@ -1021,7 +1067,7 @@
 
     invoke-virtual {v0, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 332
+    .line 355
     new-instance v9, Lone/me/settings/core/SettingsItem$EndViewType$Text;
 
     new-instance v1, Lone/me/sdk/textsource/TextSource$SimpleText;
@@ -1048,7 +1094,7 @@
 
     invoke-virtual {v0, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 334
+    .line 357
     const-string v8, "wm_ic_download"
 
     sget-object v9, Lone/me/settings/core/SettingsItem$EndViewType$Arrow;->a:Lone/me/settings/core/SettingsItem$EndViewType$Arrow;
@@ -1065,7 +1111,7 @@
 
     invoke-virtual {v0, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 338
+    .line 361
     const/16 v3, 0x32
 
     const-string v4, "\u041e\u0442\u043b\u0430\u0434\u043a\u0430"
@@ -1078,23 +1124,23 @@
 
     invoke-virtual {v0, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 339
+    .line 362
     nop
 
-    .line 340
-    if-eqz v14, :cond_24f
+    .line 363
+    if-eqz v14, :cond_26d
 
     const-string v3, "\u0412\u043a\u043b\u044e\u0447\u0435\u043d\u043e \u2022 \u0440\u0430\u0441\u0448\u0438\u0440\u0435\u043d\u043d\u044b\u0435 \u043e\u0442\u043b\u0430\u0434\u043e\u0447\u043d\u044b\u0435 \u043f\u0430\u0440\u0430\u043c\u0435\u0442\u0440\u044b"
 
-    goto :goto_251
+    goto :goto_26f
 
-    :cond_24f
+    :cond_26d
     const-string v3, "\u0412\u044b\u043a\u043b\u044e\u0447\u0435\u043d\u043e \u2022 \u0440\u0430\u0441\u0448\u0438\u0440\u0435\u043d\u043d\u044b\u0435 \u043e\u0442\u043b\u0430\u0434\u043e\u0447\u043d\u044b\u0435 \u043f\u0430\u0440\u0430\u043c\u0435\u0442\u0440\u044b"
 
-    :goto_251
+    :goto_26f
     move-object v7, v3
 
-    .line 339
+    .line 362
     const-wide/16 v3, 0x3f1
 
     const/16 v5, 0x32
@@ -1113,25 +1159,25 @@
 
     invoke-virtual {v0, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 342
+    .line 365
     nop
 
-    .line 343
-    if-eqz v9, :cond_269
+    .line 366
+    if-eqz v9, :cond_287
 
     const-string v1, "\u0414\u0438\u0430\u0433\u043d\u043e\u0441\u0442\u0438\u043a\u0430, \u0436\u0443\u0440\u043d\u0430\u043b, self-check, \u0442\u0435\u0441\u0442 \u0441\u043e\u0431\u044b\u0442\u0438\u0439 \u0438 Panic"
 
-    goto :goto_26b
+    goto :goto_289
 
-    :cond_269
+    :cond_287
     const-string v1, "\u0414\u043e\u0441\u0442\u0443\u043f\u043d\u043e \u0442\u043e\u043b\u044c\u043a\u043e \u043f\u0440\u0438 \u0432\u043a\u043b\u044e\u0447\u0451\u043d\u043d\u043e\u043c Debug-\u0440\u0435\u0436\u0438\u043c\u0435"
 
-    :goto_26b
+    :goto_289
     move-object v7, v1
 
     sget-object v9, Lone/me/settings/core/SettingsItem$EndViewType$Arrow;->a:Lone/me/settings/core/SettingsItem$EndViewType$Arrow;
 
-    .line 342
+    .line 365
     const-wide/16 v3, 0x41b
 
     const/16 v5, 0x32
@@ -1148,7 +1194,7 @@
 
     invoke-virtual {v0, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 347
+    .line 370
     const/16 v3, 0x3c
 
     const-string v4, "\u0421\u0431\u0440\u043e\u0441"
@@ -1161,7 +1207,7 @@
 
     invoke-virtual {v0, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 348
+    .line 371
     const-string v8, "wm_ic_clean"
 
     sget-object v9, Lone/me/settings/core/SettingsItem$EndViewType$Arrow;->a:Lone/me/settings/core/SettingsItem$EndViewType$Arrow;
@@ -1180,17 +1226,17 @@
 
     invoke-virtual {v0, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 352
+    .line 375
     iget-object v2, v1, Lone/me/mods/ModSettingsScreen;->adapter:Lyo8;
 
     invoke-virtual {v2, v0}, Lyo8;->I(Ljava/util/List;)V
 
-    .line 353
+    .line 376
     iget-object v0, v1, Lone/me/mods/ModSettingsScreen;->recyclerView:Landroidx/recyclerview/widget/RecyclerView;
 
-    if-eqz v0, :cond_2b1
+    if-eqz v0, :cond_2cf
 
-    .line 354
+    .line 377
     iget-object v0, v1, Lone/me/mods/ModSettingsScreen;->recyclerView:Landroidx/recyclerview/widget/RecyclerView;
 
     new-instance v2, Lone/me/mods/ModSettingsScreen$$ExternalSyntheticLambda0;
@@ -1199,15 +1245,15 @@
 
     invoke-virtual {v0, v2}, Landroidx/recyclerview/widget/RecyclerView;->post(Ljava/lang/Runnable;)Z
 
-    .line 358
-    :cond_2b1
+    .line 381
+    :cond_2cf
     return-void
 .end method
 
 .method private syncTheme()V
     .registers 4
 
-    .line 195
+    .line 179
     invoke-virtual {p0}, Lone/me/mods/ModSettingsScreen;->getContext()Landroid/content/Context;
 
     move-result-object v0
@@ -1225,7 +1271,7 @@
 
     move-result-object v0
 
-    .line 196
+    .line 180
     :goto_f
     iget-object v1, p0, Lone/me/mods/ModSettingsScreen;->toolbarView:Landroid/view/View;
 
@@ -1243,7 +1289,7 @@
 
     move-result v0
 
-    .line 197
+    .line 181
     iget-object v1, p0, Lone/me/mods/ModSettingsScreen;->rootLayout:Landroid/widget/LinearLayout;
 
     if-eqz v1, :cond_2e
@@ -1262,7 +1308,7 @@
     :goto_2b
     invoke-virtual {v1, v2}, Landroid/widget/LinearLayout;->setBackgroundColor(I)V
 
-    .line 198
+    .line 182
     :cond_2e
     iget-object v1, p0, Lone/me/mods/ModSettingsScreen;->headerView:Lone/me/mods/ModHeaderView;
 
@@ -1272,8 +1318,18 @@
 
     invoke-virtual {v1, v0}, Lone/me/mods/ModHeaderView;->applyTheme(Z)V
 
-    .line 199
+    .line 183
     :cond_37
+    iget-object v0, p0, Lone/me/mods/ModSettingsScreen;->recyclerView:Landroidx/recyclerview/widget/RecyclerView;
+
+    if-eqz v0, :cond_40
+
+    iget-object v0, p0, Lone/me/mods/ModSettingsScreen;->recyclerView:Landroidx/recyclerview/widget/RecyclerView;
+
+    invoke-static {v0}, Lone/me/mods/Mods;->restyleModViewsInTree(Landroid/view/View;)V
+
+    .line 184
+    :cond_40
     return-void
 .end method
 
@@ -1282,7 +1338,7 @@
 .method public A1()Lzx1;
     .registers 2
 
-    .line 111
+    .line 121
     iget-object v0, p0, Lone/me/mods/ModSettingsScreen;->headerAdapter:Lzx1;
 
     return-object v0
@@ -1291,7 +1347,7 @@
 .method public C1()Lyo8;
     .registers 2
 
-    .line 116
+    .line 126
     iget-object v0, p0, Lone/me/mods/ModSettingsScreen;->adapter:Lyo8;
 
     return-object v0
@@ -1300,16 +1356,16 @@
 .method public G0(J)Z
     .registers 3
 
-    .line 362
+    .line 385
     const/4 p1, 0x0
 
     return p1
 .end method
 
 .method public b(J)V
-    .registers 16
+    .registers 10
 
-    .line 367
+    .line 390
     invoke-virtual {p0}, Lone/me/mods/ModSettingsScreen;->getContext()Landroid/content/Context;
 
     move-result-object v0
@@ -1327,29 +1383,29 @@
 
     move-result-object v0
 
-    .line 368
+    .line 391
     :goto_f
     invoke-virtual {p0}, Lone/me/mods/ModSettingsScreen;->getActivity()Landroid/app/Activity;
 
     move-result-object v1
 
-    .line 369
+    .line 392
     const-wide/16 v2, 0x3f4    # 5.0E-321
 
     cmp-long v2, p1, v2
 
     if-nez v2, :cond_23
 
-    .line 370
+    .line 393
     new-instance p1, Lone/me/mods/ModSettingsScreen$$ExternalSyntheticLambda1;
 
     invoke-direct {p1, p0}, Lone/me/mods/ModSettingsScreen$$ExternalSyntheticLambda1;-><init>(Lone/me/mods/ModSettingsScreen;)V
 
     invoke-static {v1, p1}, Lone/me/mods/ModThemeManager;->showBackgroundDialog(Landroid/app/Activity;Ljava/lang/Runnable;)V
 
-    goto/16 :goto_1f5
+    goto/16 :goto_1f3
 
-    .line 371
+    .line 394
     :cond_23
     const-wide/16 v2, 0x3f5
 
@@ -1357,16 +1413,16 @@
 
     if-nez v2, :cond_33
 
-    .line 372
+    .line 395
     new-instance p1, Lone/me/mods/ModSettingsScreen$$ExternalSyntheticLambda2;
 
     invoke-direct {p1, p0}, Lone/me/mods/ModSettingsScreen$$ExternalSyntheticLambda2;-><init>(Lone/me/mods/ModSettingsScreen;)V
 
     invoke-static {v1, p1}, Lone/me/mods/ModThemeManager;->showColorsDialog(Landroid/app/Activity;Ljava/lang/Runnable;)V
 
-    goto/16 :goto_1f5
+    goto/16 :goto_1f3
 
-    .line 376
+    .line 399
     :cond_33
     const-wide/16 v2, 0x3eb
 
@@ -1374,16 +1430,16 @@
 
     if-nez v2, :cond_43
 
-    .line 377
+    .line 400
     new-instance p1, Lone/me/mods/ModSettingsScreen$$ExternalSyntheticLambda3;
 
     invoke-direct {p1, p0}, Lone/me/mods/ModSettingsScreen$$ExternalSyntheticLambda3;-><init>(Lone/me/mods/ModSettingsScreen;)V
 
     invoke-static {v1, p1}, Lone/me/mods/IconManager;->showPickerDialog(Landroid/app/Activity;Ljava/lang/Runnable;)V
 
-    goto/16 :goto_1f5
+    goto/16 :goto_1f3
 
-    .line 381
+    .line 404
     :cond_43
     const-wide/16 v2, 0x407
 
@@ -1391,24 +1447,22 @@
 
     const/4 v3, 0x1
 
-    if-nez v2, :cond_a6
+    if-nez v2, :cond_9d
 
-    .line 382
-    if-eqz v1, :cond_1f5
-
-    invoke-virtual {v1}, Landroid/app/Activity;->isFinishing()Z
+    .line 405
+    invoke-static {v1}, Lone/me/mods/Mods;->isActivityAlive(Landroid/app/Activity;)Z
 
     move-result p1
 
-    if-nez p1, :cond_1f5
+    if-eqz p1, :cond_1f3
 
-    .line 383
+    .line 406
     nop
 
-    .line 384
+    .line 407
     nop
 
-    .line 385
+    .line 408
     move v2, v3
 
     new-instance v3, Landroid/text/SpannableString;
@@ -1435,12 +1489,12 @@
 
     invoke-direct {v3, p1}, Landroid/text/SpannableString;-><init>(Ljava/lang/CharSequence;)V
 
-    .line 386
+    .line 409
     invoke-virtual {p2}, Ljava/lang/String;->length()I
 
     move-result p1
 
-    .line 387
+    .line 410
     new-instance p2, Landroid/text/style/ForegroundColorSpan;
 
     const v0, -0x10bbbc
@@ -1455,7 +1509,7 @@
 
     invoke-virtual {v3, p2, p1, v0, v4}, Landroid/text/SpannableString;->setSpan(Ljava/lang/Object;III)V
 
-    .line 388
+    .line 411
     new-instance p2, Landroid/text/style/StyleSpan;
 
     invoke-direct {p2, v2}, Landroid/text/style/StyleSpan;-><init>(I)V
@@ -1466,139 +1520,113 @@
 
     invoke-virtual {v3, p2, p1, v0, v4}, Landroid/text/SpannableString;->setSpan(Ljava/lang/Object;III)V
 
-    .line 389
-    new-instance v6, Lone/me/mods/ModSettingsScreen$$ExternalSyntheticLambda4;
+    .line 412
+    new-instance v5, Lone/me/mods/ModSettingsScreen$$ExternalSyntheticLambda4;
 
-    invoke-direct {v6, v1}, Lone/me/mods/ModSettingsScreen$$ExternalSyntheticLambda4;-><init>(Landroid/app/Activity;)V
+    invoke-direct {v5, v1}, Lone/me/mods/ModSettingsScreen$$ExternalSyntheticLambda4;-><init>(Landroid/app/Activity;)V
 
-    const/4 v11, 0x0
-
-    const/4 v12, 0x1
+    const/4 v6, 0x1
 
     const-string v2, "\u0410\u043a\u0442\u0438\u0432\u0438\u0440\u043e\u0432\u0430\u0442\u044c \u0442\u0440\u0435\u0432\u043e\u0436\u043d\u044b\u0439 \u0440\u0435\u0436\u0438\u043c?"
 
-    const/4 v4, 0x0
+    const-string v4, "\u0410\u043a\u0442\u0438\u0432\u0438\u0440\u043e\u0432\u0430\u0442\u044c \u043d\u0430 10 \u043c\u0438\u043d\u0443\u0442"
 
-    const-string v5, "\u0410\u043a\u0442\u0438\u0432\u0438\u0440\u043e\u0432\u0430\u0442\u044c \u043d\u0430 10 \u043c\u0438\u043d\u0443\u0442"
+    invoke-static/range {v1 .. v6}, Lone/me/mods/Mods;->showConfirm(Landroid/app/Activity;Ljava/lang/String;Ljava/lang/CharSequence;Ljava/lang/String;Ljava/lang/Runnable;Z)Landroid/app/Dialog;
 
-    const/4 v7, 0x1
+    .line 413
+    goto/16 :goto_1f3
 
-    const/4 v8, 0x0
-
-    const/4 v9, 0x0
-
-    const-string v10, "\u041e\u0442\u043c\u0435\u043d\u0430"
-
-    invoke-static/range {v1 .. v12}, Lone/me/mods/Mods;->showNativeDialog(Landroid/app/Activity;Ljava/lang/String;Ljava/lang/CharSequence;Landroid/view/View;Ljava/lang/String;Ljava/lang/Runnable;ZLjava/lang/String;Ljava/lang/Runnable;Ljava/lang/String;Ljava/lang/Runnable;Z)Landroid/app/Dialog;
-
-    .line 399
-    goto/16 :goto_1f5
-
-    .line 400
-    :cond_a6
+    .line 414
+    :cond_9d
     move v2, v3
 
     const-wide/16 v3, 0x44b
 
     cmp-long v3, p1, v3
 
-    if-nez v3, :cond_cd
+    if-nez v3, :cond_bb
 
-    .line 401
-    if-eqz v1, :cond_1f5
-
-    invoke-virtual {v1}, Landroid/app/Activity;->isFinishing()Z
+    .line 415
+    invoke-static {v1}, Lone/me/mods/Mods;->isActivityAlive(Landroid/app/Activity;)Z
 
     move-result p1
 
-    if-nez p1, :cond_1f5
+    if-eqz p1, :cond_1f3
 
-    .line 402
-    new-instance v6, Lone/me/mods/ModSettingsScreen$$ExternalSyntheticLambda5;
+    .line 416
+    new-instance v5, Lone/me/mods/ModSettingsScreen$$ExternalSyntheticLambda5;
 
-    invoke-direct {v6, p0, v0, v1}, Lone/me/mods/ModSettingsScreen$$ExternalSyntheticLambda5;-><init>(Lone/me/mods/ModSettingsScreen;Landroid/content/Context;Landroid/app/Activity;)V
+    invoke-direct {v5, p0, v0, v1}, Lone/me/mods/ModSettingsScreen$$ExternalSyntheticLambda5;-><init>(Lone/me/mods/ModSettingsScreen;Landroid/content/Context;Landroid/app/Activity;)V
 
-    const/4 v11, 0x0
-
-    const/4 v12, 0x1
+    const/4 v6, 0x1
 
     const-string v2, "\u0421\u0431\u0440\u043e\u0441\u0438\u0442\u044c \u043d\u0430\u0441\u0442\u0440\u043e\u0439\u043a\u0438 WhiteMAX?"
 
     const-string v3, "\u0412\u0441\u0435 \u043f\u0430\u0440\u0430\u043c\u0435\u0442\u0440\u044b \u043c\u043e\u0434\u0430, \u0442\u0435\u043c\u0430, \u0444\u043e\u043d \u0447\u0430\u0442\u043e\u0432 \u0438 \u0432\u044b\u0431\u0440\u0430\u043d\u043d\u0430\u044f \u0438\u043a\u043e\u043d\u043a\u0430 \u0431\u0443\u0434\u0443\u0442 \u0432\u043e\u0437\u0432\u0440\u0430\u0449\u0435\u043d\u044b \u043a \u0437\u043d\u0430\u0447\u0435\u043d\u0438\u044f\u043c \u043f\u043e \u0443\u043c\u043e\u043b\u0447\u0430\u043d\u0438\u044e."
 
-    const/4 v4, 0x0
+    const-string v4, "\u0421\u0431\u0440\u043e\u0441\u0438\u0442\u044c"
 
-    const-string v5, "\u0421\u0431\u0440\u043e\u0441\u0438\u0442\u044c"
+    invoke-static/range {v1 .. v6}, Lone/me/mods/Mods;->showConfirm(Landroid/app/Activity;Ljava/lang/String;Ljava/lang/CharSequence;Ljava/lang/String;Ljava/lang/Runnable;Z)Landroid/app/Dialog;
 
-    const/4 v7, 0x1
+    goto/16 :goto_1f3
 
-    const/4 v8, 0x0
-
-    const/4 v9, 0x0
-
-    const-string v10, "\u041e\u0442\u043c\u0435\u043d\u0430"
-
-    invoke-static/range {v1 .. v12}, Lone/me/mods/Mods;->showNativeDialog(Landroid/app/Activity;Ljava/lang/String;Ljava/lang/CharSequence;Landroid/view/View;Ljava/lang/String;Ljava/lang/Runnable;ZLjava/lang/String;Ljava/lang/Runnable;Ljava/lang/String;Ljava/lang/Runnable;Z)Landroid/app/Dialog;
-
-    goto/16 :goto_1f5
-
-    .line 418
-    :cond_cd
+    .line 426
+    :cond_bb
     const-wide/16 v3, 0x3ec
 
     cmp-long v3, p1, v3
 
-    if-nez v3, :cond_d8
+    if-nez v3, :cond_c6
 
-    .line 419
+    .line 427
     invoke-static {v0}, Lone/me/mods/Mods;->openDevMenu(Landroid/content/Context;)V
 
-    goto/16 :goto_1f5
+    goto/16 :goto_1f3
 
-    .line 420
-    :cond_d8
+    .line 428
+    :cond_c6
     const-wide/16 v3, 0x3ee
 
     cmp-long v3, p1, v3
 
     const/4 v4, 0x0
 
-    if-nez v3, :cond_e4
+    if-nez v3, :cond_d2
 
-    .line 421
+    .line 429
     invoke-static {v0, v1, v4}, Lone/me/mods/ModUpdater;->checkForUpdates(Landroid/content/Context;Landroid/app/Activity;Z)V
 
-    goto/16 :goto_1f5
+    goto/16 :goto_1f3
 
-    .line 422
-    :cond_e4
+    .line 430
+    :cond_d2
     const-wide/16 v5, 0x3ef
 
     cmp-long v3, p1, v5
 
-    if-nez v3, :cond_ef
+    if-nez v3, :cond_dd
 
-    .line 423
+    .line 431
     invoke-static {v0, v1}, Lone/me/mods/ModUpdater;->forceUpdate(Landroid/content/Context;Landroid/app/Activity;)V
 
-    goto/16 :goto_1f5
+    goto/16 :goto_1f3
 
-    .line 424
-    :cond_ef
+    .line 432
+    :cond_dd
     const-wide/16 v5, 0x41b
 
     cmp-long v3, p1, v5
 
-    if-nez v3, :cond_10b
+    if-nez v3, :cond_f9
 
-    .line 425
+    .line 433
     invoke-static {}, Lone/me/mods/Mods;->isDebugEnabled()Z
 
     move-result p1
 
-    if-nez p1, :cond_106
+    if-nez p1, :cond_f4
 
-    .line 426
+    .line 434
     const-string p1, "\u0414\u043b\u044f \u043e\u0442\u043a\u0440\u044b\u0442\u0438\u044f \u0438\u043d\u0441\u0442\u0440\u0443\u043c\u0435\u043d\u0442\u043e\u0432 \u043e\u0442\u043b\u0430\u0434\u043a\u0438 \u0432\u043a\u043b\u044e\u0447\u0438\u0442\u0435 Debug-\u0440\u0435\u0436\u0438\u043c"
 
     invoke-static {v0, p1, v4}, Landroid/widget/Toast;->makeText(Landroid/content/Context;Ljava/lang/CharSequence;I)Landroid/widget/Toast;
@@ -1607,29 +1635,29 @@
 
     invoke-virtual {p1}, Landroid/widget/Toast;->show()V
 
-    goto/16 :goto_1f5
+    goto/16 :goto_1f3
 
-    .line 428
-    :cond_106
+    .line 436
+    :cond_f4
     invoke-static {v1, p0}, Lone/me/mods/ModDebugTools;->showDebugToolsHub(Landroid/app/Activity;Ljava/lang/Object;)V
 
-    goto/16 :goto_1f5
+    goto/16 :goto_1f3
 
-    .line 430
-    :cond_10b
+    .line 438
+    :cond_f9
     const-wide/16 v5, 0x3f0
 
     cmp-long v1, p1, v5
 
-    if-nez v1, :cond_122
+    if-nez v1, :cond_110
 
     invoke-static {}, Lone/me/mods/Mods;->isDebugEnabled()Z
 
     move-result v3
 
-    if-nez v3, :cond_122
+    if-nez v3, :cond_110
 
-    .line 431
+    .line 439
     const-string p1, "\u0414\u043b\u044f \u0443\u043f\u0440\u0430\u0432\u043b\u0435\u043d\u0438\u044f \u0431\u043b\u043e\u043a\u0438\u0440\u043e\u0432\u043a\u043e\u0439 \u0432\u043a\u043b\u044e\u0447\u0438\u0442\u0435 Debug-\u0440\u0435\u0436\u0438\u043c"
 
     invoke-static {v0, p1, v4}, Landroid/widget/Toast;->makeText(Landroid/content/Context;Ljava/lang/CharSequence;I)Landroid/widget/Toast;
@@ -1638,17 +1666,17 @@
 
     invoke-virtual {p1}, Landroid/widget/Toast;->show()V
 
-    goto/16 :goto_1f5
+    goto/16 :goto_1f3
 
-    .line 434
-    :cond_122
+    .line 442
+    :cond_110
     const-wide/16 v3, 0x3e9
 
     cmp-long v0, p1, v3
 
-    if-nez v0, :cond_132
+    if-nez v0, :cond_120
 
-    invoke-static {}, Lone/me/mods/Mods;->isNoRead()Z
+    invoke-static {}, Lone/me/mods/Mods;->isNoReadRaw()Z
 
     move-result v0
 
@@ -1656,17 +1684,17 @@
 
     invoke-virtual {p0, p1, p2, v0}, Lone/me/mods/ModSettingsScreen;->h(JZ)V
 
-    goto/16 :goto_1f5
+    goto/16 :goto_1f3
 
-    .line 435
-    :cond_132
+    .line 443
+    :cond_120
     const-wide/16 v3, 0x3ea
 
     cmp-long v0, p1, v3
 
-    if-nez v0, :cond_142
+    if-nez v0, :cond_130
 
-    invoke-static {}, Lone/me/mods/Mods;->isOffline()Z
+    invoke-static {}, Lone/me/mods/Mods;->isOfflineRaw()Z
 
     move-result v0
 
@@ -1674,17 +1702,17 @@
 
     invoke-virtual {p0, p1, p2, v0}, Lone/me/mods/ModSettingsScreen;->h(JZ)V
 
-    goto/16 :goto_1f5
+    goto/16 :goto_1f3
 
-    .line 436
-    :cond_142
+    .line 444
+    :cond_130
     const-wide/16 v3, 0x3f2
 
     cmp-long v0, p1, v3
 
-    if-nez v0, :cond_152
+    if-nez v0, :cond_140
 
-    invoke-static {}, Lone/me/mods/Mods;->isAdBlockEnabled()Z
+    invoke-static {}, Lone/me/mods/Mods;->isAdBlockEnabledRaw()Z
 
     move-result v0
 
@@ -1692,17 +1720,17 @@
 
     invoke-virtual {p0, p1, p2, v0}, Lone/me/mods/ModSettingsScreen;->h(JZ)V
 
-    goto/16 :goto_1f5
+    goto/16 :goto_1f3
 
-    .line 437
-    :cond_152
+    .line 445
+    :cond_140
     const-wide/16 v3, 0x406
 
     cmp-long v0, p1, v3
 
-    if-nez v0, :cond_162
+    if-nez v0, :cond_150
 
-    invoke-static {}, Lone/me/mods/Mods;->isExactTimeEnabled()Z
+    invoke-static {}, Lone/me/mods/Mods;->isExactTimeEnabledRaw()Z
 
     move-result v0
 
@@ -1710,15 +1738,33 @@
 
     invoke-virtual {p0, p1, p2, v0}, Lone/me/mods/ModSettingsScreen;->h(JZ)V
 
-    goto/16 :goto_1f5
+    goto/16 :goto_1f3
 
-    .line 438
-    :cond_162
+    .line 446
+    :cond_150
+    const-wide/16 v3, 0x3f6
+
+    cmp-long v0, p1, v3
+
+    if-nez v0, :cond_160
+
+    invoke-static {}, Lone/me/mods/Mods;->isChatSnowEnabledRaw()Z
+
+    move-result v0
+
+    xor-int/2addr v0, v2
+
+    invoke-virtual {p0, p1, p2, v0}, Lone/me/mods/ModSettingsScreen;->h(JZ)V
+
+    goto/16 :goto_1f3
+
+    .line 447
+    :cond_160
     const-wide/16 v3, 0x3ed
 
     cmp-long v0, p1, v3
 
-    if-nez v0, :cond_172
+    if-nez v0, :cond_170
 
     invoke-static {}, Lone/me/mods/Mods;->isAutoUpdateEnabled()Z
 
@@ -1728,15 +1774,15 @@
 
     invoke-virtual {p0, p1, p2, v0}, Lone/me/mods/ModSettingsScreen;->h(JZ)V
 
-    goto/16 :goto_1f5
+    goto/16 :goto_1f3
 
-    .line 439
-    :cond_172
+    .line 448
+    :cond_170
     const-wide/16 v3, 0x3f1
 
     cmp-long v0, p1, v3
 
-    if-nez v0, :cond_182
+    if-nez v0, :cond_180
 
     invoke-static {}, Lone/me/mods/Mods;->isDebugEnabled()Z
 
@@ -1746,11 +1792,11 @@
 
     invoke-virtual {p0, p1, p2, v0}, Lone/me/mods/ModSettingsScreen;->h(JZ)V
 
-    goto/16 :goto_1f5
+    goto/16 :goto_1f3
 
-    .line 440
-    :cond_182
-    if-nez v1, :cond_18d
+    .line 449
+    :cond_180
+    if-nez v1, :cond_18b
 
     invoke-static {}, Lone/me/mods/Mods;->isAnalyticsBlocked()Z
 
@@ -1760,15 +1806,15 @@
 
     invoke-virtual {p0, p1, p2, v0}, Lone/me/mods/ModSettingsScreen;->h(JZ)V
 
-    goto :goto_1f5
+    goto :goto_1f3
 
-    .line 441
-    :cond_18d
+    .line 450
+    :cond_18b
     const-wide/16 v0, 0x3fd
 
     cmp-long v0, p1, v0
 
-    if-nez v0, :cond_19c
+    if-nez v0, :cond_19a
 
     invoke-static {}, Lone/me/mods/Mods;->isHideSpherum()Z
 
@@ -1778,15 +1824,15 @@
 
     invoke-virtual {p0, p1, p2, v0}, Lone/me/mods/ModSettingsScreen;->h(JZ)V
 
-    goto :goto_1f5
+    goto :goto_1f3
 
-    .line 442
-    :cond_19c
+    .line 451
+    :cond_19a
     const-wide/16 v0, 0x3fe
 
     cmp-long v0, p1, v0
 
-    if-nez v0, :cond_1ab
+    if-nez v0, :cond_1a9
 
     invoke-static {}, Lone/me/mods/Mods;->isHideInvite()Z
 
@@ -1796,15 +1842,15 @@
 
     invoke-virtual {p0, p1, p2, v0}, Lone/me/mods/ModSettingsScreen;->h(JZ)V
 
-    goto :goto_1f5
+    goto :goto_1f3
 
-    .line 443
-    :cond_1ab
+    .line 452
+    :cond_1a9
     const-wide/16 v0, 0x3ff
 
     cmp-long v0, p1, v0
 
-    if-nez v0, :cond_1ba
+    if-nez v0, :cond_1b8
 
     invoke-static {}, Lone/me/mods/Mods;->isHideBusiness()Z
 
@@ -1814,15 +1860,15 @@
 
     invoke-virtual {p0, p1, p2, v0}, Lone/me/mods/ModSettingsScreen;->h(JZ)V
 
-    goto :goto_1f5
+    goto :goto_1f3
 
-    .line 444
-    :cond_1ba
+    .line 453
+    :cond_1b8
     const-wide/16 v0, 0x400
 
     cmp-long v0, p1, v0
 
-    if-nez v0, :cond_1c9
+    if-nez v0, :cond_1c7
 
     invoke-static {}, Lone/me/mods/Mods;->isHideDigitalId()Z
 
@@ -1832,15 +1878,15 @@
 
     invoke-virtual {p0, p1, p2, v0}, Lone/me/mods/ModSettingsScreen;->h(JZ)V
 
-    goto :goto_1f5
+    goto :goto_1f3
 
-    .line 445
-    :cond_1c9
+    .line 454
+    :cond_1c7
     const-wide/16 v0, 0x401
 
     cmp-long v0, p1, v0
 
-    if-nez v0, :cond_1d8
+    if-nez v0, :cond_1d6
 
     invoke-static {}, Lone/me/mods/Mods;->isHideAddProfile()Z
 
@@ -1850,15 +1896,15 @@
 
     invoke-virtual {p0, p1, p2, v0}, Lone/me/mods/ModSettingsScreen;->h(JZ)V
 
-    goto :goto_1f5
+    goto :goto_1f3
 
-    .line 446
-    :cond_1d8
+    .line 455
+    :cond_1d6
     const-wide/16 v0, 0x402
 
     cmp-long v0, p1, v0
 
-    if-nez v0, :cond_1e7
+    if-nez v0, :cond_1e5
 
     invoke-static {}, Lone/me/mods/Mods;->isHideStories()Z
 
@@ -1868,15 +1914,15 @@
 
     invoke-virtual {p0, p1, p2, v0}, Lone/me/mods/ModSettingsScreen;->h(JZ)V
 
-    goto :goto_1f5
+    goto :goto_1f3
 
-    .line 447
-    :cond_1e7
+    .line 456
+    :cond_1e5
     const-wide/16 v0, 0x403
 
     cmp-long v0, p1, v0
 
-    if-nez v0, :cond_1f5
+    if-nez v0, :cond_1f3
 
     invoke-static {}, Lone/me/mods/Mods;->isHideSupport()Z
 
@@ -1886,16 +1932,16 @@
 
     invoke-virtual {p0, p1, p2, v0}, Lone/me/mods/ModSettingsScreen;->h(JZ)V
 
-    .line 449
-    :cond_1f5
-    :goto_1f5
+    .line 458
+    :cond_1f3
+    :goto_1f3
     return-void
 .end method
 
 .method public getInsetsConfig()Lmba;
     .registers 2
 
-    .line 106
+    .line 116
     sget-object v0, Lmba;->f:Lmba;
 
     return-object v0
@@ -1904,7 +1950,7 @@
 .method public h(JZ)V
     .registers 7
 
-    .line 453
+    .line 462
     invoke-virtual {p0}, Lone/me/mods/ModSettingsScreen;->getContext()Landroid/content/Context;
 
     move-result-object v0
@@ -1922,7 +1968,7 @@
 
     move-result-object v0
 
-    .line 454
+    .line 463
     :goto_f
     const-wide/16 v1, 0x3e9
 
@@ -1930,12 +1976,12 @@
 
     if-nez v1, :cond_1a
 
-    .line 455
+    .line 464
     invoke-static {v0, p3}, Lone/me/mods/Mods;->setNoRead(Landroid/content/Context;Z)V
 
-    goto/16 :goto_b0
+    goto/16 :goto_bb
 
-    .line 456
+    .line 465
     :cond_1a
     const-wide/16 v1, 0x3ea
 
@@ -1943,12 +1989,12 @@
 
     if-nez v1, :cond_25
 
-    .line 457
+    .line 466
     invoke-static {v0, p3}, Lone/me/mods/Mods;->setOffline(Landroid/content/Context;Z)V
 
-    goto/16 :goto_b0
+    goto/16 :goto_bb
 
-    .line 458
+    .line 467
     :cond_25
     const-wide/16 v1, 0x3f2
 
@@ -1956,12 +2002,12 @@
 
     if-nez v1, :cond_30
 
-    .line 459
+    .line 468
     invoke-static {v0, p3}, Lone/me/mods/Mods;->setAdBlockEnabled(Landroid/content/Context;Z)V
 
-    goto/16 :goto_b0
+    goto/16 :goto_bb
 
-    .line 460
+    .line 469
     :cond_30
     const-wide/16 v1, 0x406
 
@@ -1969,40 +2015,53 @@
 
     if-nez v1, :cond_3b
 
-    .line 461
+    .line 470
     invoke-static {v0, p3}, Lone/me/mods/Mods;->setExactTimeEnabled(Landroid/content/Context;Z)V
 
-    goto/16 :goto_b0
+    goto/16 :goto_bb
 
-    .line 462
+    .line 471
     :cond_3b
-    const-wide/16 v1, 0x3ed
+    const-wide/16 v1, 0x3f6
 
     cmp-long v1, p1, v1
 
     if-nez v1, :cond_46
 
-    .line 463
+    .line 472
+    invoke-static {v0, p3}, Lone/me/mods/Mods;->setChatSnowEnabled(Landroid/content/Context;Z)V
+
+    goto/16 :goto_bb
+
+    .line 473
+    :cond_46
+    const-wide/16 v1, 0x3ed
+
+    cmp-long v1, p1, v1
+
+    if-nez v1, :cond_51
+
+    .line 474
     invoke-static {v0, p3}, Lone/me/mods/Mods;->setAutoUpdateEnabled(Landroid/content/Context;Z)V
 
-    goto/16 :goto_b0
+    goto/16 :goto_bb
 
-    .line 464
-    :cond_46
+    .line 475
+    :cond_51
     const-wide/16 v1, 0x3f0
 
     cmp-long v1, p1, v1
 
-    if-nez v1, :cond_61
+    if-nez v1, :cond_6c
 
-    .line 465
+    .line 476
     invoke-static {}, Lone/me/mods/Mods;->isDebugEnabled()Z
 
     move-result p1
 
-    if-nez p1, :cond_5d
+    if-nez p1, :cond_68
 
-    .line 466
+    .line 477
     const-string p1, "\u041d\u0435\u0432\u043e\u0437\u043c\u043e\u0436\u043d\u043e \u0432\u044b\u043a\u043b\u044e\u0447\u0438\u0442\u044c \u0431\u0435\u0437 Debug-\u0440\u0435\u0436\u0438\u043c\u0430"
 
     const/4 p2, 0x0
@@ -2013,142 +2072,142 @@
 
     invoke-virtual {p1}, Landroid/widget/Toast;->show()V
 
-    goto :goto_b0
+    goto :goto_bb
 
-    .line 468
-    :cond_5d
+    .line 479
+    :cond_68
     invoke-static {v0, p3}, Lone/me/mods/Mods;->setAnalyticsBlocked(Landroid/content/Context;Z)V
 
-    goto :goto_b0
+    goto :goto_bb
 
-    .line 470
-    :cond_61
+    .line 481
+    :cond_6c
     const-wide/16 v1, 0x3f1
 
     cmp-long v1, p1, v1
 
-    if-nez v1, :cond_6b
+    if-nez v1, :cond_76
 
-    .line 471
+    .line 482
     invoke-static {v0, p3}, Lone/me/mods/Mods;->setDebugEnabled(Landroid/content/Context;Z)V
 
-    goto :goto_b0
+    goto :goto_bb
 
-    .line 472
-    :cond_6b
+    .line 483
+    :cond_76
     const-wide/16 v1, 0x3fd
 
     cmp-long v1, p1, v1
 
-    if-nez v1, :cond_75
+    if-nez v1, :cond_80
 
-    .line 473
+    .line 484
     invoke-static {v0, p3}, Lone/me/mods/Mods;->setHideSpherum(Landroid/content/Context;Z)V
 
-    goto :goto_b0
+    goto :goto_bb
 
-    .line 474
-    :cond_75
+    .line 485
+    :cond_80
     const-wide/16 v1, 0x3fe
 
     cmp-long v1, p1, v1
 
-    if-nez v1, :cond_7f
+    if-nez v1, :cond_8a
 
-    .line 475
+    .line 486
     invoke-static {v0, p3}, Lone/me/mods/Mods;->setHideInvite(Landroid/content/Context;Z)V
 
-    goto :goto_b0
+    goto :goto_bb
 
-    .line 476
-    :cond_7f
+    .line 487
+    :cond_8a
     const-wide/16 v1, 0x3ff
 
     cmp-long v1, p1, v1
 
-    if-nez v1, :cond_89
+    if-nez v1, :cond_94
 
-    .line 477
+    .line 488
     invoke-static {v0, p3}, Lone/me/mods/Mods;->setHideBusiness(Landroid/content/Context;Z)V
 
-    goto :goto_b0
+    goto :goto_bb
 
-    .line 478
-    :cond_89
+    .line 489
+    :cond_94
     const-wide/16 v1, 0x400
 
     cmp-long v1, p1, v1
 
-    if-nez v1, :cond_93
+    if-nez v1, :cond_9e
 
-    .line 479
+    .line 490
     invoke-static {v0, p3}, Lone/me/mods/Mods;->setHideDigitalId(Landroid/content/Context;Z)V
 
-    goto :goto_b0
+    goto :goto_bb
 
-    .line 480
-    :cond_93
+    .line 491
+    :cond_9e
     const-wide/16 v1, 0x401
 
     cmp-long v1, p1, v1
 
-    if-nez v1, :cond_9d
+    if-nez v1, :cond_a8
 
-    .line 481
+    .line 492
     invoke-static {v0, p3}, Lone/me/mods/Mods;->setHideAddProfile(Landroid/content/Context;Z)V
 
-    goto :goto_b0
+    goto :goto_bb
 
-    .line 482
-    :cond_9d
+    .line 493
+    :cond_a8
     const-wide/16 v1, 0x402
 
     cmp-long v1, p1, v1
 
-    if-nez v1, :cond_a7
+    if-nez v1, :cond_b2
 
-    .line 483
+    .line 494
     invoke-static {v0, p3}, Lone/me/mods/Mods;->setHideStories(Landroid/content/Context;Z)V
 
-    goto :goto_b0
+    goto :goto_bb
 
-    .line 484
-    :cond_a7
+    .line 495
+    :cond_b2
     const-wide/16 v1, 0x403
 
     cmp-long p1, p1, v1
 
-    if-nez p1, :cond_b0
+    if-nez p1, :cond_bb
 
-    .line 485
+    .line 496
     invoke-static {v0, p3}, Lone/me/mods/Mods;->setHideSupport(Landroid/content/Context;Z)V
 
-    .line 487
-    :cond_b0
-    :goto_b0
+    .line 498
+    :cond_bb
+    :goto_bb
     invoke-direct {p0}, Lone/me/mods/ModSettingsScreen;->refreshItems()V
 
-    .line 488
+    .line 499
     return-void
 .end method
 
 .method synthetic lambda$b$0$one-me-mods-ModSettingsScreen()V
     .registers 1
 
-    .line 373
+    .line 396
     invoke-direct {p0}, Lone/me/mods/ModSettingsScreen;->syncTheme()V
 
-    .line 374
+    .line 397
     invoke-direct {p0}, Lone/me/mods/ModSettingsScreen;->refreshItems()V
 
-    .line 375
+    .line 398
     return-void
 .end method
 
 .method synthetic lambda$b$1$one-me-mods-ModSettingsScreen()V
     .registers 2
 
-    .line 378
+    .line 401
     iget-object v0, p0, Lone/me/mods/ModSettingsScreen;->headerView:Lone/me/mods/ModHeaderView;
 
     if-eqz v0, :cond_9
@@ -2157,140 +2216,31 @@
 
     invoke-virtual {v0}, Lone/me/mods/ModHeaderView;->refreshIcon()V
 
-    .line 379
+    .line 402
     :cond_9
     invoke-direct {p0}, Lone/me/mods/ModSettingsScreen;->refreshItems()V
 
-    .line 380
+    .line 403
     return-void
 .end method
 
 .method synthetic lambda$b$3$one-me-mods-ModSettingsScreen(Landroid/content/Context;Landroid/app/Activity;)V
     .registers 3
 
-    .line 408
+    .line 421
     invoke-static {p1, p2}, Lone/me/mods/Mods;->resetAllSettings(Landroid/content/Context;Landroid/app/Activity;)V
 
-    .line 409
-    invoke-direct {p0}, Lone/me/mods/ModSettingsScreen;->syncTheme()V
+    .line 422
+    invoke-virtual {p0}, Lone/me/mods/ModSettingsScreen;->refreshAfterExternalChange()V
 
-    .line 410
-    iget-object p1, p0, Lone/me/mods/ModSettingsScreen;->headerView:Lone/me/mods/ModHeaderView;
-
-    if-eqz p1, :cond_f
-
-    iget-object p1, p0, Lone/me/mods/ModSettingsScreen;->headerView:Lone/me/mods/ModHeaderView;
-
-    invoke-virtual {p1}, Lone/me/mods/ModHeaderView;->refreshIcon()V
-
-    .line 411
-    :cond_f
-    invoke-direct {p0}, Lone/me/mods/ModSettingsScreen;->refreshItems()V
-
-    .line 412
+    .line 423
     return-void
-.end method
-
-.method synthetic lambda$onCreateView$0$one-me-mods-ModSettingsScreen(IIIIIIIILandroid/view/View;Landroid/view/WindowInsets;)Landroid/view/WindowInsets;
-    .registers 16
-
-    .line 170
-    nop
-
-    .line 171
-    sget p9, Landroid/os/Build$VERSION;->SDK_INT:I
-
-    const/16 v0, 0x1e
-
-    if-lt p9, v0, :cond_1e
-
-    .line 172
-    nop
-
-    .line 173
-    invoke-static {}, Landroid/view/WindowInsets$Type;->systemBars()I
-
-    move-result p9
-
-    invoke-static {}, Landroid/view/WindowInsets$Type;->displayCutout()I
-
-    move-result v0
-
-    or-int/2addr p9, v0
-
-    .line 172
-    invoke-virtual {p10, p9}, Landroid/view/WindowInsets;->getInsets(I)Landroid/graphics/Insets;
-
-    move-result-object p9
-
-    .line 175
-    iget v0, p9, Landroid/graphics/Insets;->top:I
-
-    .line 176
-    iget v1, p9, Landroid/graphics/Insets;->bottom:I
-
-    .line 177
-    iget v2, p9, Landroid/graphics/Insets;->left:I
-
-    .line 178
-    iget p9, p9, Landroid/graphics/Insets;->right:I
-
-    .line 179
-    goto :goto_2e
-
-    .line 180
-    :cond_1e
-    invoke-virtual {p10}, Landroid/view/WindowInsets;->getSystemWindowInsetTop()I
-
-    move-result v0
-
-    .line 181
-    invoke-virtual {p10}, Landroid/view/WindowInsets;->getSystemWindowInsetBottom()I
-
-    move-result v1
-
-    .line 182
-    invoke-virtual {p10}, Landroid/view/WindowInsets;->getSystemWindowInsetLeft()I
-
-    move-result v2
-
-    .line 183
-    invoke-virtual {p10}, Landroid/view/WindowInsets;->getSystemWindowInsetRight()I
-
-    move-result p9
-
-    .line 185
-    :goto_2e
-    iget-object v3, p0, Lone/me/mods/ModSettingsScreen;->rootLayout:Landroid/widget/LinearLayout;
-
-    const/4 v4, 0x0
-
-    invoke-virtual {v3, v2, v4, p9, v4}, Landroid/widget/LinearLayout;->setPadding(IIII)V
-
-    .line 186
-    iget-object p9, p0, Lone/me/mods/ModSettingsScreen;->toolbarView:Landroid/view/View;
-
-    invoke-static {p2, v0}, Ljava/lang/Math;->max(II)I
-
-    move-result p2
-
-    invoke-virtual {p9, p1, p2, p3, p4}, Landroid/view/View;->setPadding(IIII)V
-
-    .line 187
-    iget-object p1, p0, Lone/me/mods/ModSettingsScreen;->recyclerView:Landroidx/recyclerview/widget/RecyclerView;
-
-    add-int/2addr v1, p8
-
-    invoke-virtual {p1, p5, p6, p7, v1}, Landroidx/recyclerview/widget/RecyclerView;->setPadding(IIII)V
-
-    .line 188
-    return-object p10
 .end method
 
 .method synthetic lambda$refreshItems$0$one-me-mods-ModSettingsScreen()V
     .registers 2
 
-    .line 355
+    .line 378
     iget-object v0, p0, Lone/me/mods/ModSettingsScreen;->recyclerView:Landroidx/recyclerview/widget/RecyclerView;
 
     if-eqz v0, :cond_9
@@ -2299,7 +2249,7 @@
 
     invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView;->requestLayout()V
 
-    .line 356
+    .line 379
     :cond_9
     return-void
 .end method
@@ -2307,316 +2257,384 @@
 .method public onAttach(Landroid/view/View;)V
     .registers 2
 
-    .line 211
+    .line 208
     invoke-super {p0, p1}, Lone/me/settings/core/widget/SectionRecyclerWidget;->onAttach(Landroid/view/View;)V
 
-    .line 212
-    iget-object p1, p0, Lone/me/mods/ModSettingsScreen;->rootLayout:Landroid/widget/LinearLayout;
+    .line 209
+    invoke-static {}, Lone/me/mods/Mods;->isPanicActive()Z
 
-    if-eqz p1, :cond_c
+    move-result p1
 
-    iget-object p1, p0, Lone/me/mods/ModSettingsScreen;->rootLayout:Landroid/widget/LinearLayout;
+    if-eqz p1, :cond_d
 
-    invoke-virtual {p1}, Landroid/widget/LinearLayout;->requestApplyInsets()V
+    .line 210
+    invoke-direct {p0}, Lone/me/mods/ModSettingsScreen;->popSelf()V
+
+    .line 211
+    return-void
 
     .line 213
-    :cond_c
+    :cond_d
     invoke-direct {p0}, Lone/me/mods/ModSettingsScreen;->syncTheme()V
 
     .line 214
     iget-object p1, p0, Lone/me/mods/ModSettingsScreen;->headerView:Lone/me/mods/ModHeaderView;
 
-    if-eqz p1, :cond_18
+    if-eqz p1, :cond_1e
 
+    .line 215
     iget-object p1, p0, Lone/me/mods/ModSettingsScreen;->headerView:Lone/me/mods/ModHeaderView;
 
     invoke-virtual {p1}, Lone/me/mods/ModHeaderView;->refreshIcon()V
 
-    .line 215
-    :cond_18
+    .line 216
+    iget-object p1, p0, Lone/me/mods/ModSettingsScreen;->headerView:Lone/me/mods/ModHeaderView;
+
+    invoke-virtual {p1}, Lone/me/mods/ModHeaderView;->refreshChangelogVisibility()V
+
+    .line 218
+    :cond_1e
     invoke-direct {p0}, Lone/me/mods/ModSettingsScreen;->refreshItems()V
 
-    .line 216
+    .line 219
     return-void
 .end method
 
 .method public onCreateView(Landroid/view/ViewGroup;Landroid/os/Bundle;)Landroid/view/View;
-    .registers 19
+    .registers 9
 
-    .line 121
-    move-object/from16 v1, p0
+    .line 131
+    invoke-virtual {p1}, Landroid/view/ViewGroup;->getContext()Landroid/content/Context;
 
-    invoke-virtual/range {p1 .. p1}, Landroid/view/ViewGroup;->getContext()Landroid/content/Context;
-
-    move-result-object v0
-
-    .line 122
-    invoke-static {v0}, Lone/me/mods/Mods;->setAppContext(Landroid/content/Context;)V
-
-    .line 123
-    invoke-virtual {v0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v2
-
-    invoke-virtual {v2}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
-
-    move-result-object v2
-
-    iget v2, v2, Landroid/util/DisplayMetrics;->density:F
-
-    .line 125
-    new-instance v3, Landroid/widget/LinearLayout;
-
-    invoke-direct {v3, v0}, Landroid/widget/LinearLayout;-><init>(Landroid/content/Context;)V
-
-    iput-object v3, v1, Lone/me/mods/ModSettingsScreen;->rootLayout:Landroid/widget/LinearLayout;
-
-    .line 126
-    iget-object v3, v1, Lone/me/mods/ModSettingsScreen;->rootLayout:Landroid/widget/LinearLayout;
-
-    const/4 v4, 0x1
-
-    invoke-virtual {v3, v4}, Landroid/widget/LinearLayout;->setOrientation(I)V
-
-    .line 127
-    iget-object v3, v1, Lone/me/mods/ModSettingsScreen;->rootLayout:Landroid/widget/LinearLayout;
-
-    new-instance v5, Landroid/view/ViewGroup$LayoutParams;
-
-    const/4 v6, -0x1
-
-    invoke-direct {v5, v6, v6}, Landroid/view/ViewGroup$LayoutParams;-><init>(II)V
-
-    invoke-virtual {v3, v5}, Landroid/widget/LinearLayout;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
+    move-result-object p1
 
     .line 132
-    new-instance v3, Lume;
-
-    invoke-direct {v3, v0}, Lume;-><init>(Landroid/content/Context;)V
+    invoke-static {p1}, Lone/me/mods/Mods;->setAppContext(Landroid/content/Context;)V
 
     .line 133
-    sget-object v5, Lkme;->b:Lkme;
+    invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
-    invoke-virtual {v3, v5}, Lume;->y(Lkme;)V
+    move-result-object p2
 
-    .line 134
-    const-string v5, "\u041d\u0430\u0441\u0442\u0440\u043e\u0439\u043a\u0438 WhiteMAX"
+    invoke-virtual {p2}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
 
-    invoke-virtual {v3, v5}, Lume;->G(Ljava/lang/CharSequence;)V
+    move-result-object p2
+
+    iget p2, p2, Landroid/util/DisplayMetrics;->density:F
 
     .line 135
-    new-instance v5, Lame;
+    new-instance v0, Landroid/widget/LinearLayout;
 
-    new-instance v7, Lone/me/mods/ModSettingsScreen$1;
+    invoke-direct {v0, p1}, Landroid/widget/LinearLayout;-><init>(Landroid/content/Context;)V
 
-    invoke-direct {v7, v1}, Lone/me/mods/ModSettingsScreen$1;-><init>(Lone/me/mods/ModSettingsScreen;)V
+    iput-object v0, p0, Lone/me/mods/ModSettingsScreen;->rootLayout:Landroid/widget/LinearLayout;
 
-    const/4 v8, 0x0
+    .line 136
+    iget-object v0, p0, Lone/me/mods/ModSettingsScreen;->rootLayout:Landroid/widget/LinearLayout;
 
-    invoke-direct {v5, v8, v7}, Lame;-><init>(Ljava/lang/String;Lg09;)V
+    const v1, 0x774d000b
 
-    invoke-virtual {v3, v5}, Lume;->z(Lfme;)V
+    sget-object v2, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
 
-    .line 142
-    iput-object v3, v1, Lone/me/mods/ModSettingsScreen;->toolbarView:Landroid/view/View;
+    invoke-virtual {v0, v1, v2}, Landroid/widget/LinearLayout;->setTag(ILjava/lang/Object;)V
+
+    .line 137
+    iget-object v0, p0, Lone/me/mods/ModSettingsScreen;->rootLayout:Landroid/widget/LinearLayout;
+
+    const/4 v1, 0x1
+
+    invoke-virtual {v0, v1}, Landroid/widget/LinearLayout;->setOrientation(I)V
+
+    .line 138
+    iget-object v0, p0, Lone/me/mods/ModSettingsScreen;->rootLayout:Landroid/widget/LinearLayout;
+
+    new-instance v2, Landroid/view/ViewGroup$LayoutParams;
+
+    const/4 v3, -0x1
+
+    invoke-direct {v2, v3, v3}, Landroid/view/ViewGroup$LayoutParams;-><init>(II)V
+
+    invoke-virtual {v0, v2}, Landroid/widget/LinearLayout;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
     .line 143
-    move v5, v2
+    new-instance v0, Lume;
 
-    invoke-virtual {v3}, Lume;->getPaddingLeft()I
-
-    move-result v2
+    invoke-direct {v0, p1}, Lume;-><init>(Landroid/content/Context;)V
 
     .line 144
-    invoke-virtual {v3}, Lume;->getPaddingTop()I
+    sget-object v2, Lkme;->b:Lkme;
 
-    move-result v7
+    invoke-virtual {v0, v2}, Lume;->y(Lkme;)V
 
     .line 145
-    move v8, v4
+    const-string v2, "\u041d\u0430\u0441\u0442\u0440\u043e\u0439\u043a\u0438 WhiteMAX"
 
-    invoke-virtual {v3}, Lume;->getPaddingRight()I
-
-    move-result v4
+    invoke-virtual {v0, v2}, Lume;->G(Ljava/lang/CharSequence;)V
 
     .line 146
-    move v9, v5
+    new-instance v2, Lame;
 
-    invoke-virtual {v3}, Lume;->getPaddingBottom()I
+    new-instance v4, Lone/me/mods/ModSettingsScreen$1;
 
-    move-result v5
+    invoke-direct {v4, p0}, Lone/me/mods/ModSettingsScreen$1;-><init>(Lone/me/mods/ModSettingsScreen;)V
 
-    .line 147
-    iget-object v10, v1, Lone/me/mods/ModSettingsScreen;->rootLayout:Landroid/widget/LinearLayout;
+    const/4 v5, 0x0
 
-    invoke-virtual {v10, v3}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
+    invoke-direct {v2, v5, v4}, Lame;-><init>(Ljava/lang/String;Lg09;)V
 
-    .line 149
-    invoke-static {v0, v3}, Lone/me/mods/Mods;->isNightContext(Landroid/content/Context;Landroid/view/View;)Z
-
-    move-result v3
-
-    .line 150
-    iget-object v10, v1, Lone/me/mods/ModSettingsScreen;->rootLayout:Landroid/widget/LinearLayout;
-
-    if-eqz v3, :cond_6e
-
-    const v11, -0xedecea
-
-    goto :goto_71
-
-    :cond_6e
-    const v11, -0xc0b0a
-
-    :goto_71
-    invoke-virtual {v10, v11}, Landroid/widget/LinearLayout;->setBackgroundColor(I)V
-
-    .line 152
-    new-instance v10, Lone/me/mods/ModHeaderView;
-
-    invoke-direct {v10, v0, v3}, Lone/me/mods/ModHeaderView;-><init>(Landroid/content/Context;Z)V
-
-    iput-object v10, v1, Lone/me/mods/ModSettingsScreen;->headerView:Lone/me/mods/ModHeaderView;
+    invoke-virtual {v0, v2}, Lume;->z(Lfme;)V
 
     .line 153
-    invoke-static {v1}, Lone/me/settings/core/widget/SectionRecyclerWidget;->F1(Lone/me/settings/core/widget/SectionRecyclerWidget;)Landroidx/recyclerview/widget/RecyclerView;
-
-    move-result-object v0
-
-    iput-object v0, v1, Lone/me/mods/ModSettingsScreen;->recyclerView:Landroidx/recyclerview/widget/RecyclerView;
+    iput-object v0, p0, Lone/me/mods/ModSettingsScreen;->toolbarView:Landroid/view/View;
 
     .line 154
-    iget-object v0, v1, Lone/me/mods/ModSettingsScreen;->recyclerView:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object v2, p0, Lone/me/mods/ModSettingsScreen;->rootLayout:Landroid/widget/LinearLayout;
 
-    new-instance v3, Ldg5;
-
-    sget-object v10, Lcg5;->c:Lcg5;
-
-    const/4 v11, 0x3
-
-    new-array v11, v11, [Lxlh;
-
-    new-instance v12, Lone/me/mods/ModSettingsScreen$ModHeaderAdapter;
-
-    iget-object v13, v1, Lone/me/mods/ModSettingsScreen;->headerView:Lone/me/mods/ModHeaderView;
-
-    invoke-direct {v12, v13}, Lone/me/mods/ModSettingsScreen$ModHeaderAdapter;-><init>(Lone/me/mods/ModHeaderView;)V
-
-    const/4 v13, 0x0
-
-    aput-object v12, v11, v13
-
-    iget-object v12, v1, Lone/me/mods/ModSettingsScreen;->adapter:Lyo8;
-
-    aput-object v12, v11, v8
-
-    const/4 v8, 0x2
-
-    iget-object v12, v1, Lone/me/mods/ModSettingsScreen;->headerAdapter:Lzx1;
-
-    aput-object v12, v11, v8
+    invoke-virtual {v2, v0}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
 
     .line 156
-    invoke-static {v11}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
-
-    move-result-object v8
-
-    invoke-direct {v3, v10, v8}, Ldg5;-><init>(Lcg5;Ljava/util/List;)V
-
-    .line 154
-    invoke-virtual {v0, v3}, Landroidx/recyclerview/widget/RecyclerView;->y0(Lxlh;)V
-
-    .line 158
-    iget-object v0, v1, Lone/me/mods/ModSettingsScreen;->recyclerView:Landroidx/recyclerview/widget/RecyclerView;
-
-    invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView;->getPaddingLeft()I
+    invoke-static {p1, v0}, Lone/me/mods/Mods;->isNightContext(Landroid/content/Context;Landroid/view/View;)Z
 
     move-result v0
 
+    .line 157
+    iget-object v2, p0, Lone/me/mods/ModSettingsScreen;->rootLayout:Landroid/widget/LinearLayout;
+
+    if-eqz v0, :cond_63
+
+    const v4, -0xedecea
+
+    goto :goto_66
+
+    :cond_63
+    const v4, -0xc0b0a
+
+    :goto_66
+    invoke-virtual {v2, v4}, Landroid/widget/LinearLayout;->setBackgroundColor(I)V
+
     .line 159
-    iget-object v3, v1, Lone/me/mods/ModSettingsScreen;->recyclerView:Landroidx/recyclerview/widget/RecyclerView;
+    new-instance v2, Lone/me/mods/ModHeaderView;
 
-    invoke-virtual {v3}, Landroidx/recyclerview/widget/RecyclerView;->getPaddingTop()I
+    invoke-direct {v2, p1, v0}, Lone/me/mods/ModHeaderView;-><init>(Landroid/content/Context;Z)V
 
-    move-result v3
+    iput-object v2, p0, Lone/me/mods/ModSettingsScreen;->headerView:Lone/me/mods/ModHeaderView;
 
     .line 160
-    iget-object v8, v1, Lone/me/mods/ModSettingsScreen;->recyclerView:Landroidx/recyclerview/widget/RecyclerView;
+    new-instance p1, Lone/me/mods/ModSettingsScreen$ModHeaderAdapter;
 
-    invoke-virtual {v8}, Landroidx/recyclerview/widget/RecyclerView;->getPaddingRight()I
+    iget-object v0, p0, Lone/me/mods/ModSettingsScreen;->headerView:Lone/me/mods/ModHeaderView;
 
-    move-result v8
+    invoke-direct {p1, v0}, Lone/me/mods/ModSettingsScreen$ModHeaderAdapter;-><init>(Lone/me/mods/ModHeaderView;)V
+
+    iput-object p1, p0, Lone/me/mods/ModSettingsScreen;->modHeaderAdapter:Lone/me/mods/ModSettingsScreen$ModHeaderAdapter;
 
     .line 161
-    const/high16 v10, 0x41e00000    # 28.0f
+    new-instance p1, Ldg5;
 
-    mul-float/2addr v9, v10
+    sget-object v0, Lcg5;->c:Lcg5;
 
-    float-to-int v9, v9
+    const/4 v2, 0x3
+
+    new-array v2, v2, [Lxlh;
+
+    iget-object v4, p0, Lone/me/mods/ModSettingsScreen;->modHeaderAdapter:Lone/me/mods/ModSettingsScreen$ModHeaderAdapter;
+
+    const/4 v5, 0x0
+
+    aput-object v4, v2, v5
+
+    iget-object v4, p0, Lone/me/mods/ModSettingsScreen;->adapter:Lyo8;
+
+    aput-object v4, v2, v1
+
+    const/4 v1, 0x2
+
+    iget-object v4, p0, Lone/me/mods/ModSettingsScreen;->headerAdapter:Lzx1;
+
+    aput-object v4, v2, v1
+
+    invoke-static {v2}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
+
+    move-result-object v1
+
+    invoke-direct {p1, v0, v1}, Ldg5;-><init>(Lcg5;Ljava/util/List;)V
+
+    iput-object p1, p0, Lone/me/mods/ModSettingsScreen;->concatAdapter:Ldg5;
 
     .line 162
-    iget-object v10, v1, Lone/me/mods/ModSettingsScreen;->recyclerView:Landroidx/recyclerview/widget/RecyclerView;
+    invoke-static {p0}, Lone/me/settings/core/widget/SectionRecyclerWidget;->F1(Lone/me/settings/core/widget/SectionRecyclerWidget;)Landroidx/recyclerview/widget/RecyclerView;
 
-    invoke-virtual {v10, v0, v3, v8, v9}, Landroidx/recyclerview/widget/RecyclerView;->setPadding(IIII)V
+    move-result-object p1
+
+    iput-object p1, p0, Lone/me/mods/ModSettingsScreen;->recyclerView:Landroidx/recyclerview/widget/RecyclerView;
 
     .line 163
-    iget-object v10, v1, Lone/me/mods/ModSettingsScreen;->rootLayout:Landroid/widget/LinearLayout;
+    iget-object p1, p0, Lone/me/mods/ModSettingsScreen;->recyclerView:Landroidx/recyclerview/widget/RecyclerView;
 
-    iget-object v11, v1, Lone/me/mods/ModSettingsScreen;->recyclerView:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object v0, p0, Lone/me/mods/ModSettingsScreen;->concatAdapter:Ldg5;
 
-    new-instance v12, Landroid/widget/LinearLayout$LayoutParams;
+    invoke-virtual {p1, v0}, Landroidx/recyclerview/widget/RecyclerView;->y0(Lxlh;)V
 
-    const/high16 v14, 0x3f800000    # 1.0f
+    .line 164
+    iget-object p1, p0, Lone/me/mods/ModSettingsScreen;->recyclerView:Landroidx/recyclerview/widget/RecyclerView;
 
-    invoke-direct {v12, v6, v13, v14}, Landroid/widget/LinearLayout$LayoutParams;-><init>(IIF)V
+    invoke-virtual {p1}, Landroidx/recyclerview/widget/RecyclerView;->getPaddingLeft()I
 
-    invoke-virtual {v10, v11, v12}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+    move-result p1
+
+    .line 165
+    iget-object v0, p0, Lone/me/mods/ModSettingsScreen;->recyclerView:Landroidx/recyclerview/widget/RecyclerView;
+
+    invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView;->getPaddingTop()I
+
+    move-result v0
+
+    .line 166
+    iget-object v1, p0, Lone/me/mods/ModSettingsScreen;->recyclerView:Landroidx/recyclerview/widget/RecyclerView;
+
+    invoke-virtual {v1}, Landroidx/recyclerview/widget/RecyclerView;->getPaddingRight()I
+
+    move-result v1
+
+    .line 167
+    const/high16 v2, 0x41e00000    # 28.0f
+
+    mul-float/2addr p2, v2
+
+    float-to-int p2, p2
+
+    .line 168
+    iget-object v2, p0, Lone/me/mods/ModSettingsScreen;->recyclerView:Landroidx/recyclerview/widget/RecyclerView;
+
+    invoke-virtual {v2, p1, v0, v1, p2}, Landroidx/recyclerview/widget/RecyclerView;->setPadding(IIII)V
 
     .line 169
-    iget-object v10, v1, Lone/me/mods/ModSettingsScreen;->rootLayout:Landroid/widget/LinearLayout;
+    iget-object p1, p0, Lone/me/mods/ModSettingsScreen;->rootLayout:Landroid/widget/LinearLayout;
 
-    move v6, v0
+    iget-object p2, p0, Lone/me/mods/ModSettingsScreen;->recyclerView:Landroidx/recyclerview/widget/RecyclerView;
 
-    new-instance v0, Lone/me/mods/ModSettingsScreen$$ExternalSyntheticLambda6;
+    new-instance v0, Landroid/widget/LinearLayout$LayoutParams;
 
-    move v15, v7
+    const/high16 v1, 0x3f800000    # 1.0f
 
-    move v7, v3
+    invoke-direct {v0, v3, v5, v1}, Landroid/widget/LinearLayout$LayoutParams;-><init>(IIF)V
 
-    move v3, v15
+    invoke-virtual {p1, p2, v0}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
-    invoke-direct/range {v0 .. v9}, Lone/me/mods/ModSettingsScreen$$ExternalSyntheticLambda6;-><init>(Lone/me/mods/ModSettingsScreen;IIIIIIII)V
+    .line 175
+    iget-object p1, p0, Lone/me/mods/ModSettingsScreen;->rootLayout:Landroid/widget/LinearLayout;
 
-    invoke-virtual {v10, v0}, Landroid/widget/LinearLayout;->setOnApplyWindowInsetsListener(Landroid/view/View$OnApplyWindowInsetsListener;)V
+    return-object p1
+.end method
 
-    .line 191
-    iget-object v0, v1, Lone/me/mods/ModSettingsScreen;->rootLayout:Landroid/widget/LinearLayout;
+.method public onDestroyView(Landroid/view/View;)V
+    .registers 3
 
-    return-object v0
+    .line 223
+    invoke-super {p0, p1}, Lone/me/settings/core/widget/SectionRecyclerWidget;->onDestroyView(Landroid/view/View;)V
+
+    .line 224
+    iget-object p1, p0, Lone/me/mods/ModSettingsScreen;->recyclerView:Landroidx/recyclerview/widget/RecyclerView;
+
+    const/4 v0, 0x0
+
+    if-eqz p1, :cond_10
+
+    .line 226
+    :try_start_8
+    iget-object p1, p0, Lone/me/mods/ModSettingsScreen;->recyclerView:Landroidx/recyclerview/widget/RecyclerView;
+
+    invoke-virtual {p1, v0}, Landroidx/recyclerview/widget/RecyclerView;->y0(Lxlh;)V
+    :try_end_d
+    .catchall {:try_start_8 .. :try_end_d} :catchall_e
+
+    goto :goto_f
+
+    .line 227
+    :catchall_e
+    move-exception p1
+
+    :goto_f
+    nop
+
+    .line 229
+    :cond_10
+    iput-object v0, p0, Lone/me/mods/ModSettingsScreen;->concatAdapter:Ldg5;
+
+    .line 230
+    iput-object v0, p0, Lone/me/mods/ModSettingsScreen;->modHeaderAdapter:Lone/me/mods/ModSettingsScreen$ModHeaderAdapter;
+
+    .line 231
+    iput-object v0, p0, Lone/me/mods/ModSettingsScreen;->headerView:Lone/me/mods/ModHeaderView;
+
+    .line 232
+    iput-object v0, p0, Lone/me/mods/ModSettingsScreen;->toolbarView:Landroid/view/View;
+
+    .line 233
+    iput-object v0, p0, Lone/me/mods/ModSettingsScreen;->recyclerView:Landroidx/recyclerview/widget/RecyclerView;
+
+    .line 234
+    iput-object v0, p0, Lone/me/mods/ModSettingsScreen;->rootLayout:Landroid/widget/LinearLayout;
+
+    .line 235
+    return-void
 .end method
 
 .method public onViewCreated(Landroid/view/View;)V
     .registers 2
 
-    .line 203
+    .line 197
     invoke-super {p0, p1}, Lone/me/settings/core/widget/SectionRecyclerWidget;->onViewCreated(Landroid/view/View;)V
 
-    .line 204
-    iget-object p1, p0, Lone/me/mods/ModSettingsScreen;->rootLayout:Landroid/widget/LinearLayout;
+    .line 198
+    invoke-static {}, Lone/me/mods/Mods;->isPanicActive()Z
 
-    if-eqz p1, :cond_c
+    move-result p1
 
-    iget-object p1, p0, Lone/me/mods/ModSettingsScreen;->rootLayout:Landroid/widget/LinearLayout;
+    if-eqz p1, :cond_d
 
-    invoke-virtual {p1}, Landroid/widget/LinearLayout;->requestApplyInsets()V
+    .line 199
+    invoke-direct {p0}, Lone/me/mods/ModSettingsScreen;->popSelf()V
 
-    .line 205
-    :cond_c
+    .line 200
+    return-void
+
+    .line 202
+    :cond_d
     invoke-direct {p0}, Lone/me/mods/ModSettingsScreen;->syncTheme()V
 
-    .line 206
+    .line 203
     invoke-direct {p0}, Lone/me/mods/ModSettingsScreen;->refreshItems()V
 
-    .line 207
+    .line 204
+    return-void
+.end method
+
+.method refreshAfterExternalChange()V
+    .registers 2
+
+    .line 187
+    invoke-direct {p0}, Lone/me/mods/ModSettingsScreen;->syncTheme()V
+
+    .line 188
+    iget-object v0, p0, Lone/me/mods/ModSettingsScreen;->headerView:Lone/me/mods/ModHeaderView;
+
+    if-eqz v0, :cond_11
+
+    .line 189
+    iget-object v0, p0, Lone/me/mods/ModSettingsScreen;->headerView:Lone/me/mods/ModHeaderView;
+
+    invoke-virtual {v0}, Lone/me/mods/ModHeaderView;->refreshIcon()V
+
+    .line 190
+    iget-object v0, p0, Lone/me/mods/ModSettingsScreen;->headerView:Lone/me/mods/ModHeaderView;
+
+    invoke-virtual {v0}, Lone/me/mods/ModHeaderView;->refreshChangelogVisibility()V
+
+    .line 192
+    :cond_11
+    invoke-direct {p0}, Lone/me/mods/ModSettingsScreen;->refreshItems()V
+
+    .line 193
     return-void
 .end method

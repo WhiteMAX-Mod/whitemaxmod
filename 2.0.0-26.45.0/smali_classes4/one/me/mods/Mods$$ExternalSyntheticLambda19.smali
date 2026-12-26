@@ -3,34 +3,34 @@
 .source "D8$$SyntheticClass"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements Landroid/view/View$OnClickListener;
 
 
 # instance fields
-.field public final synthetic f$0:Landroid/view/View;
+.field public final synthetic f$0:Ljava/lang/Object;
 
 
 # direct methods
-.method public synthetic constructor <init>(Landroid/view/View;)V
+.method public synthetic constructor <init>(Ljava/lang/Object;)V
     .registers 2
 
     .line 0
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lone/me/mods/Mods$$ExternalSyntheticLambda19;->f$0:Landroid/view/View;
+    iput-object p1, p0, Lone/me/mods/Mods$$ExternalSyntheticLambda19;->f$0:Ljava/lang/Object;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .registers 2
+.method public final onClick(Landroid/view/View;)V
+    .registers 3
 
     .line 0
-    iget-object v0, p0, Lone/me/mods/Mods$$ExternalSyntheticLambda19;->f$0:Landroid/view/View;
+    iget-object v0, p0, Lone/me/mods/Mods$$ExternalSyntheticLambda19;->f$0:Ljava/lang/Object;
 
-    invoke-static {v0}, Lone/me/mods/Mods;->lambda$refreshAllVisibleListsNow$0(Landroid/view/View;)V
+    invoke-static {v0, p1}, Lone/me/mods/Mods;->lambda$patchAppearanceScreen$0(Ljava/lang/Object;Landroid/view/View;)V
 
     return-void
 .end method

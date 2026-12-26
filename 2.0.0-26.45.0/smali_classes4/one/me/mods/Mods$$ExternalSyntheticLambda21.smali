@@ -3,7 +3,7 @@
 .source "D8$$SyntheticClass"
 
 # interfaces
-.implements Landroid/view/ViewTreeObserver$OnGlobalLayoutListener;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
@@ -24,13 +24,13 @@
 
 
 # virtual methods
-.method public final onGlobalLayout()V
+.method public final run()V
     .registers 2
 
     .line 0
     iget-object v0, p0, Lone/me/mods/Mods$$ExternalSyntheticLambda21;->f$0:Landroid/view/View;
 
-    invoke-static {v0}, Lone/me/mods/Mods;->lambda$watchSpherumFolderTabs$1(Landroid/view/View;)V
+    invoke-static {v0}, Lone/me/mods/Mods;->lambda$watchSpherumFolderTabs$0(Landroid/view/View;)V
 
     return-void
 .end method

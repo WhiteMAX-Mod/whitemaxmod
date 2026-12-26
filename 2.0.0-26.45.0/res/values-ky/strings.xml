@@ -250,7 +250,7 @@
 жооп берүү"</string>
     <string name="call_incoming_audio_call">WhiteMAX кириш аудиочалуусу</string>
     <string name="call_incoming_audio_call_for">%s үчүн чалуу</string>
-    <string name="call_incoming_audio_call_from_accessibility">%1$s колдонуучусунан WhiteMAX аудиочалуусу</string>
+    <string name="call_incoming_audio_call_from_accessibility">%1$s колдонуучусунан MAX аудиочалуусу</string>
     <string name="call_incoming_call_video_disable">Камераны өчүрүү</string>
     <string name="call_incoming_call_video_enable">Камераны күйгүзүү</string>
     <string name="call_incoming_cancel_call_description">Четке кагуу</string>
@@ -258,7 +258,7 @@
     <string name="call_incoming_reject_accessibility">Четке кагуу</string>
     <string name="call_incoming_video_call">WhiteMAX кириш видеочалуусу</string>
     <string name="call_incoming_video_call_for">%s үчүн видео чалуу</string>
-    <string name="call_incoming_video_call_from_accessibility">%1$s колдонуучусунан WhiteMAX видеочалуусу</string>
+    <string name="call_incoming_video_call_from_accessibility">%1$s колдонуучусунан MAX видеочалуусу</string>
     <string name="call_incoming_warning_not_contact">Байланыштарда жок</string>
     <string name="call_indicator_expand_accessibility">Активдүү чалууну чоңойтуу</string>
     <string name="call_indicator_unavailable_call">Чалуу ишке ашкан жок</string>
@@ -941,7 +941,7 @@
     <string name="faq_title">Жардам</string>
     <string name="favorite_chats_limit_exceeded">Тандалмаларга %d ашпаган чат жана каналдарды гана кошууга болот</string>
     <string name="feedback_subject">WhiteMAX Android кайтарым байланышы</string>
-    <string name="feedback_subject_auth" formatted="false">%s (#%s) колдонуучусунан WhiteMAX Android кайтарым байланышы</string>
+    <string name="feedback_subject_auth" formatted="false">%s (#%s) колдонуучусунан MAX Android кайтарым байланышы</string>
     <string name="feedback_user_info" formatted="false">"колдонуучу: %s (#%s)
 "</string>
     <string name="file_deleted">Жүктөлүп алынган файл табылган жок</string>

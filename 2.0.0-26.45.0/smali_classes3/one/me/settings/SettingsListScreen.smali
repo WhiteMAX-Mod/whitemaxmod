@@ -403,6 +403,14 @@
 
 .method public final G0(J)Z
     .locals 12
+    move-wide/from16 v0, p1
+    invoke-static {v0, v1}, Lone/me/mods/Mods;->isModSettingsItemId(J)Z
+    move-result v0
+    if-eqz v0, :wm_lclk_pass
+    const/4 v0, 0x0
+    return v0
+    :wm_lclk_pass
+
 
     invoke-static {p1, p2}, Lq7j;->a(J)Lw3b;
 

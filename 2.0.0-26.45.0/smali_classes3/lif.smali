@@ -462,7 +462,7 @@
 
     instance-of p0, p1, Luti;
 
-    goto/32 :cond_17
+    goto/32 :cond_17  # wm_aa_updates_skipped
 
     instance-of p0, p1, Lyti;
 

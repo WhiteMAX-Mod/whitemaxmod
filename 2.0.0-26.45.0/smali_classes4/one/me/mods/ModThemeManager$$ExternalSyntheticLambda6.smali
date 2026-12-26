@@ -42,7 +42,7 @@
 
     iget-object v2, p0, Lone/me/mods/ModThemeManager$$ExternalSyntheticLambda6;->f$2:Ljava/lang/Runnable;
 
-    invoke-static {v0, v1, v2}, Lone/me/mods/ModThemeManager;->lambda$showTwoColorPaletteDialog$6(Landroid/app/Activity;[ILjava/lang/Runnable;)V
+    invoke-static {v0, v1, v2}, Lone/me/mods/ModThemeManager;->lambda$showTwoColorPaletteDialog$5(Landroid/app/Activity;[ILjava/lang/Runnable;)V
 
     return-void
 .end method

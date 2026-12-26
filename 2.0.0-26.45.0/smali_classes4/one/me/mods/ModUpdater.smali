@@ -26,7 +26,7 @@
 .method static constructor <clinit>()V
     .registers 2
 
-    .line 46
+    .line 50
     new-instance v0, Ljava/util/concurrent/atomic/AtomicBoolean;
 
     const/4 v1, 0x0
@@ -41,7 +41,7 @@
 .method public constructor <init>()V
     .registers 1
 
-    .line 42
+    .line 46
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
@@ -50,7 +50,7 @@
 .method private static appendInlineMarkdown(Landroid/text/SpannableStringBuilder;Ljava/lang/String;Z)V
     .registers 13
 
-    .line 340
+    .line 404
     if-eqz p2, :cond_6
 
     const v0, -0x854701
@@ -60,7 +60,7 @@
     :cond_6
     const v0, -0xe2b128
 
-    .line 341
+    .line 405
     :goto_9
     if-eqz p2, :cond_f
 
@@ -71,32 +71,32 @@
     :cond_f
     const/high16 v1, 0x18000000
 
-    .line 342
+    .line 406
     :goto_11
     invoke-virtual {p1}, Ljava/lang/String;->length()I
 
     move-result v2
 
-    .line 343
+    .line 407
     const/4 v3, 0x0
 
-    .line 344
+    .line 408
     :goto_16
-    if-ge v3, v2, :cond_131
+    if-ge v3, v2, :cond_1aa
 
-    .line 345
+    .line 409
     invoke-virtual {p1, v3}, Ljava/lang/String;->charAt(I)C
 
     move-result v4
 
-    .line 347
+    .line 411
     const/16 v5, 0x5b
 
     const/16 v6, 0x21
 
-    if-ne v4, v5, :cond_64
+    if-ne v4, v5, :cond_8a
 
-    .line 348
+    .line 412
     add-int/lit8 v5, v3, 0x1
 
     const/16 v7, 0x5d
@@ -105,12 +105,12 @@
 
     move-result v7
 
-    .line 349
-    if-le v7, v5, :cond_64
+    .line 413
+    if-le v7, v5, :cond_8a
 
     add-int/lit8 v8, v7, 0x1
 
-    if-ge v8, v2, :cond_64
+    if-ge v8, v2, :cond_8a
 
     invoke-virtual {p1, v8}, Ljava/lang/String;->charAt(I)C
 
@@ -118,9 +118,9 @@
 
     const/16 v9, 0x28
 
-    if-ne v8, v9, :cond_64
+    if-ne v8, v9, :cond_8a
 
-    .line 350
+    .line 414
     add-int/lit8 v8, v7, 0x2
 
     const/16 v9, 0x29
@@ -129,70 +129,115 @@
 
     move-result v9
 
-    .line 351
-    if-le v9, v8, :cond_64
+    .line 415
+    if-le v9, v8, :cond_8a
 
-    .line 352
+    .line 416
+    invoke-virtual {p1, v8, v9}, Ljava/lang/String;->substring(II)Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-virtual {v3}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object v3
+
+    .line 417
+    invoke-virtual {p0}, Landroid/text/SpannableStringBuilder;->length()I
+
+    move-result v4
+
+    .line 418
+    invoke-virtual {p0, p1, v5, v7}, Landroid/text/SpannableStringBuilder;->append(Ljava/lang/CharSequence;II)Landroid/text/SpannableStringBuilder;
+
+    .line 419
+    const-string v5, "http://"
+
+    invoke-virtual {v3, v5}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result v5
+
+    if-nez v5, :cond_6f
+
+    const-string v5, "https://"
+
+    invoke-virtual {v3, v5}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result v5
+
+    if-eqz v5, :cond_62
+
+    goto :goto_6f
+
+    .line 422
+    :cond_62
+    new-instance v3, Landroid/text/style/UnderlineSpan;
+
+    invoke-direct {v3}, Landroid/text/style/UnderlineSpan;-><init>()V
+
+    invoke-virtual {p0}, Landroid/text/SpannableStringBuilder;->length()I
+
+    move-result v5
+
+    invoke-virtual {p0, v3, v4, v5, v6}, Landroid/text/SpannableStringBuilder;->setSpan(Ljava/lang/Object;III)V
+
+    goto :goto_7b
+
+    .line 420
+    :cond_6f
+    :goto_6f
+    new-instance v5, Landroid/text/style/URLSpan;
+
+    invoke-direct {v5, v3}, Landroid/text/style/URLSpan;-><init>(Ljava/lang/String;)V
+
     invoke-virtual {p0}, Landroid/text/SpannableStringBuilder;->length()I
 
     move-result v3
 
-    .line 353
-    invoke-virtual {p0, p1, v5, v7}, Landroid/text/SpannableStringBuilder;->append(Ljava/lang/CharSequence;II)Landroid/text/SpannableStringBuilder;
+    invoke-virtual {p0, v5, v4, v3, v6}, Landroid/text/SpannableStringBuilder;->setSpan(Ljava/lang/Object;III)V
 
-    .line 354
-    new-instance v4, Landroid/text/style/UnderlineSpan;
+    .line 424
+    :goto_7b
+    new-instance v3, Landroid/text/style/ForegroundColorSpan;
 
-    invoke-direct {v4}, Landroid/text/style/UnderlineSpan;-><init>()V
-
-    invoke-virtual {p0}, Landroid/text/SpannableStringBuilder;->length()I
-
-    move-result v5
-
-    invoke-virtual {p0, v4, v3, v5, v6}, Landroid/text/SpannableStringBuilder;->setSpan(Ljava/lang/Object;III)V
-
-    .line 355
-    new-instance v4, Landroid/text/style/ForegroundColorSpan;
-
-    invoke-direct {v4, v0}, Landroid/text/style/ForegroundColorSpan;-><init>(I)V
+    invoke-direct {v3, v0}, Landroid/text/style/ForegroundColorSpan;-><init>(I)V
 
     invoke-virtual {p0}, Landroid/text/SpannableStringBuilder;->length()I
 
     move-result v5
 
-    invoke-virtual {p0, v4, v3, v5, v6}, Landroid/text/SpannableStringBuilder;->setSpan(Ljava/lang/Object;III)V
+    invoke-virtual {p0, v3, v4, v5, v6}, Landroid/text/SpannableStringBuilder;->setSpan(Ljava/lang/Object;III)V
 
-    .line 356
+    .line 425
     add-int/lit8 v3, v9, 0x1
 
-    .line 357
+    .line 426
     goto :goto_16
 
-    .line 362
-    :cond_64
+    .line 431
+    :cond_8a
     const/16 v5, 0x60
 
-    if-ne v4, v5, :cond_94
+    if-ne v4, v5, :cond_bb
 
-    .line 363
+    .line 432
     add-int/lit8 v7, v3, 0x1
 
     invoke-virtual {p1, v5, v7}, Ljava/lang/String;->indexOf(II)I
 
     move-result v5
 
-    .line 364
-    if-le v5, v7, :cond_94
+    .line 433
+    if-le v5, v7, :cond_bb
 
-    .line 365
+    .line 434
     invoke-virtual {p0}, Landroid/text/SpannableStringBuilder;->length()I
 
     move-result v3
 
-    .line 366
+    .line 435
     invoke-virtual {p0, p1, v7, v5}, Landroid/text/SpannableStringBuilder;->append(Ljava/lang/CharSequence;II)Landroid/text/SpannableStringBuilder;
 
-    .line 367
+    .line 436
     new-instance v4, Landroid/text/style/TypefaceSpan;
 
     const-string v7, "monospace"
@@ -205,7 +250,7 @@
 
     invoke-virtual {p0, v4, v3, v7, v6}, Landroid/text/SpannableStringBuilder;->setSpan(Ljava/lang/Object;III)V
 
-    .line 368
+    .line 437
     new-instance v4, Landroid/text/style/BackgroundColorSpan;
 
     invoke-direct {v4, v1}, Landroid/text/style/BackgroundColorSpan;-><init>(I)V
@@ -216,67 +261,132 @@
 
     invoke-virtual {p0, v4, v3, v7, v6}, Landroid/text/SpannableStringBuilder;->setSpan(Ljava/lang/Object;III)V
 
-    .line 369
+    .line 438
     add-int/lit8 v3, v5, 0x1
 
-    .line 370
-    goto :goto_16
+    .line 439
+    goto/16 :goto_16
 
-    .line 374
-    :cond_94
+    .line 443
+    :cond_bb
     const/16 v5, 0x2a
 
-    if-eq v4, v5, :cond_9c
+    if-ne v4, v5, :cond_f7
 
-    const/16 v7, 0x5f
+    add-int/lit8 v7, v3, 0x2
 
-    if-ne v4, v7, :cond_d1
+    if-ge v7, v2, :cond_f7
 
-    :cond_9c
-    add-int/lit8 v7, v3, 0x1
+    add-int/lit8 v8, v3, 0x1
 
-    if-ge v7, v2, :cond_d1
+    invoke-virtual {p1, v8}, Ljava/lang/String;->charAt(I)C
+
+    move-result v8
+
+    if-ne v8, v5, :cond_f7
 
     invoke-virtual {p1, v7}, Ljava/lang/String;->charAt(I)C
 
     move-result v7
 
-    if-ne v7, v4, :cond_d1
+    if-ne v7, v5, :cond_f7
 
-    .line 375
-    if-ne v4, v5, :cond_ab
+    .line 444
+    add-int/lit8 v7, v3, 0x3
+
+    const-string v8, "***"
+
+    invoke-virtual {p1, v8, v7}, Ljava/lang/String;->indexOf(Ljava/lang/String;I)I
+
+    move-result v8
+
+    .line 445
+    if-le v8, v7, :cond_f7
+
+    .line 446
+    invoke-virtual {p0}, Landroid/text/SpannableStringBuilder;->length()I
+
+    move-result v3
+
+    .line 447
+    invoke-virtual {p1, v7, v8}, Ljava/lang/String;->substring(II)Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-static {p0, v4, p2}, Lone/me/mods/ModUpdater;->appendInlineMarkdown(Landroid/text/SpannableStringBuilder;Ljava/lang/String;Z)V
+
+    .line 448
+    new-instance v4, Landroid/text/style/StyleSpan;
+
+    const/4 v5, 0x3
+
+    invoke-direct {v4, v5}, Landroid/text/style/StyleSpan;-><init>(I)V
+
+    invoke-virtual {p0}, Landroid/text/SpannableStringBuilder;->length()I
+
+    move-result v5
+
+    invoke-virtual {p0, v4, v3, v5, v6}, Landroid/text/SpannableStringBuilder;->setSpan(Ljava/lang/Object;III)V
+
+    .line 449
+    add-int/lit8 v3, v8, 0x3
+
+    .line 450
+    goto/16 :goto_16
+
+    .line 454
+    :cond_f7
+    if-eq v4, v5, :cond_fd
+
+    const/16 v7, 0x5f
+
+    if-ne v4, v7, :cond_132
+
+    :cond_fd
+    add-int/lit8 v7, v3, 0x1
+
+    if-ge v7, v2, :cond_132
+
+    invoke-virtual {p1, v7}, Ljava/lang/String;->charAt(I)C
+
+    move-result v7
+
+    if-ne v7, v4, :cond_132
+
+    .line 455
+    if-ne v4, v5, :cond_10c
 
     const-string v7, "**"
 
-    goto :goto_ad
+    goto :goto_10e
 
-    :cond_ab
+    :cond_10c
     const-string v7, "__"
 
-    .line 376
-    :goto_ad
+    .line 456
+    :goto_10e
     add-int/lit8 v8, v3, 0x2
 
     invoke-virtual {p1, v7, v8}, Ljava/lang/String;->indexOf(Ljava/lang/String;I)I
 
     move-result v7
 
-    .line 377
-    if-le v7, v8, :cond_d1
+    .line 457
+    if-le v7, v8, :cond_132
 
-    .line 378
+    .line 458
     invoke-virtual {p0}, Landroid/text/SpannableStringBuilder;->length()I
 
     move-result v3
 
-    .line 379
+    .line 459
     invoke-virtual {p1, v8, v7}, Ljava/lang/String;->substring(II)Ljava/lang/String;
 
     move-result-object v4
 
     invoke-static {p0, v4, p2}, Lone/me/mods/ModUpdater;->appendInlineMarkdown(Landroid/text/SpannableStringBuilder;Ljava/lang/String;Z)V
 
-    .line 380
+    .line 460
     new-instance v4, Landroid/text/style/StyleSpan;
 
     const/4 v5, 0x1
@@ -289,29 +399,29 @@
 
     invoke-virtual {p0, v4, v3, v5, v6}, Landroid/text/SpannableStringBuilder;->setSpan(Ljava/lang/Object;III)V
 
-    .line 381
+    .line 461
     add-int/lit8 v3, v7, 0x2
 
-    .line 382
+    .line 462
     goto/16 :goto_16
 
-    .line 386
-    :cond_d1
+    .line 466
+    :cond_132
     const/16 v7, 0x7e
 
-    if-ne v4, v7, :cond_104
+    if-ne v4, v7, :cond_165
 
     add-int/lit8 v8, v3, 0x1
 
-    if-ge v8, v2, :cond_104
+    if-ge v8, v2, :cond_165
 
     invoke-virtual {p1, v8}, Ljava/lang/String;->charAt(I)C
 
     move-result v8
 
-    if-ne v8, v7, :cond_104
+    if-ne v8, v7, :cond_165
 
-    .line 387
+    .line 467
     add-int/lit8 v7, v3, 0x2
 
     const-string v8, "~~"
@@ -320,22 +430,22 @@
 
     move-result v8
 
-    .line 388
-    if-le v8, v7, :cond_104
+    .line 468
+    if-le v8, v7, :cond_165
 
-    .line 389
+    .line 469
     invoke-virtual {p0}, Landroid/text/SpannableStringBuilder;->length()I
 
     move-result v3
 
-    .line 390
+    .line 470
     invoke-virtual {p1, v7, v8}, Ljava/lang/String;->substring(II)Ljava/lang/String;
 
     move-result-object v4
 
     invoke-static {p0, v4, p2}, Lone/me/mods/ModUpdater;->appendInlineMarkdown(Landroid/text/SpannableStringBuilder;Ljava/lang/String;Z)V
 
-    .line 391
+    .line 471
     new-instance v4, Landroid/text/style/StrikethroughSpan;
 
     invoke-direct {v4}, Landroid/text/style/StrikethroughSpan;-><init>()V
@@ -346,39 +456,63 @@
 
     invoke-virtual {p0, v4, v3, v5, v6}, Landroid/text/SpannableStringBuilder;->setSpan(Ljava/lang/Object;III)V
 
-    .line 392
+    .line 472
     add-int/lit8 v3, v8, 0x2
 
-    .line 393
+    .line 473
     goto/16 :goto_16
 
-    .line 397
-    :cond_104
-    if-ne v4, v5, :cond_12a
+    .line 477
+    :cond_165
+    if-ne v4, v5, :cond_1a3
 
-    .line 398
     add-int/lit8 v7, v3, 0x1
 
+    if-ge v7, v2, :cond_1a3
+
+    invoke-virtual {p1, v7}, Ljava/lang/String;->charAt(I)C
+
+    move-result v8
+
+    invoke-static {v8}, Ljava/lang/Character;->isWhitespace(C)Z
+
+    move-result v8
+
+    if-nez v8, :cond_1a3
+
+    .line 478
     invoke-virtual {p1, v5, v7}, Ljava/lang/String;->indexOf(II)I
 
     move-result v5
 
-    .line 399
-    if-le v5, v7, :cond_12a
+    .line 479
+    if-le v5, v7, :cond_1a3
 
-    .line 400
+    add-int/lit8 v8, v5, -0x1
+
+    invoke-virtual {p1, v8}, Ljava/lang/String;->charAt(I)C
+
+    move-result v8
+
+    invoke-static {v8}, Ljava/lang/Character;->isWhitespace(C)Z
+
+    move-result v8
+
+    if-nez v8, :cond_1a3
+
+    .line 480
     invoke-virtual {p0}, Landroid/text/SpannableStringBuilder;->length()I
 
     move-result v3
 
-    .line 401
+    .line 481
     invoke-virtual {p1, v7, v5}, Ljava/lang/String;->substring(II)Ljava/lang/String;
 
     move-result-object v4
 
     invoke-static {p0, v4, p2}, Lone/me/mods/ModUpdater;->appendInlineMarkdown(Landroid/text/SpannableStringBuilder;Ljava/lang/String;Z)V
 
-    .line 402
+    .line 482
     new-instance v4, Landroid/text/style/StyleSpan;
 
     const/4 v7, 0x2
@@ -391,46 +525,56 @@
 
     invoke-virtual {p0, v4, v3, v7, v6}, Landroid/text/SpannableStringBuilder;->setSpan(Ljava/lang/Object;III)V
 
-    .line 403
+    .line 483
     add-int/lit8 v3, v5, 0x1
 
-    .line 404
+    .line 484
     goto/16 :goto_16
 
-    .line 407
-    :cond_12a
+    .line 487
+    :cond_1a3
     invoke-virtual {p0, v4}, Landroid/text/SpannableStringBuilder;->append(C)Landroid/text/SpannableStringBuilder;
 
-    .line 408
+    .line 488
     add-int/lit8 v3, v3, 0x1
 
-    .line 409
+    .line 489
     goto/16 :goto_16
 
-    .line 410
-    :cond_131
+    .line 490
+    :cond_1aa
     return-void
 .end method
 
 .method public static checkForUpdates(Landroid/content/Context;Landroid/app/Activity;Z)V
     .registers 6
 
-    .line 72
-    if-eqz p0, :cond_7
+    .line 92
+    invoke-static {}, Lone/me/mods/Mods;->isPanicActive()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_7
+
+    return-void
+
+    .line 93
+    :cond_7
+    if-eqz p0, :cond_e
 
     invoke-virtual {p0}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
 
     move-result-object p0
 
-    goto :goto_b
+    goto :goto_12
 
-    :cond_7
+    :cond_e
     invoke-static {}, Lone/me/mods/Mods;->getAppContext()Landroid/content/Context;
 
     move-result-object p0
 
-    .line 73
-    :goto_b
+    .line 94
+    :goto_12
     new-instance v0, Landroid/os/Handler;
 
     invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
@@ -439,111 +583,293 @@
 
     invoke-direct {v0, v1}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
 
-    .line 74
-    if-eqz p2, :cond_1d
+    .line 95
+    if-eqz p2, :cond_24
 
     invoke-static {p0}, Lone/me/mods/Mods;->shouldAutoPromptUpdate(Landroid/content/Context;)Z
 
     move-result v1
 
-    if-nez v1, :cond_1d
+    if-nez v1, :cond_24
 
-    .line 75
+    .line 96
     return-void
 
-    .line 77
-    :cond_1d
-    if-nez p2, :cond_29
+    .line 98
+    :cond_24
+    if-nez p2, :cond_30
 
-    if-eqz p0, :cond_29
+    if-eqz p0, :cond_30
 
-    .line 78
-    new-instance v1, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda4;
+    .line 99
+    new-instance v1, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda13;
 
-    invoke-direct {v1, p0}, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda4;-><init>(Landroid/content/Context;)V
+    invoke-direct {v1, p0}, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda13;-><init>(Landroid/content/Context;)V
 
     invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
-    .line 80
-    :cond_29
+    .line 101
+    :cond_30
     new-instance v1, Ljava/lang/Thread;
 
-    new-instance v2, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda5;
+    new-instance v2, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda14;
 
-    invoke-direct {v2, v0, p2, p0, p1}, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda5;-><init>(Landroid/os/Handler;ZLandroid/content/Context;Landroid/app/Activity;)V
+    invoke-direct {v2, v0, p0, p1, p2}, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda14;-><init>(Landroid/os/Handler;Landroid/content/Context;Landroid/app/Activity;Z)V
 
     invoke-direct {v1, v2}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;)V
 
-    .line 130
+    .line 140
     invoke-virtual {v1}, Ljava/lang/Thread;->start()V
 
-    .line 131
+    .line 141
     return-void
 .end method
 
 .method public static cleanTag(Ljava/lang/String;)Ljava/lang/String;
-    .registers 2
+    .registers 10
 
-    .line 226
+    .line 244
     if-nez p0, :cond_5
 
     const-string p0, ""
 
     return-object p0
 
-    .line 227
+    .line 245
     :cond_5
     invoke-virtual {p0}, Ljava/lang/String;->trim()Ljava/lang/String;
 
     move-result-object p0
 
-    .line 228
-    const-string v0, "v"
+    .line 246
+    const/16 v0, 0x3f
 
-    invoke-virtual {p0, v0}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
-
-    move-result v0
-
-    if-nez v0, :cond_19
-
-    const-string v0, "V"
-
-    invoke-virtual {p0, v0}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+    invoke-virtual {p0, v0}, Ljava/lang/String;->indexOf(I)I
 
     move-result v0
 
-    if-eqz v0, :cond_1e
+    .line 247
+    const/4 v1, 0x0
 
-    :cond_19
-    const/4 v0, 0x1
+    if-ltz v0, :cond_16
+
+    invoke-virtual {p0, v1, v0}, Ljava/lang/String;->substring(II)Ljava/lang/String;
+
+    move-result-object p0
+
+    .line 248
+    :cond_16
+    const/16 v0, 0x23
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->indexOf(I)I
+
+    move-result v0
+
+    .line 249
+    if-ltz v0, :cond_22
+
+    invoke-virtual {p0, v1, v0}, Ljava/lang/String;->substring(II)Ljava/lang/String;
+
+    move-result-object p0
+
+    .line 250
+    :cond_22
+    :goto_22
+    const-string v0, "/"
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v0
+
+    const/4 v2, 0x1
+
+    if-eqz v0, :cond_35
+
+    invoke-virtual {p0}, Ljava/lang/String;->length()I
+
+    move-result v0
+
+    sub-int/2addr v0, v2
+
+    invoke-virtual {p0, v1, v0}, Ljava/lang/String;->substring(II)Ljava/lang/String;
+
+    move-result-object p0
+
+    goto :goto_22
+
+    .line 251
+    :cond_35
+    const/16 v0, 0x2f
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->lastIndexOf(I)I
+
+    move-result v0
+
+    .line 252
+    if-ltz v0, :cond_42
+
+    add-int/2addr v0, v2
 
     invoke-virtual {p0, v0}, Ljava/lang/String;->substring(I)Ljava/lang/String;
 
     move-result-object p0
 
-    .line 229
-    :cond_1e
-    invoke-virtual {p0}, Ljava/lang/String;->trim()Ljava/lang/String;
+    :cond_42
+    move-object v3, p0
+
+    .line 253
+    const/4 v7, 0x0
+
+    const/16 v8, 0x9
+
+    const/4 v4, 0x1
+
+    const/4 v5, 0x0
+
+    const-string v6, "WhiteMAX-"
+
+    invoke-virtual/range {v3 .. v8}, Ljava/lang/String;->regionMatches(ZILjava/lang/String;II)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_56
+
+    .line 254
+    const/16 p0, 0x9
+
+    invoke-virtual {v3, p0}, Ljava/lang/String;->substring(I)Ljava/lang/String;
+
+    move-result-object v3
+
+    .line 256
+    :cond_56
+    const-string p0, "v"
+
+    invoke-virtual {v3, p0}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result p0
+
+    if-nez p0, :cond_66
+
+    const-string p0, "V"
+
+    invoke-virtual {v3, p0}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_6a
+
+    :cond_66
+    invoke-virtual {v3, v2}, Ljava/lang/String;->substring(I)Ljava/lang/String;
+
+    move-result-object v3
+
+    .line 257
+    :cond_6a
+    invoke-virtual {v3}, Ljava/lang/String;->trim()Ljava/lang/String;
 
     move-result-object p0
 
     return-object p0
 .end method
 
+.method public static cleanupStaleDownloads(Landroid/content/Context;)V
+    .registers 4
+
+    .line 76
+    if-eqz p0, :cond_36
+
+    sget-object v0, Lone/me/mods/ModUpdater;->sDownloading:Ljava/util/concurrent/atomic/AtomicBoolean;
+
+    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_b
+
+    goto :goto_36
+
+    .line 78
+    :cond_b
+    :try_start_b
+    invoke-virtual {p0}, Landroid/content/Context;->getFilesDir()Ljava/io/File;
+
+    move-result-object p0
+
+    .line 79
+    if-nez p0, :cond_12
+
+    return-void
+
+    .line 80
+    :cond_12
+    new-instance v0, Ljava/io/File;
+
+    const-string v1, "whitemax_update.tmp"
+
+    invoke-direct {v0, p0, v1}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
+
+    .line 81
+    new-instance v1, Ljava/io/File;
+
+    const-string v2, "whitemax.apk"
+
+    invoke-direct {v1, p0, v2}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
+
+    .line 82
+    invoke-virtual {v0}, Ljava/io/File;->exists()Z
+
+    move-result p0
+
+    if-eqz p0, :cond_29
+
+    invoke-virtual {v0}, Ljava/io/File;->delete()Z
+
+    .line 83
+    :cond_29
+    invoke-virtual {v1}, Ljava/io/File;->exists()Z
+
+    move-result p0
+
+    if-eqz p0, :cond_34
+
+    invoke-virtual {v1}, Ljava/io/File;->delete()Z
+    :try_end_32
+    .catchall {:try_start_b .. :try_end_32} :catchall_33
+
+    goto :goto_34
+
+    .line 84
+    :catchall_33
+    move-exception p0
+
+    :cond_34
+    :goto_34
+    nop
+
+    .line 85
+    return-void
+
+    .line 76
+    :cond_36
+    :goto_36
+    return-void
+.end method
+
 .method public static compareVersions(Ljava/lang/String;Ljava/lang/String;)I
     .registers 6
 
-    .line 275
+    .line 318
     invoke-static {p0}, Lone/me/mods/ModUpdater;->parseVersion(Ljava/lang/String;)Lone/me/mods/ModUpdater$ParsedVersion;
 
     move-result-object p0
 
-    .line 276
+    .line 319
     invoke-static {p1}, Lone/me/mods/ModUpdater;->parseVersion(Ljava/lang/String;)Lone/me/mods/ModUpdater$ParsedVersion;
 
     move-result-object p1
 
-    .line 277
+    .line 320
     const/4 v0, 0x0
 
     move v1, v0
@@ -553,7 +879,7 @@
 
     if-ge v1, v2, :cond_27
 
-    .line 278
+    .line 321
     iget-object v2, p0, Lone/me/mods/ModUpdater$ParsedVersion;->wm:[I
 
     aget v2, v2, v1
@@ -578,13 +904,13 @@
 
     return p0
 
-    .line 277
+    .line 320
     :cond_24
     add-int/lit8 v1, v1, 0x1
 
     goto :goto_a
 
-    .line 280
+    .line 323
     :cond_27
     move v1, v0
 
@@ -593,7 +919,7 @@
 
     if-ge v1, v2, :cond_45
 
-    .line 281
+    .line 324
     iget-object v2, p0, Lone/me/mods/ModUpdater$ParsedVersion;->max:[I
 
     aget v2, v2, v1
@@ -618,32 +944,32 @@
 
     return p0
 
-    .line 280
+    .line 323
     :cond_42
     add-int/lit8 v1, v1, 0x1
 
     goto :goto_28
 
-    .line 283
+    .line 326
     :cond_45
     return v0
 .end method
 
 .method private static downloadAndInstall(Landroid/content/Context;Landroid/app/Activity;Ljava/lang/String;)V
-    .registers 19
+    .registers 20
 
-    .line 501
+    .line 592
     move-object/from16 v1, p0
 
     move-object/from16 v2, p1
 
-    if-eqz v1, :cond_b0
+    if-eqz v1, :cond_bc
 
     if-nez v2, :cond_a
 
-    goto/16 :goto_b0
+    goto/16 :goto_bc
 
-    .line 502
+    .line 593
     :cond_a
     invoke-static/range {p0 .. p1}, Lone/me/mods/ModUpdater;->showInstallPermissionDialogIfNeeded(Landroid/content/Context;Landroid/app/Activity;)Z
 
@@ -653,7 +979,7 @@
 
     return-void
 
-    .line 503
+    .line 594
     :cond_11
     sget-object v0, Lone/me/mods/ModUpdater;->sDownloading:Ljava/util/concurrent/atomic/AtomicBoolean;
 
@@ -667,7 +993,7 @@
 
     if-nez v0, :cond_25
 
-    .line 504
+    .line 595
     const-string v0, "\u0417\u0430\u0433\u0440\u0443\u0437\u043a\u0430 \u043e\u0431\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u044f \u0443\u0436\u0435 \u0432\u044b\u043f\u043e\u043b\u043d\u044f\u0435\u0442\u0441\u044f"
 
     invoke-static {v1, v0, v3}, Landroid/widget/Toast;->makeText(Landroid/content/Context;Ljava/lang/CharSequence;I)Landroid/widget/Toast;
@@ -676,10 +1002,10 @@
 
     invoke-virtual {v0}, Landroid/widget/Toast;->show()V
 
-    .line 505
+    .line 596
     return-void
 
-    .line 507
+    .line 598
     :cond_25
     invoke-virtual {v2}, Landroid/app/Activity;->getResources()Landroid/content/res/Resources;
 
@@ -691,64 +1017,60 @@
 
     iget v0, v0, Landroid/util/DisplayMetrics;->density:F
 
-    .line 508
+    .line 599
     new-instance v5, Landroid/widget/LinearLayout;
 
     invoke-direct {v5, v2}, Landroid/widget/LinearLayout;-><init>(Landroid/content/Context;)V
 
-    .line 509
+    .line 600
     invoke-virtual {v5, v4}, Landroid/widget/LinearLayout;->setOrientation(I)V
 
-    .line 510
+    .line 601
     const/high16 v6, 0x41a00000    # 20.0f
 
     mul-float/2addr v6, v0
 
     float-to-int v6, v6
 
-    .line 511
+    .line 602
     invoke-virtual {v5, v6, v6, v6, v6}, Landroid/widget/LinearLayout;->setPadding(IIII)V
 
-    .line 513
+    .line 604
     new-instance v14, Landroid/widget/ProgressBar;
 
-    const/4 v6, 0x0
+    const v6, 0x1010078
 
-    const v7, 0x1010078
+    const/4 v7, 0x0
 
-    invoke-direct {v14, v2, v6, v7}, Landroid/widget/ProgressBar;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
+    invoke-direct {v14, v2, v7, v6}, Landroid/widget/ProgressBar;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
 
-    .line 514
+    .line 605
     const/16 v6, 0x64
 
     invoke-virtual {v14, v6}, Landroid/widget/ProgressBar;->setMax(I)V
 
-    .line 515
+    .line 606
     invoke-virtual {v14, v4}, Landroid/widget/ProgressBar;->setIndeterminate(Z)V
 
-    .line 516
+    .line 607
     invoke-virtual {v5, v14}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
 
-    .line 518
+    .line 609
     new-instance v15, Landroid/widget/TextView;
 
     invoke-direct {v15, v2}, Landroid/widget/TextView;-><init>(Landroid/content/Context;)V
 
-    .line 519
+    .line 610
     const-string v4, "\u041f\u043e\u0434\u043a\u043b\u044e\u0447\u0435\u043d\u0438\u0435 \u043a GitHub..."
 
     invoke-virtual {v15, v4}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    .line 520
-    new-instance v4, Landroid/widget/LinearLayout$LayoutParams;
+    .line 611
+    invoke-static {}, Lone/me/mods/Mods;->lpMatchWrap()Landroid/widget/LinearLayout$LayoutParams;
 
-    const/4 v6, -0x1
+    move-result-object v4
 
-    const/4 v7, -0x2
-
-    invoke-direct {v4, v6, v7}, Landroid/widget/LinearLayout$LayoutParams;-><init>(II)V
-
-    .line 522
+    .line 612
     const/high16 v6, 0x41200000    # 10.0f
 
     mul-float/2addr v0, v6
@@ -757,92 +1079,114 @@
 
     iput v0, v4, Landroid/widget/LinearLayout$LayoutParams;->topMargin:I
 
-    .line 523
+    .line 613
     invoke-virtual {v15, v4}, Landroid/widget/TextView;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
-    .line 524
+    .line 614
     invoke-virtual {v5, v15}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
 
-    .line 526
+    .line 616
     new-instance v0, Ljava/util/concurrent/atomic/AtomicBoolean;
 
     invoke-direct {v0, v3}, Ljava/util/concurrent/atomic/AtomicBoolean;-><init>(Z)V
 
-    .line 527
-    new-instance v12, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda11;
+    .line 617
+    new-instance v3, Ljava/util/concurrent/atomic/AtomicReference;
 
-    invoke-direct {v12, v0}, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda11;-><init>(Ljava/util/concurrent/atomic/AtomicBoolean;)V
+    invoke-direct {v3, v7}, Ljava/util/concurrent/atomic/AtomicReference;-><init>(Ljava/lang/Object;)V
+
+    .line 618
+    new-instance v12, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda15;
+
+    invoke-direct {v12, v0, v3}, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda15;-><init>(Ljava/util/concurrent/atomic/AtomicBoolean;Ljava/util/concurrent/atomic/AtomicReference;)V
+
+    .line 627
+    const-string v11, "\u041e\u0442\u043c\u0435\u043d\u0430"
 
     const/4 v13, 0x0
 
+    move-object v4, v3
+
     const-string v3, "\u0417\u0430\u0433\u0440\u0443\u0437\u043a\u0430 whitemax.apk"
+
+    move-object v6, v4
 
     const/4 v4, 0x0
 
+    move-object v7, v6
+
     const/4 v6, 0x0
+
+    move-object v8, v7
 
     const/4 v7, 0x0
 
+    move-object v9, v8
+
     const/4 v8, 0x0
+
+    move-object v10, v9
 
     const/4 v9, 0x0
 
-    const/4 v10, 0x0
+    move-object/from16 v16, v10
 
-    const-string v11, "\u041e\u0442\u043c\u0435\u043d\u0430"
+    const/4 v10, 0x0
 
     invoke-static/range {v2 .. v13}, Lone/me/mods/Mods;->showNativeDialog(Landroid/app/Activity;Ljava/lang/String;Ljava/lang/CharSequence;Landroid/view/View;Ljava/lang/String;Ljava/lang/Runnable;ZLjava/lang/String;Ljava/lang/Runnable;Ljava/lang/String;Ljava/lang/Runnable;Z)Landroid/app/Dialog;
 
-    move-result-object v7
+    move-result-object v8
 
-    .line 537
-    if-eqz v7, :cond_92
+    .line 637
+    if-eqz v8, :cond_9c
 
-    .line 538
-    new-instance v2, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda12;
+    .line 638
+    new-instance v2, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda16;
 
-    invoke-direct {v2, v0}, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda12;-><init>(Ljava/util/concurrent/atomic/AtomicBoolean;)V
+    invoke-direct {v2, v12}, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda16;-><init>(Ljava/lang/Runnable;)V
 
-    invoke-virtual {v7, v2}, Landroid/app/Dialog;->setOnCancelListener(Landroid/content/DialogInterface$OnCancelListener;)V
+    invoke-virtual {v8, v2}, Landroid/app/Dialog;->setOnCancelListener(Landroid/content/DialogInterface$OnCancelListener;)V
 
-    .line 541
-    :cond_92
-    new-instance v4, Landroid/os/Handler;
+    .line 641
+    :cond_9c
+    new-instance v5, Landroid/os/Handler;
 
     invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
 
     move-result-object v2
 
-    invoke-direct {v4, v2}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
+    invoke-direct {v5, v2}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
 
-    .line 542
-    new-instance v9, Ljava/lang/Thread;
+    .line 642
+    new-instance v10, Ljava/lang/Thread;
 
     move-object v3, v0
 
-    new-instance v0, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda13;
+    new-instance v0, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda17;
 
-    move-object/from16 v8, p1
+    move-object/from16 v9, p1
 
     move-object/from16 v2, p2
 
-    move-object v5, v14
+    move-object v6, v14
 
-    move-object v6, v15
+    move-object v7, v15
 
-    invoke-direct/range {v0 .. v8}, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda13;-><init>(Landroid/content/Context;Ljava/lang/String;Ljava/util/concurrent/atomic/AtomicBoolean;Landroid/os/Handler;Landroid/widget/ProgressBar;Landroid/widget/TextView;Landroid/app/Dialog;Landroid/app/Activity;)V
+    move-object/from16 v4, v16
 
-    invoke-direct {v9, v0}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;)V
+    invoke-direct/range {v0 .. v9}, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda17;-><init>(Landroid/content/Context;Ljava/lang/String;Ljava/util/concurrent/atomic/AtomicBoolean;Ljava/util/concurrent/atomic/AtomicReference;Landroid/os/Handler;Landroid/widget/ProgressBar;Landroid/widget/TextView;Landroid/app/Dialog;Landroid/app/Activity;)V
 
-    .line 635
-    invoke-virtual {v9}, Ljava/lang/Thread;->start()V
+    invoke-direct {v10, v0}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;)V
 
-    .line 636
+    .line 759
+    invoke-virtual {v10}, Ljava/lang/Thread;->start()V
+
+    .line 760
     return-void
 
-    .line 501
-    :cond_b0
-    :goto_b0
+    .line 592
+    :cond_bc
+    :goto_bc
     return-void
 .end method
 
@@ -854,7 +1198,7 @@
         }
     .end annotation
 
-    .line 153
+    .line 164
     const-string v0, "whitemax.apk"
 
     const-string v1, "https://github.com/WhiteMAX-Mod/whitemaxmod/releases/latest/download/whitemax.apk"
@@ -868,12 +1212,12 @@
 
     move-result-object v3
 
-    .line 154
+    .line 165
     new-instance v4, Lorg/json/JSONObject;
 
     invoke-direct {v4, v3}, Lorg/json/JSONObject;-><init>(Ljava/lang/String;)V
 
-    .line 155
+    .line 166
     const-string v3, "tag_name"
 
     invoke-virtual {v4, v3, v2}, Lorg/json/JSONObject;->optString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
@@ -884,7 +1228,7 @@
 
     move-result-object v3
 
-    .line 156
+    .line 167
     invoke-virtual {v3}, Ljava/lang/String;->isEmpty()Z
 
     move-result v5
@@ -904,7 +1248,7 @@
 
     move-result-object v3
 
-    .line 157
+    .line 168
     :cond_2b
     const-string v5, "body"
 
@@ -912,22 +1256,22 @@
 
     move-result-object v5
 
-    .line 158
+    .line 169
     nop
 
-    .line 159
+    .line 170
     const-string v7, "assets"
 
     invoke-virtual {v4, v7}, Lorg/json/JSONObject;->optJSONArray(Ljava/lang/String;)Lorg/json/JSONArray;
 
     move-result-object v4
 
-    .line 160
+    .line 171
     const/4 v7, 0x0
 
     if-eqz v4, :cond_6f
 
-    .line 161
+    .line 172
     move-object v9, v2
 
     move v8, v7
@@ -939,17 +1283,17 @@
 
     if-ge v8, v10, :cond_70
 
-    .line 162
+    .line 173
     invoke-virtual {v4, v8}, Lorg/json/JSONArray;->getJSONObject(I)Lorg/json/JSONObject;
 
     move-result-object v10
 
-    .line 163
+    .line 174
     invoke-virtual {v10, v6, v2}, Lorg/json/JSONObject;->optString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v11
 
-    .line 164
+    .line 175
     invoke-virtual {v0, v11}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
 
     move-result v12
@@ -970,7 +1314,7 @@
 
     if-eqz v12, :cond_6c
 
-    .line 165
+    .line 176
     :cond_5f
     const-string v9, "browser_download_url"
 
@@ -978,7 +1322,7 @@
 
     move-result-object v9
 
-    .line 166
+    .line 177
     invoke-virtual {v0, v11}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
 
     move-result v10
@@ -987,17 +1331,17 @@
 
     goto :goto_70
 
-    .line 161
+    .line 172
     :cond_6c
     add-int/lit8 v8, v8, 0x1
 
     goto :goto_3d
 
-    .line 160
+    .line 171
     :cond_6f
     move-object v9, v2
 
-    .line 170
+    .line 181
     :cond_70
     :goto_70
     invoke-virtual {v9}, Ljava/lang/String;->isEmpty()Z
@@ -1008,7 +1352,7 @@
 
     move-object v9, v1
 
-    .line 171
+    .line 182
     :cond_77
     new-instance v0, Lone/me/mods/ModUpdater$ReleaseInfo;
 
@@ -1018,23 +1362,23 @@
 
     return-object v0
 
-    .line 172
+    .line 183
     :catch_7d
     move-exception v0
 
-    .line 174
+    .line 185
     invoke-static {}, Lone/me/mods/ModUpdater;->resolveLatestTagRedirect()Ljava/lang/String;
 
     move-result-object v3
 
-    .line 175
+    .line 186
     invoke-virtual {v3}, Ljava/lang/String;->isEmpty()Z
 
     move-result v4
 
     if-nez v4, :cond_8f
 
-    .line 176
+    .line 187
     new-instance v0, Lone/me/mods/ModUpdater$ReleaseInfo;
 
     const/4 v4, 0x1
@@ -1043,7 +1387,7 @@
 
     return-object v0
 
-    .line 175
+    .line 186
     :cond_8f
     throw v0
 .end method
@@ -1051,7 +1395,7 @@
 .method private static firstInt(Ljava/lang/String;)I
     .registers 3
 
-    .line 237
+    .line 265
     const/4 v0, 0x0
 
     if-eqz p0, :cond_1b
@@ -1064,7 +1408,7 @@
 
     goto :goto_1b
 
-    .line 238
+    .line 266
     :cond_a
     const/16 v1, 0x2e
 
@@ -1072,7 +1416,7 @@
 
     move-result v1
 
-    .line 239
+    .line 267
     if-ltz v1, :cond_16
 
     invoke-virtual {p0, v0, v1}, Ljava/lang/String;->substring(II)Ljava/lang/String;
@@ -1086,7 +1430,7 @@
 
     return p0
 
-    .line 237
+    .line 265
     :cond_1b
     :goto_1b
     return v0
@@ -1095,22 +1439,32 @@
 .method public static forceUpdate(Landroid/content/Context;Landroid/app/Activity;)V
     .registers 5
 
-    .line 134
-    if-eqz p0, :cond_7
+    .line 144
+    invoke-static {}, Lone/me/mods/Mods;->isPanicActive()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_7
+
+    return-void
+
+    .line 145
+    :cond_7
+    if-eqz p0, :cond_e
 
     invoke-virtual {p0}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
 
     move-result-object p0
 
-    goto :goto_b
+    goto :goto_12
 
-    :cond_7
+    :cond_e
     invoke-static {}, Lone/me/mods/Mods;->getAppContext()Landroid/content/Context;
 
     move-result-object p0
 
-    .line 135
-    :goto_b
+    .line 146
+    :goto_12
     new-instance v0, Landroid/os/Handler;
 
     invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
@@ -1119,42 +1473,42 @@
 
     invoke-direct {v0, v1}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
 
-    .line 136
-    if-eqz p0, :cond_1e
+    .line 147
+    if-eqz p0, :cond_25
 
-    .line 137
-    new-instance v1, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda2;
+    .line 148
+    new-instance v1, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda7;
 
-    invoke-direct {v1, p0}, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda2;-><init>(Landroid/content/Context;)V
+    invoke-direct {v1, p0}, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda7;-><init>(Landroid/content/Context;)V
 
     invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
-    .line 139
-    :cond_1e
+    .line 150
+    :cond_25
     new-instance v1, Ljava/lang/Thread;
 
-    new-instance v2, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda3;
+    new-instance v2, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda8;
 
-    invoke-direct {v2, v0, p0, p1}, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda3;-><init>(Landroid/os/Handler;Landroid/content/Context;Landroid/app/Activity;)V
+    invoke-direct {v2, v0, p0, p1}, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda8;-><init>(Landroid/os/Handler;Landroid/content/Context;Landroid/app/Activity;)V
 
     invoke-direct {v1, v2}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;)V
 
-    .line 148
+    .line 159
     invoke-virtual {v1}, Ljava/lang/Thread;->start()V
 
-    .line 149
+    .line 160
     return-void
 .end method
 
 .method private static httpGetText(Ljava/lang/String;)Ljava/lang/String;
-    .registers 6
+    .registers 8
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/lang/Exception;
         }
     .end annotation
 
-    .line 204
+    .line 215
     new-instance v0, Ljava/net/URL;
 
     invoke-direct {v0, p0}, Ljava/net/URL;-><init>(Ljava/lang/String;)V
@@ -1165,157 +1519,179 @@
 
     check-cast p0, Ljava/net/HttpURLConnection;
 
-    .line 206
+    .line 217
     const/16 v0, 0x2ee0
 
     :try_start_d
     invoke-virtual {p0, v0}, Ljava/net/HttpURLConnection;->setConnectTimeout(I)V
 
-    .line 207
+    .line 218
     const/16 v0, 0x3a98
 
     invoke-virtual {p0, v0}, Ljava/net/HttpURLConnection;->setReadTimeout(I)V
 
-    .line 208
+    .line 219
     const-string v0, "Accept"
 
     const-string v1, "application/vnd.github+json"
 
     invoke-virtual {p0, v0, v1}, Ljava/net/HttpURLConnection;->setRequestProperty(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 209
+    .line 220
     const-string v0, "User-Agent"
 
-    const-string v1, "WhiteMAX-Mod/2.0.0-26.45.0"
+    const-string v1, "WhiteMAX-Mod/2.0.1-26.45.0"
 
     invoke-virtual {p0, v0, v1}, Ljava/net/HttpURLConnection;->setRequestProperty(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 210
+    .line 221
     invoke-virtual {p0}, Ljava/net/HttpURLConnection;->getResponseCode()I
 
     move-result v0
 
-    .line 211
+    .line 222
     const/16 v1, 0xc8
 
-    if-lt v0, v1, :cond_70
+    if-lt v0, v1, :cond_7e
 
     const/16 v1, 0x12c
 
-    if-ge v0, v1, :cond_70
+    if-ge v0, v1, :cond_7e
 
-    .line 214
+    .line 225
     invoke-virtual {p0}, Ljava/net/HttpURLConnection;->getInputStream()Ljava/io/InputStream;
 
     move-result-object v0
     :try_end_33
-    .catchall {:try_start_d .. :try_end_33} :catchall_89
+    .catchall {:try_start_d .. :try_end_33} :catchall_97
 
     :try_start_33
     new-instance v1, Ljava/io/ByteArrayOutputStream;
 
     invoke-direct {v1}, Ljava/io/ByteArrayOutputStream;-><init>()V
     :try_end_38
-    .catchall {:try_start_33 .. :try_end_38} :catchall_64
+    .catchall {:try_start_33 .. :try_end_38} :catchall_72
 
-    .line 215
+    .line 226
     const/16 v2, 0x2000
 
     :try_start_3a
     new-array v2, v2, [B
 
-    .line 217
-    :goto_3c
+    .line 228
+    const/4 v3, 0x0
+
+    move v4, v3
+
+    .line 229
+    :goto_3e
     invoke-virtual {v0, v2}, Ljava/io/InputStream;->read([B)I
 
-    move-result v3
+    move-result v5
 
-    const/4 v4, -0x1
+    const/4 v6, -0x1
 
-    if-eq v3, v4, :cond_48
+    if-eq v5, v6, :cond_56
 
-    const/4 v4, 0x0
+    .line 230
+    add-int/2addr v4, v5
 
-    invoke-virtual {v1, v2, v4, v3}, Ljava/io/ByteArrayOutputStream;->write([BII)V
+    .line 231
+    const/high16 v6, 0x200000
 
-    goto :goto_3c
+    if-gt v4, v6, :cond_4e
 
-    .line 218
-    :cond_48
+    .line 234
+    invoke-virtual {v1, v2, v3, v5}, Ljava/io/ByteArrayOutputStream;->write([BII)V
+
+    goto :goto_3e
+
+    .line 232
+    :cond_4e
+    new-instance v2, Ljava/lang/RuntimeException;
+
+    const-string v3, "\u041e\u0442\u0432\u0435\u0442 \u0441\u0435\u0440\u0432\u0435\u0440\u0430 \u0441\u043b\u0438\u0448\u043a\u043e\u043c \u0431\u043e\u043b\u044c\u0448\u043e\u0439 (>2 \u041c\u0411)"
+
+    invoke-direct {v2, v3}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
+
+    throw v2
+
+    .line 236
+    :cond_56
     const-string v2, "UTF-8"
 
     invoke-virtual {v1, v2}, Ljava/io/ByteArrayOutputStream;->toString(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
-    :try_end_4e
-    .catchall {:try_start_3a .. :try_end_4e} :catchall_5a
+    :try_end_5c
+    .catchall {:try_start_3a .. :try_end_5c} :catchall_68
 
-    .line 219
-    :try_start_4e
+    .line 237
+    :try_start_5c
     invoke-virtual {v1}, Ljava/io/ByteArrayOutputStream;->close()V
-    :try_end_51
-    .catchall {:try_start_4e .. :try_end_51} :catchall_64
+    :try_end_5f
+    .catchall {:try_start_5c .. :try_end_5f} :catchall_72
 
-    if-eqz v0, :cond_56
+    if-eqz v0, :cond_64
 
-    :try_start_53
+    :try_start_61
     invoke-virtual {v0}, Ljava/io/InputStream;->close()V
-    :try_end_56
-    .catchall {:try_start_53 .. :try_end_56} :catchall_89
+    :try_end_64
+    .catchall {:try_start_61 .. :try_end_64} :catchall_97
 
-    .line 221
-    :cond_56
+    .line 239
+    :cond_64
     invoke-virtual {p0}, Ljava/net/HttpURLConnection;->disconnect()V
 
-    .line 218
+    .line 236
     return-object v2
 
-    .line 214
-    :catchall_5a
+    .line 225
+    :catchall_68
     move-exception v2
 
-    :try_start_5b
+    :try_start_69
     invoke-virtual {v1}, Ljava/io/ByteArrayOutputStream;->close()V
-    :try_end_5e
-    .catchall {:try_start_5b .. :try_end_5e} :catchall_5f
+    :try_end_6c
+    .catchall {:try_start_69 .. :try_end_6c} :catchall_6d
 
-    goto :goto_63
+    goto :goto_71
 
-    :catchall_5f
+    :catchall_6d
     move-exception v1
 
-    :try_start_60
+    :try_start_6e
     invoke-virtual {v2, v1}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
 
-    :goto_63
+    :goto_71
     throw v2
-    :try_end_64
-    .catchall {:try_start_60 .. :try_end_64} :catchall_64
+    :try_end_72
+    .catchall {:try_start_6e .. :try_end_72} :catchall_72
 
-    :catchall_64
+    :catchall_72
     move-exception v1
 
-    if-eqz v0, :cond_6f
+    if-eqz v0, :cond_7d
 
-    :try_start_67
+    :try_start_75
     invoke-virtual {v0}, Ljava/io/InputStream;->close()V
-    :try_end_6a
-    .catchall {:try_start_67 .. :try_end_6a} :catchall_6b
+    :try_end_78
+    .catchall {:try_start_75 .. :try_end_78} :catchall_79
 
-    goto :goto_6f
+    goto :goto_7d
 
-    :catchall_6b
+    :catchall_79
     move-exception v0
 
-    :try_start_6c
+    :try_start_7a
     invoke-virtual {v1, v0}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
 
-    :cond_6f
-    :goto_6f
+    :cond_7d
+    :goto_7d
     throw v1
 
-    .line 212
-    :cond_70
+    .line 223
+    :cond_7e
     new-instance v1, Ljava/lang/RuntimeException;
 
     new-instance v2, Ljava/lang/StringBuilder;
@@ -1339,23 +1715,34 @@
     invoke-direct {v1, v0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
 
     throw v1
-    :try_end_89
-    .catchall {:try_start_6c .. :try_end_89} :catchall_89
+    :try_end_97
+    .catchall {:try_start_7a .. :try_end_97} :catchall_97
 
-    .line 221
-    :catchall_89
+    .line 239
+    :catchall_97
     move-exception v0
 
     invoke-virtual {p0}, Ljava/net/HttpURLConnection;->disconnect()V
 
-    .line 222
+    .line 240
     throw v0
+.end method
+
+.method private static isActivityAlive(Landroid/app/Activity;)Z
+    .registers 1
+
+    .line 88
+    invoke-static {p0}, Lone/me/mods/Mods;->isActivityAlive(Landroid/app/Activity;)Z
+
+    move-result p0
+
+    return p0
 .end method
 
 .method static synthetic lambda$checkForUpdates$0(Landroid/content/Context;)V
     .registers 3
 
-    .line 78
+    .line 99
     const-string v0, "\u041f\u0440\u043e\u0432\u0435\u0440\u043a\u0430 \u043e\u0431\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u0439 \u043d\u0430 GitHub..."
 
     const/4 v1, 0x0
@@ -1369,16 +1756,16 @@
     return-void
 .end method
 
-.method static synthetic lambda$checkForUpdates$1(Landroid/os/Handler;ZLandroid/content/Context;Landroid/app/Activity;)V
+.method static synthetic lambda$checkForUpdates$1(Landroid/os/Handler;Landroid/content/Context;Landroid/app/Activity;Z)V
     .registers 10
 
-    .line 82
+    .line 103
     :try_start_0
     invoke-static {}, Lone/me/mods/ModUpdater;->fetchLatestRelease()Lone/me/mods/ModUpdater$ReleaseInfo;
 
     move-result-object v0
 
-    .line 83
+    .line 104
     const-string v1, "UPDATE"
 
     iget-object v2, v0, Lone/me/mods/ModUpdater$ReleaseInfo;->version:Ljava/lang/String;
@@ -1399,7 +1786,7 @@
 
     move-result-object v2
 
-    const-string v4, ", local=2.0.0-26.45.0, fallback="
+    const-string v4, ", local=2.0.1-26.45.0, fallback="
 
     invoke-virtual {v2, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -1415,45 +1802,55 @@
 
     invoke-static {v1, v2}, Lone/me/mods/ModDebugTools;->log(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 84
-    new-instance v1, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda14;
+    .line 105
+    new-instance v1, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda5;
 
-    invoke-direct {v1, v0, p1, p2, p3}, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda14;-><init>(Lone/me/mods/ModUpdater$ReleaseInfo;ZLandroid/content/Context;Landroid/app/Activity;)V
+    invoke-direct {v1, v0, p1, p2, p3}, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda5;-><init>(Lone/me/mods/ModUpdater$ReleaseInfo;Landroid/content/Context;Landroid/app/Activity;Z)V
 
     invoke-virtual {p0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
     :try_end_32
     .catchall {:try_start_0 .. :try_end_32} :catchall_33
 
-    .line 129
+    .line 139
     goto :goto_3e
 
-    .line 110
+    .line 129
     :catchall_33
     move-exception v0
 
-    .line 111
-    if-nez p1, :cond_3e
-
-    .line 112
-    new-instance p1, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda15;
-
-    invoke-direct {p1, p3, v0, p2}, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda15;-><init>(Landroid/app/Activity;Ljava/lang/Throwable;Landroid/content/Context;)V
-
-    invoke-virtual {p0, p1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
-
     .line 130
+    if-nez p3, :cond_3e
+
+    .line 131
+    new-instance p3, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda6;
+
+    invoke-direct {p3, p2, v0, p1}, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda6;-><init>(Landroid/app/Activity;Ljava/lang/Throwable;Landroid/content/Context;)V
+
+    invoke-virtual {p0, p3}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+
+    .line 140
     :cond_3e
     :goto_3e
     return-void
 .end method
 
-.method static synthetic lambda$checkForUpdates$2(Lone/me/mods/ModUpdater$ReleaseInfo;ZLandroid/content/Context;Landroid/app/Activity;)V
+.method static synthetic lambda$checkForUpdates$2(Lone/me/mods/ModUpdater$ReleaseInfo;Landroid/content/Context;Landroid/app/Activity;Z)V
     .registers 16
 
-    .line 85
+    .line 106
+    invoke-static {}, Lone/me/mods/Mods;->isPanicActive()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_7
+
+    return-void
+
+    .line 107
+    :cond_7
     iget-object v0, p0, Lone/me/mods/ModUpdater$ReleaseInfo;->version:Ljava/lang/String;
 
-    const-string v1, "2.0.0-26.45.0"
+    const-string v1, "2.0.1-26.45.0"
 
     invoke-static {v0, v1}, Lone/me/mods/ModUpdater;->compareVersions(Ljava/lang/String;Ljava/lang/String;)I
 
@@ -1461,17 +1858,17 @@
 
     const/4 v1, 0x0
 
-    if-lez v0, :cond_d
+    if-lez v0, :cond_14
 
     const/4 v0, 0x1
 
-    goto :goto_e
+    goto :goto_15
 
-    :cond_d
+    :cond_14
     move v0, v1
 
-    .line 86
-    :goto_e
+    .line 108
+    :goto_15
     iget-object v2, p0, Lone/me/mods/ModUpdater$ReleaseInfo;->version:Ljava/lang/String;
 
     new-instance v3, Ljava/lang/StringBuilder;
@@ -1488,7 +1885,7 @@
 
     move-result-object v2
 
-    const-string v3, ", 2.0.0-26.45.0) -> newer="
+    const-string v3, ", 2.0.1-26.45.0) -> newer="
 
     invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -1506,51 +1903,42 @@
 
     invoke-static {v3, v2}, Lone/me/mods/ModDebugTools;->log(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 87
-    if-eqz v0, :cond_3d
+    .line 109
+    if-eqz v0, :cond_3f
 
-    .line 88
-    if-eqz p1, :cond_39
-
-    .line 89
-    invoke-static {p2}, Lone/me/mods/Mods;->markUpdatePromptShown(Landroid/content/Context;)V
-
-    .line 91
-    :cond_39
-    invoke-static {p2, p3, p0, v1}, Lone/me/mods/ModUpdater;->showUpdateDialog(Landroid/content/Context;Landroid/app/Activity;Lone/me/mods/ModUpdater$ReleaseInfo;Z)V
+    .line 110
+    invoke-static {p1, p2, p0, v1}, Lone/me/mods/ModUpdater;->showUpdateDialog(Landroid/content/Context;Landroid/app/Activity;Lone/me/mods/ModUpdater$ReleaseInfo;Z)V
 
     goto :goto_a0
 
-    .line 92
-    :cond_3d
-    if-nez p1, :cond_a0
+    .line 111
+    :cond_3f
+    if-nez p3, :cond_a0
 
-    .line 93
+    .line 112
+    invoke-static {p2}, Lone/me/mods/ModUpdater;->isActivityAlive(Landroid/app/Activity;)Z
+
+    move-result p3
+
     if-eqz p3, :cond_95
 
-    invoke-virtual {p3}, Landroid/app/Activity;->isFinishing()Z
-
-    move-result p1
-
-    if-nez p1, :cond_95
-
-    .line 94
+    .line 113
     nop
 
-    .line 98
-    iget-object p1, p0, Lone/me/mods/ModUpdater$ReleaseInfo;->version:Ljava/lang/String;
+    .line 117
+    iget-object p3, p0, Lone/me/mods/ModUpdater$ReleaseInfo;->version:Ljava/lang/String;
 
-    if-eqz p1, :cond_6a
+    if-eqz p3, :cond_6a
 
-    iget-object p1, p0, Lone/me/mods/ModUpdater$ReleaseInfo;->version:Ljava/lang/String;
+    iget-object p3, p0, Lone/me/mods/ModUpdater$ReleaseInfo;->version:Ljava/lang/String;
 
-    invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
+    invoke-virtual {p3}, Ljava/lang/String;->isEmpty()Z
 
-    move-result p1
+    move-result p3
 
-    if-nez p1, :cond_6a
+    if-nez p3, :cond_6a
 
-    iget-object p1, p0, Lone/me/mods/ModUpdater$ReleaseInfo;->version:Ljava/lang/String;
+    iget-object p3, p0, Lone/me/mods/ModUpdater$ReleaseInfo;->version:Ljava/lang/String;
 
     new-instance v0, Ljava/lang/StringBuilder;
 
@@ -1562,43 +1950,43 @@
 
     move-result-object v0
 
-    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, p3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    move-result-object p1
+    move-result-object p3
 
-    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {p3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object p1
+    move-result-object p3
 
     goto :goto_6c
 
     :cond_6a
-    const-string p1, ""
+    const-string p3, ""
 
     :goto_6c
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v1, "\u0423\u0441\u0442\u0430\u043d\u043e\u0432\u043b\u0435\u043d\u0430 \u0430\u043a\u0442\u0443\u0430\u043b\u044c\u043d\u0430\u044f \u0432\u0435\u0440\u0441\u0438\u044f WhiteMAX 2.0.0-26.45.0"
+    const-string v1, "\u0423\u0441\u0442\u0430\u043d\u043e\u0432\u043b\u0435\u043d\u0430 \u0430\u043a\u0442\u0443\u0430\u043b\u044c\u043d\u0430\u044f \u0432\u0435\u0440\u0441\u0438\u044f WhiteMAX 2.0.1-26.45.0"
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
-    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, p3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    move-result-object p1
+    move-result-object p3
 
-    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {p3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v2
 
     new-instance v8, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda9;
 
-    invoke-direct {v8, p2, p3, p0}, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda9;-><init>(Landroid/content/Context;Landroid/app/Activity;Lone/me/mods/ModUpdater$ReleaseInfo;)V
+    invoke-direct {v8, p1, p2, p0}, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda9;-><init>(Landroid/content/Context;Landroid/app/Activity;Lone/me/mods/ModUpdater$ReleaseInfo;)V
 
-    .line 94
+    .line 113
     const-string v1, "\u041e\u0431\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u044f"
 
     const/4 v3, 0x0
@@ -1617,26 +2005,26 @@
 
     const/4 v11, 0x1
 
-    move-object v0, p3
+    move-object v0, p2
 
     invoke-static/range {v0 .. v11}, Lone/me/mods/Mods;->showNativeDialog(Landroid/app/Activity;Ljava/lang/String;Ljava/lang/CharSequence;Landroid/view/View;Ljava/lang/String;Ljava/lang/Runnable;ZLjava/lang/String;Ljava/lang/Runnable;Ljava/lang/String;Ljava/lang/Runnable;Z)Landroid/app/Dialog;
 
     goto :goto_a0
 
-    .line 105
+    .line 124
     :cond_95
-    if-eqz p2, :cond_a0
+    if-eqz p1, :cond_a0
 
-    .line 106
-    const-string p0, "\u041e\u0431\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u0439 \u043d\u0435\u0442 (2.0.0-26.45.0)"
+    .line 125
+    const-string p0, "\u041e\u0431\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u0439 \u043d\u0435\u0442 (2.0.1-26.45.0)"
 
-    invoke-static {p2, p0, v1}, Landroid/widget/Toast;->makeText(Landroid/content/Context;Ljava/lang/CharSequence;I)Landroid/widget/Toast;
+    invoke-static {p1, p0, v1}, Landroid/widget/Toast;->makeText(Landroid/content/Context;Ljava/lang/CharSequence;I)Landroid/widget/Toast;
 
     move-result-object p0
 
     invoke-virtual {p0}, Landroid/widget/Toast;->show()V
 
-    .line 109
+    .line 128
     :cond_a0
     :goto_a0
     return-void
@@ -1645,7 +2033,7 @@
 .method static synthetic lambda$checkForUpdates$3(Landroid/content/Context;Landroid/app/Activity;Lone/me/mods/ModUpdater$ReleaseInfo;)V
     .registers 4
 
-    .line 101
+    .line 120
     const/4 v0, 0x1
 
     invoke-static {p0, p1, p2, v0}, Lone/me/mods/ModUpdater;->showUpdateDialog(Landroid/content/Context;Landroid/app/Activity;Lone/me/mods/ModUpdater$ReleaseInfo;Z)V
@@ -1654,61 +2042,35 @@
 .end method
 
 .method static synthetic lambda$checkForUpdates$4(Landroid/app/Activity;Ljava/lang/Throwable;Landroid/content/Context;)V
-    .registers 15
+    .registers 4
 
-    .line 113
-    if-eqz p0, :cond_22
-
-    invoke-virtual {p0}, Landroid/app/Activity;->isFinishing()Z
+    .line 132
+    invoke-static {p0}, Lone/me/mods/ModUpdater;->isActivityAlive(Landroid/app/Activity;)Z
 
     move-result v0
 
-    if-nez v0, :cond_22
+    if-eqz v0, :cond_14
 
-    .line 114
-    nop
-
-    .line 117
+    .line 133
     invoke-virtual {p1}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
 
     move-result-object p1
 
     invoke-static {p1}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
 
-    move-result-object v2
+    move-result-object p1
 
-    .line 114
-    const-string v1, "\u041e\u0448\u0438\u0431\u043a\u0430 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0438 \u043e\u0431\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u0439"
+    const-string p2, "\u041e\u0448\u0438\u0431\u043a\u0430 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0438 \u043e\u0431\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u0439"
 
-    const/4 v3, 0x0
+    invoke-static {p0, p2, p1}, Lone/me/mods/Mods;->showAlert(Landroid/app/Activity;Ljava/lang/String;Ljava/lang/CharSequence;)Landroid/app/Dialog;
 
-    const-string v4, "OK"
+    goto :goto_35
 
-    const/4 v5, 0x0
+    .line 134
+    :cond_14
+    if-eqz p2, :cond_35
 
-    const/4 v6, 0x0
-
-    const/4 v7, 0x0
-
-    const/4 v8, 0x0
-
-    const/4 v9, 0x0
-
-    const/4 v10, 0x0
-
-    const/4 v11, 0x1
-
-    move-object v0, p0
-
-    invoke-static/range {v0 .. v11}, Lone/me/mods/Mods;->showNativeDialog(Landroid/app/Activity;Ljava/lang/String;Ljava/lang/CharSequence;Landroid/view/View;Ljava/lang/String;Ljava/lang/Runnable;ZLjava/lang/String;Ljava/lang/Runnable;Ljava/lang/String;Ljava/lang/Runnable;Z)Landroid/app/Dialog;
-
-    goto :goto_43
-
-    .line 124
-    :cond_22
-    if-eqz p2, :cond_43
-
-    .line 125
+    .line 135
     invoke-virtual {p1}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
 
     move-result-object p0
@@ -1739,684 +2101,1031 @@
 
     invoke-virtual {p0}, Landroid/widget/Toast;->show()V
 
-    .line 127
-    :cond_43
-    :goto_43
+    .line 137
+    :cond_35
+    :goto_35
     return-void
 .end method
 
-.method static synthetic lambda$downloadAndInstall$0(Ljava/util/concurrent/atomic/AtomicBoolean;)V
-    .registers 2
+.method static synthetic lambda$downloadAndInstall$0(Ljava/util/concurrent/atomic/AtomicBoolean;Ljava/util/concurrent/atomic/AtomicReference;)V
+    .registers 3
 
-    .line 534
+    .line 619
     const/4 v0, 0x1
 
     invoke-virtual {p0, v0}, Ljava/util/concurrent/atomic/AtomicBoolean;->set(Z)V
 
+    .line 620
+    new-instance p0, Ljava/lang/Thread;
+
+    new-instance v0, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda1;
+
+    invoke-direct {v0, p1}, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda1;-><init>(Ljava/util/concurrent/atomic/AtomicReference;)V
+
+    const-string p1, "whitemax-dl-cancel"
+
+    invoke-direct {p0, v0, p1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;Ljava/lang/String;)V
+
+    .line 625
+    invoke-virtual {p0}, Ljava/lang/Thread;->start()V
+
+    .line 626
     return-void
 .end method
 
-.method static synthetic lambda$downloadAndInstall$1(Ljava/util/concurrent/atomic/AtomicBoolean;Landroid/content/DialogInterface;)V
+.method static synthetic lambda$downloadAndInstall$1(Ljava/util/concurrent/atomic/AtomicReference;)V
     .registers 2
 
-    .line 538
-    const/4 p1, 0x1
+    .line 621
+    const/4 v0, 0x0
 
-    invoke-virtual {p0, p1}, Ljava/util/concurrent/atomic/AtomicBoolean;->set(Z)V
+    invoke-virtual {p0, v0}, Ljava/util/concurrent/atomic/AtomicReference;->getAndSet(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Ljava/net/HttpURLConnection;
+
+    .line 622
+    if-eqz p0, :cond_e
+
+    .line 623
+    :try_start_9
+    invoke-virtual {p0}, Ljava/net/HttpURLConnection;->disconnect()V
+    :try_end_c
+    .catchall {:try_start_9 .. :try_end_c} :catchall_d
+
+    goto :goto_e
+
+    :catchall_d
+    move-exception p0
+
+    .line 625
+    :cond_e
+    :goto_e
+    return-void
+.end method
+
+.method static synthetic lambda$downloadAndInstall$2(Ljava/lang/Runnable;Landroid/content/DialogInterface;)V
+    .registers 2
+
+    .line 638
+    invoke-interface {p0}, Ljava/lang/Runnable;->run()V
 
     return-void
 .end method
 
-.method static synthetic lambda$downloadAndInstall$2(Landroid/content/Context;Ljava/lang/String;Ljava/util/concurrent/atomic/AtomicBoolean;Landroid/os/Handler;Landroid/widget/ProgressBar;Landroid/widget/TextView;Landroid/app/Dialog;Landroid/app/Activity;)V
-    .registers 29
+.method static synthetic lambda$downloadAndInstall$3(Landroid/content/Context;Ljava/lang/String;Ljava/util/concurrent/atomic/AtomicBoolean;Ljava/util/concurrent/atomic/AtomicReference;Landroid/os/Handler;Landroid/widget/ProgressBar;Landroid/widget/TextView;Landroid/app/Dialog;Landroid/app/Activity;)V
+    .registers 33
 
-    .line 543
+    .line 643
     move-object/from16 v1, p3
 
-    move-object/from16 v2, p6
+    move-object/from16 v2, p4
 
-    move-object/from16 v3, p7
-
-    .line 544
-    new-instance v4, Ljava/io/File;
+    .line 644
+    new-instance v3, Ljava/io/File;
 
     invoke-virtual/range {p0 .. p0}, Landroid/content/Context;->getFilesDir()Ljava/io/File;
 
     move-result-object v0
 
-    const-string v5, "whitemax_update.tmp"
+    const-string v4, "whitemax_update.tmp"
 
-    invoke-direct {v4, v0, v5}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
+    invoke-direct {v3, v0, v4}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
 
-    .line 545
-    new-instance v0, Ljava/io/File;
+    .line 645
+    new-instance v10, Ljava/io/File;
 
     invoke-virtual/range {p0 .. p0}, Landroid/content/Context;->getFilesDir()Ljava/io/File;
 
-    move-result-object v5
+    move-result-object v0
 
-    const-string v6, "whitemax.apk"
+    const-string v4, "whitemax.apk"
 
-    invoke-direct {v0, v5, v6}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
+    invoke-direct {v10, v0, v4}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
 
-    .line 547
+    .line 647
     nop
 
-    .line 548
-    const/4 v5, 0x0
+    .line 648
+    const/4 v4, 0x0
 
-    move-object/from16 v6, p1
+    move-object/from16 v0, p1
 
-    move v7, v5
+    move v5, v4
 
-    :goto_21
-    const/16 v8, 0x8
+    :goto_1f
+    const/16 v6, 0x8
 
-    const/4 v9, 0x0
+    const/4 v11, 0x0
 
-    if-ge v7, v8, :cond_9f
+    if-ge v5, v6, :cond_cb
 
-    .line 549
-    :try_start_26
-    new-instance v8, Ljava/net/URL;
-
-    invoke-direct {v8, v6}, Ljava/net/URL;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {v8}, Ljava/net/URL;->openConnection()Ljava/net/URLConnection;
-
-    move-result-object v8
-
-    check-cast v8, Ljava/net/HttpURLConnection;
-    :try_end_31
-    .catchall {:try_start_26 .. :try_end_31} :catchall_9c
-
-    .line 550
-    :try_start_31
-    invoke-virtual {v8, v5}, Ljava/net/HttpURLConnection;->setInstanceFollowRedirects(Z)V
-
-    .line 551
-    const/16 v10, 0x3a98
-
-    invoke-virtual {v8, v10}, Ljava/net/HttpURLConnection;->setConnectTimeout(I)V
-
-    .line 552
-    const/16 v10, 0x7530
-
-    invoke-virtual {v8, v10}, Ljava/net/HttpURLConnection;->setReadTimeout(I)V
-
-    .line 553
-    const-string v10, "User-Agent"
-
-    const-string v11, "WhiteMAX-Mod/2.0.0-26.45.0"
-
-    invoke-virtual {v8, v10, v11}, Ljava/net/HttpURLConnection;->setRequestProperty(Ljava/lang/String;Ljava/lang/String;)V
-
-    .line 554
-    invoke-virtual {v8}, Ljava/net/HttpURLConnection;->getResponseCode()I
-
-    move-result v10
-
-    .line 555
-    const/16 v11, 0x12c
-
-    if-lt v10, v11, :cond_77
-
-    const/16 v12, 0x190
-
-    if-ge v10, v12, :cond_77
-
-    .line 556
-    const-string v10, "Location"
-
-    invoke-virtual {v8, v10}, Ljava/net/HttpURLConnection;->getHeaderField(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v10
-
-    .line 557
-    invoke-virtual {v8}, Ljava/net/HttpURLConnection;->disconnect()V
-    :try_end_5a
-    .catchall {:try_start_31 .. :try_end_5a} :catchall_98
-
-    .line 558
-    nop
-
-    .line 559
-    if-eqz v10, :cond_6f
-
-    .line 560
-    :try_start_5d
-    new-instance v8, Ljava/net/URL;
-
-    new-instance v11, Ljava/net/URL;
-
-    invoke-direct {v11, v6}, Ljava/net/URL;-><init>(Ljava/lang/String;)V
-
-    invoke-direct {v8, v11, v10}, Ljava/net/URL;-><init>(Ljava/net/URL;Ljava/lang/String;)V
-
-    invoke-virtual {v8}, Ljava/net/URL;->toString()Ljava/lang/String;
-
-    move-result-object v6
-
-    .line 561
-    nop
-
-    .line 548
-    add-int/lit8 v7, v7, 0x1
-
-    goto :goto_21
-
-    .line 559
-    :cond_6f
-    new-instance v0, Ljava/lang/RuntimeException;
-
-    const-string v6, "\u041f\u0443\u0441\u0442\u043e\u0439 redirect Location"
-
-    invoke-direct {v0, v6}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
-
-    throw v0
-    :try_end_77
-    .catchall {:try_start_5d .. :try_end_77} :catchall_9c
-
-    .line 563
-    :cond_77
-    const/16 v6, 0xc8
-
-    if-lt v10, v6, :cond_7f
-
-    if-ge v10, v11, :cond_7f
-
-    move-object v9, v8
-
-    goto :goto_9f
-
-    .line 564
-    :cond_7f
-    :try_start_7f
-    new-instance v0, Ljava/lang/RuntimeException;
-
-    new-instance v6, Ljava/lang/StringBuilder;
-
-    invoke-direct {v6}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v7, "HTTP \u043e\u0448\u0438\u0431\u043a\u0430 \u0437\u0430\u0433\u0440\u0443\u0437\u043a\u0438: "
-
-    invoke-virtual {v6, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v6
-
-    invoke-virtual {v6, v10}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    move-result-object v6
-
-    invoke-virtual {v6}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v6
-
-    invoke-direct {v0, v6}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
-
-    throw v0
-    :try_end_98
-    .catchall {:try_start_7f .. :try_end_98} :catchall_98
-
-    .line 614
-    :catchall_98
-    move-exception v0
-
-    move-object v9, v8
-
-    goto/16 :goto_194
-
-    :catchall_9c
-    move-exception v0
-
-    goto/16 :goto_194
-
-    .line 568
-    :cond_9f
-    :goto_9f
-    if-eqz v9, :cond_18c
-
-    .line 569
-    :try_start_a1
-    invoke-virtual {v9}, Ljava/net/HttpURLConnection;->getContentLengthLong()J
-
-    move-result-wide v11
-
-    .line 570
-    nop
-
-    .line 571
-    invoke-virtual {v9}, Ljava/net/HttpURLConnection;->getInputStream()Ljava/io/InputStream;
-
-    move-result-object v6
-    :try_end_aa
-    .catchall {:try_start_a1 .. :try_end_aa} :catchall_9c
-
-    :try_start_aa
-    new-instance v7, Ljava/io/FileOutputStream;
-
-    invoke-direct {v7, v4}, Ljava/io/FileOutputStream;-><init>(Ljava/io/File;)V
-    :try_end_af
-    .catchall {:try_start_aa .. :try_end_af} :catchall_17d
-
-    .line 572
-    const/16 v8, 0x4000
-
-    :try_start_b1
-    new-array v8, v8, [B
-
-    .line 574
-    const-wide/16 v13, 0x0
-
-    move-wide v15, v13
-
-    .line 575
-    :goto_b6
-    invoke-virtual {v6, v8}, Ljava/io/InputStream;->read([B)I
-
-    move-result v10
-
-    const/4 v5, -0x1
-
-    if-eq v10, v5, :cond_113
-
-    .line 576
+    .line 649
+    :try_start_24
     invoke-virtual/range {p2 .. p2}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
 
-    move-result v5
-    :try_end_c1
-    .catchall {:try_start_b1 .. :try_end_c1} :catchall_170
+    move-result v6
+    :try_end_28
+    .catchall {:try_start_24 .. :try_end_28} :catchall_c5
 
-    if-eqz v5, :cond_e8
+    if-eqz v6, :cond_34
 
-    .line 577
-    :try_start_c3
-    invoke-virtual {v4}, Ljava/io/File;->delete()Z
-    :try_end_c6
-    .catchall {:try_start_c3 .. :try_end_c6} :catchall_e1
+    .line 755
+    invoke-static {v1, v11, v11}, Lone/me/mods/ModUpdater$$ExternalSyntheticBackportWithForwarding0;->m(Ljava/util/concurrent/atomic/AtomicReference;Ljava/lang/Object;Ljava/lang/Object;)Z
 
-    .line 598
-    :try_start_c6
-    invoke-virtual {v7}, Ljava/io/FileOutputStream;->close()V
-    :try_end_c9
-    .catchall {:try_start_c6 .. :try_end_c9} :catchall_da
+    .line 756
+    nop
 
-    if-eqz v6, :cond_ce
-
-    :try_start_cb
-    invoke-virtual {v6}, Ljava/io/InputStream;->close()V
-    :try_end_ce
-    .catchall {:try_start_cb .. :try_end_ce} :catchall_9c
-
-    .line 632
-    :cond_ce
-    if-eqz v9, :cond_d3
-
-    invoke-virtual {v9}, Ljava/net/HttpURLConnection;->disconnect()V
-
-    .line 633
-    :cond_d3
+    .line 757
     sget-object v0, Lone/me/mods/ModUpdater;->sDownloading:Ljava/util/concurrent/atomic/AtomicBoolean;
 
-    const/4 v5, 0x0
+    invoke-virtual {v0, v4}, Ljava/util/concurrent/atomic/AtomicBoolean;->set(Z)V
 
-    invoke-virtual {v0, v5}, Ljava/util/concurrent/atomic/AtomicBoolean;->set(Z)V
-
-    .line 578
+    .line 649
     return-void
 
-    .line 571
-    :catchall_da
+    .line 650
+    :cond_34
+    :try_start_34
+    new-instance v6, Ljava/net/URL;
+
+    invoke-direct {v6, v0}, Ljava/net/URL;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v6}, Ljava/net/URL;->openConnection()Ljava/net/URLConnection;
+
+    move-result-object v6
+
+    check-cast v6, Ljava/net/HttpURLConnection;
+    :try_end_3f
+    .catchall {:try_start_34 .. :try_end_3f} :catchall_c5
+
+    .line 651
+    :try_start_3f
+    invoke-virtual {v1, v6}, Ljava/util/concurrent/atomic/AtomicReference;->set(Ljava/lang/Object;)V
+
+    .line 652
+    invoke-virtual {v6, v4}, Ljava/net/HttpURLConnection;->setInstanceFollowRedirects(Z)V
+
+    .line 653
+    const/16 v7, 0x3a98
+
+    invoke-virtual {v6, v7}, Ljava/net/HttpURLConnection;->setConnectTimeout(I)V
+
+    .line 654
+    const/16 v7, 0x7530
+
+    invoke-virtual {v6, v7}, Ljava/net/HttpURLConnection;->setReadTimeout(I)V
+
+    .line 655
+    const-string v7, "User-Agent"
+
+    const-string v8, "WhiteMAX-Mod/2.0.1-26.45.0"
+
+    invoke-virtual {v6, v7, v8}, Ljava/net/HttpURLConnection;->setRequestProperty(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 656
+    invoke-virtual {v6}, Ljava/net/HttpURLConnection;->getResponseCode()I
+
+    move-result v7
+
+    .line 657
+    invoke-virtual/range {p2 .. p2}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
+
+    move-result v8
+    :try_end_5e
+    .catchall {:try_start_3f .. :try_end_5e} :catchall_c0
+
+    if-eqz v8, :cond_6e
+
+    .line 755
+    invoke-static {v1, v6, v11}, Lone/me/mods/ModUpdater$$ExternalSyntheticBackportWithForwarding0;->m(Ljava/util/concurrent/atomic/AtomicReference;Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 756
+    if-eqz v6, :cond_68
+
+    invoke-virtual {v6}, Ljava/net/HttpURLConnection;->disconnect()V
+
+    .line 757
+    :cond_68
+    sget-object v0, Lone/me/mods/ModUpdater;->sDownloading:Ljava/util/concurrent/atomic/AtomicBoolean;
+
+    invoke-virtual {v0, v4}, Ljava/util/concurrent/atomic/AtomicBoolean;->set(Z)V
+
+    .line 657
+    return-void
+
+    .line 658
+    :cond_6e
+    const/16 v8, 0x12c
+
+    if-lt v7, v8, :cond_9f
+
+    const/16 v9, 0x190
+
+    if-ge v7, v9, :cond_9f
+
+    .line 659
+    :try_start_76
+    const-string v7, "Location"
+
+    invoke-virtual {v6, v7}, Ljava/net/HttpURLConnection;->getHeaderField(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v7
+
+    .line 660
+    invoke-virtual {v6}, Ljava/net/HttpURLConnection;->disconnect()V
+
+    .line 661
+    invoke-static {v1, v6, v11}, Lone/me/mods/ModUpdater$$ExternalSyntheticBackportWithForwarding0;->m(Ljava/util/concurrent/atomic/AtomicReference;Ljava/lang/Object;Ljava/lang/Object;)Z
+    :try_end_82
+    .catchall {:try_start_76 .. :try_end_82} :catchall_c0
+
+    .line 662
+    nop
+
+    .line 663
+    if-eqz v7, :cond_97
+
+    .line 664
+    :try_start_85
+    new-instance v6, Ljava/net/URL;
+
+    new-instance v8, Ljava/net/URL;
+
+    invoke-direct {v8, v0}, Ljava/net/URL;-><init>(Ljava/lang/String;)V
+
+    invoke-direct {v6, v8, v7}, Ljava/net/URL;-><init>(Ljava/net/URL;Ljava/lang/String;)V
+
+    invoke-virtual {v6}, Ljava/net/URL;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    .line 665
+    nop
+
+    .line 648
+    add-int/lit8 v5, v5, 0x1
+
+    goto :goto_1f
+
+    .line 663
+    :cond_97
+    new-instance v0, Ljava/lang/RuntimeException;
+
+    const-string v5, "\u041f\u0443\u0441\u0442\u043e\u0439 redirect Location"
+
+    invoke-direct {v0, v5}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+    :try_end_9f
+    .catchall {:try_start_85 .. :try_end_9f} :catchall_c5
+
+    .line 667
+    :cond_9f
+    const/16 v0, 0xc8
+
+    if-lt v7, v0, :cond_a7
+
+    if-ge v7, v8, :cond_a7
+
+    move-object v12, v6
+
+    goto :goto_cc
+
+    .line 668
+    :cond_a7
+    :try_start_a7
+    new-instance v0, Ljava/lang/RuntimeException;
+
+    new-instance v5, Ljava/lang/StringBuilder;
+
+    invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v8, "HTTP \u043e\u0448\u0438\u0431\u043a\u0430 \u0437\u0430\u0433\u0440\u0443\u0437\u043a\u0438: "
+
+    invoke-virtual {v5, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v5
+
+    invoke-virtual {v5, v7}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    move-result-object v5
+
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v5
+
+    invoke-direct {v0, v5}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+    :try_end_c0
+    .catchall {:try_start_a7 .. :try_end_c0} :catchall_c0
+
+    .line 735
+    :catchall_c0
     move-exception v0
 
-    const/4 v5, 0x0
+    move-object/from16 v17, v0
 
-    move-object v5, v0
+    goto/16 :goto_26f
 
-    move-object/from16 p1, v6
-
-    goto/16 :goto_181
-
-    :catchall_e1
+    :catchall_c5
     move-exception v0
 
-    const/4 v5, 0x0
+    move-object/from16 v17, v0
 
-    move-object v5, v0
+    move-object v6, v11
 
-    move-object/from16 p1, v6
+    goto/16 :goto_26f
 
-    goto/16 :goto_174
+    .line 648
+    :cond_cb
+    move-object v12, v11
 
-    .line 580
-    :cond_e8
-    const/4 v5, 0x0
+    .line 672
+    :goto_cc
+    :try_start_cc
+    invoke-virtual/range {p2 .. p2}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
 
-    :try_start_e9
-    invoke-virtual {v7, v8, v5, v10}, Ljava/io/FileOutputStream;->write([BII)V
-    :try_end_ec
-    .catchall {:try_start_e9 .. :try_end_ec} :catchall_170
+    move-result v0
+    :try_end_d0
+    .catchall {:try_start_cc .. :try_end_d0} :catchall_26b
 
-    .line 581
-    move-object/from16 p1, v6
+    if-eqz v0, :cond_e0
 
-    int-to-long v5, v10
+    .line 755
+    invoke-static {v1, v12, v11}, Lone/me/mods/ModUpdater$$ExternalSyntheticBackportWithForwarding0;->m(Ljava/util/concurrent/atomic/AtomicReference;Ljava/lang/Object;Ljava/lang/Object;)Z
 
-    add-long/2addr v13, v5
+    .line 756
+    if-eqz v12, :cond_da
 
-    .line 582
-    :try_start_f0
+    invoke-virtual {v12}, Ljava/net/HttpURLConnection;->disconnect()V
+
+    .line 757
+    :cond_da
+    sget-object v0, Lone/me/mods/ModUpdater;->sDownloading:Ljava/util/concurrent/atomic/AtomicBoolean;
+
+    invoke-virtual {v0, v4}, Ljava/util/concurrent/atomic/AtomicBoolean;->set(Z)V
+
+    .line 672
+    return-void
+
+    .line 673
+    :cond_e0
+    if-eqz v12, :cond_263
+
+    .line 674
+    :try_start_e2
+    invoke-virtual {v12}, Ljava/net/HttpURLConnection;->getContentLengthLong()J
+
+    move-result-wide v14
+
+    .line 675
+    nop
+
+    .line 676
+    invoke-virtual {v12}, Ljava/net/HttpURLConnection;->getInputStream()Ljava/io/InputStream;
+
+    move-result-object v5
+    :try_end_eb
+    .catchall {:try_start_e2 .. :try_end_eb} :catchall_26b
+
+    :try_start_eb
+    new-instance v6, Ljava/io/FileOutputStream;
+
+    invoke-direct {v6, v3}, Ljava/io/FileOutputStream;-><init>(Ljava/io/File;)V
+    :try_end_f0
+    .catchall {:try_start_eb .. :try_end_f0} :catchall_254
+
+    .line 677
+    const/16 v0, 0x4000
+
+    :try_start_f2
+    new-array v0, v0, [B
+
+    .line 679
+    const-wide/16 v7, 0x0
+
+    const-wide/16 v16, 0x0
+
+    const-wide/16 v20, 0x0
+
+    .line 680
+    :goto_fa
+    invoke-virtual {v5, v0}, Ljava/io/InputStream;->read([B)I
+
+    move-result v9
+
+    const/4 v13, -0x1
+
+    if-eq v9, v13, :cond_158
+
+    .line 681
+    invoke-virtual/range {p2 .. p2}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
+
+    move-result v13
+    :try_end_105
+    .catchall {:try_start_f2 .. :try_end_105} :catchall_247
+
+    if-eqz v13, :cond_12c
+
+    .line 682
+    :try_start_107
+    invoke-virtual {v3}, Ljava/io/File;->delete()Z
+    :try_end_10a
+    .catchall {:try_start_107 .. :try_end_10a} :catchall_126
+
+    .line 703
+    :try_start_10a
+    invoke-virtual {v6}, Ljava/io/FileOutputStream;->close()V
+    :try_end_10d
+    .catchall {:try_start_10a .. :try_end_10d} :catchall_120
+
+    if-eqz v5, :cond_112
+
+    :try_start_10f
+    invoke-virtual {v5}, Ljava/io/InputStream;->close()V
+    :try_end_112
+    .catchall {:try_start_10f .. :try_end_112} :catchall_26b
+
+    .line 755
+    :cond_112
+    invoke-static {v1, v12, v11}, Lone/me/mods/ModUpdater$$ExternalSyntheticBackportWithForwarding0;->m(Ljava/util/concurrent/atomic/AtomicReference;Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 756
+    if-eqz v12, :cond_11a
+
+    invoke-virtual {v12}, Ljava/net/HttpURLConnection;->disconnect()V
+
+    .line 757
+    :cond_11a
+    sget-object v0, Lone/me/mods/ModUpdater;->sDownloading:Ljava/util/concurrent/atomic/AtomicBoolean;
+
+    invoke-virtual {v0, v4}, Ljava/util/concurrent/atomic/AtomicBoolean;->set(Z)V
+
+    .line 683
+    return-void
+
+    .line 676
+    :catchall_120
+    move-exception v0
+
+    move-object v4, v0
+
+    move-object/from16 p1, v5
+
+    goto/16 :goto_258
+
+    :catchall_126
+    move-exception v0
+
+    move-object v4, v0
+
+    move-object/from16 p1, v5
+
+    goto/16 :goto_24b
+
+    .line 685
+    :cond_12c
+    :try_start_12c
+    invoke-virtual {v6, v0, v4, v9}, Ljava/io/FileOutputStream;->write([BII)V
+    :try_end_12f
+    .catchall {:try_start_12c .. :try_end_12f} :catchall_247
+
+    .line 686
+    move-object/from16 p1, v5
+
+    int-to-long v4, v9
+
+    add-long/2addr v7, v4
+
+    .line 687
+    :try_start_133
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
-    move-result-wide v5
+    move-result-wide v4
 
-    .line 583
-    sub-long v17, v5, v15
+    .line 688
+    sub-long v18, v4, v16
 
-    const-wide/16 v19, 0x78
+    const-wide/16 v22, 0x78
 
-    cmp-long v10, v17, v19
+    cmp-long v9, v18, v22
 
-    if-lez v10, :cond_10d
+    if-lez v9, :cond_151
 
-    .line 584
+    .line 689
     nop
 
-    .line 585
+    .line 690
     nop
 
-    .line 586
-    new-instance v10, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda6;
+    .line 691
+    new-instance v13, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda11;
 
     move-object/from16 v16, p5
 
-    move-wide v14, v13
+    move-object/from16 v19, p6
 
-    move-object/from16 v13, p4
+    move-wide/from16 v17, v7
 
-    invoke-direct/range {v10 .. v16}, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda6;-><init>(JLandroid/widget/ProgressBar;JLandroid/widget/TextView;)V
+    invoke-direct/range {v13 .. v19}, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda11;-><init>(JLandroid/widget/ProgressBar;JLandroid/widget/TextView;)V
 
-    move-wide v13, v14
+    invoke-virtual {v2, v13}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+    :try_end_14f
+    .catchall {:try_start_133 .. :try_end_14f} :catchall_155
 
-    invoke-virtual {v1, v10}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
-    :try_end_10c
-    .catchall {:try_start_f0 .. :try_end_10c} :catchall_111
+    move-wide/from16 v16, v4
 
-    move-wide v15, v5
+    .line 702
+    :cond_151
+    move-object/from16 v5, p1
 
-    .line 597
-    :cond_10d
-    move-object/from16 v6, p1
+    const/4 v4, 0x0
 
-    const/4 v5, 0x0
+    goto :goto_fa
 
-    goto :goto_b6
-
-    .line 571
-    :catchall_111
+    .line 676
+    :catchall_155
     move-exception v0
 
-    goto :goto_173
+    goto/16 :goto_24a
 
-    .line 598
-    :cond_113
-    move-object/from16 p1, v6
+    .line 703
+    :cond_158
+    move-object/from16 p1, v5
 
-    :try_start_115
-    invoke-virtual {v7}, Ljava/io/FileOutputStream;->close()V
-    :try_end_118
-    .catchall {:try_start_115 .. :try_end_118} :catchall_16e
+    :try_start_15a
+    invoke-virtual {v6}, Ljava/io/FileOutputStream;->close()V
+    :try_end_15d
+    .catchall {:try_start_15a .. :try_end_15d} :catchall_245
 
-    if-eqz p1, :cond_11d
+    if-eqz p1, :cond_162
 
-    :try_start_11a
+    :try_start_15f
     invoke-virtual/range {p1 .. p1}, Ljava/io/InputStream;->close()V
 
-    .line 600
-    :cond_11d
-    new-instance v5, Ljava/io/FileInputStream;
+    .line 704
+    :cond_162
+    invoke-virtual/range {p2 .. p2}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
 
-    invoke-direct {v5, v4}, Ljava/io/FileInputStream;-><init>(Ljava/io/File;)V
-    :try_end_122
-    .catchall {:try_start_11a .. :try_end_122} :catchall_9c
+    move-result v0
 
-    .line 601
-    :try_start_122
-    invoke-virtual {v4}, Ljava/io/File;->length()J
+    if-eqz v0, :cond_17a
 
-    move-result-wide v6
+    .line 705
+    invoke-virtual {v3}, Ljava/io/File;->delete()Z
+    :try_end_16b
+    .catchall {:try_start_15f .. :try_end_16b} :catchall_26b
 
-    const-wide/32 v10, 0x19000
+    .line 755
+    invoke-static {v1, v12, v11}, Lone/me/mods/ModUpdater$$ExternalSyntheticBackportWithForwarding0;->m(Ljava/util/concurrent/atomic/AtomicReference;Ljava/lang/Object;Ljava/lang/Object;)Z
 
-    cmp-long v6, v6, v10
+    .line 756
+    if-eqz v12, :cond_173
 
-    if-ltz v6, :cond_15b
+    invoke-virtual {v12}, Ljava/net/HttpURLConnection;->disconnect()V
 
-    invoke-virtual {v5}, Ljava/io/FileInputStream;->read()I
-
-    move-result v6
-
-    const/16 v7, 0x50
-
-    if-ne v6, v7, :cond_15b
-
-    invoke-virtual {v5}, Ljava/io/FileInputStream;->read()I
-
-    move-result v6
-    :try_end_139
-    .catchall {:try_start_122 .. :try_end_139} :catchall_163
-
-    const/16 v7, 0x4b
-
-    if-ne v6, v7, :cond_15b
-
-    .line 604
-    :try_start_13d
-    invoke-virtual {v5}, Ljava/io/FileInputStream;->close()V
-
-    .line 605
-    invoke-static {v4, v0}, Lone/me/mods/ModUpdater;->moveOrCopyFile(Ljava/io/File;Ljava/io/File;)Z
-
-    move-result v5
-
-    if-eqz v5, :cond_153
-
-    .line 608
-    new-instance v5, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda7;
-
-    move-object/from16 v6, p0
-
-    invoke-direct {v5, v2, v3, v6, v0}, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda7;-><init>(Landroid/app/Dialog;Landroid/app/Activity;Landroid/content/Context;Ljava/io/File;)V
-
-    invoke-virtual {v1, v5}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
-
-    .line 632
-    if-eqz v9, :cond_1a6
-
-    goto :goto_1a3
-
-    .line 606
-    :cond_153
-    new-instance v0, Ljava/lang/RuntimeException;
-
-    const-string v5, "\u041d\u0435 \u0443\u0434\u0430\u043b\u043e\u0441\u044c \u0441\u043e\u0445\u0440\u0430\u043d\u0438\u0442\u044c APK \u0434\u043b\u044f \u0443\u0441\u0442\u0430\u043d\u043e\u0432\u043a\u0438"
-
-    invoke-direct {v0, v5}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
-
-    throw v0
-    :try_end_15b
-    .catchall {:try_start_13d .. :try_end_15b} :catchall_9c
-
-    .line 602
-    :cond_15b
-    :try_start_15b
-    new-instance v0, Ljava/lang/RuntimeException;
-
-    const-string v6, "\u0421\u043a\u0430\u0447\u0430\u043d\u043d\u044b\u0439 \u0444\u0430\u0439\u043b \u043d\u0435 \u044f\u0432\u043b\u044f\u0435\u0442\u0441\u044f \u043a\u043e\u0440\u0440\u0435\u043a\u0442\u043d\u044b\u043c APK"
-
-    invoke-direct {v0, v6}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
-
-    throw v0
-    :try_end_163
-    .catchall {:try_start_15b .. :try_end_163} :catchall_163
-
-    .line 600
-    :catchall_163
-    move-exception v0
-
-    move-object v6, v0
-
-    :try_start_165
-    invoke-virtual {v5}, Ljava/io/FileInputStream;->close()V
-    :try_end_168
-    .catchall {:try_start_165 .. :try_end_168} :catchall_169
-
-    goto :goto_16d
-
-    :catchall_169
-    move-exception v0
-
-    :try_start_16a
-    invoke-virtual {v6, v0}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
-
-    :goto_16d
-    throw v6
-    :try_end_16e
-    .catchall {:try_start_16a .. :try_end_16e} :catchall_9c
-
-    .line 571
-    :catchall_16e
-    move-exception v0
-
-    goto :goto_180
-
-    :catchall_170
-    move-exception v0
-
-    move-object/from16 p1, v6
-
-    :goto_173
-    move-object v5, v0
-
-    :goto_174
-    :try_start_174
-    invoke-virtual {v7}, Ljava/io/FileOutputStream;->close()V
-    :try_end_177
-    .catchall {:try_start_174 .. :try_end_177} :catchall_178
-
-    goto :goto_17c
-
-    :catchall_178
-    move-exception v0
-
-    :try_start_179
-    invoke-virtual {v5, v0}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
-
-    :goto_17c
-    throw v5
-    :try_end_17d
-    .catchall {:try_start_179 .. :try_end_17d} :catchall_16e
-
-    :catchall_17d
-    move-exception v0
-
-    move-object/from16 p1, v6
-
-    :goto_180
-    move-object v5, v0
-
-    :goto_181
-    if-eqz p1, :cond_18b
-
-    :try_start_183
-    invoke-virtual/range {p1 .. p1}, Ljava/io/InputStream;->close()V
-    :try_end_186
-    .catchall {:try_start_183 .. :try_end_186} :catchall_187
-
-    goto :goto_18b
-
-    :catchall_187
-    move-exception v0
-
-    :try_start_188
-    invoke-virtual {v5, v0}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
-
-    :cond_18b
-    :goto_18b
-    throw v5
-
-    .line 568
-    :cond_18c
-    new-instance v0, Ljava/lang/RuntimeException;
-
-    const-string v5, "\u041f\u0440\u0435\u0432\u044b\u0448\u0435\u043d \u043b\u0438\u043c\u0438\u0442 \u0440\u0435\u0434\u0438\u0440\u0435\u043a\u0442\u043e\u0432"
-
-    invoke-direct {v0, v5}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
-
-    throw v0
-    :try_end_194
-    .catchall {:try_start_188 .. :try_end_194} :catchall_9c
-
-    .line 615
-    :goto_194
-    :try_start_194
-    invoke-virtual {v4}, Ljava/io/File;->delete()Z
-
-    .line 616
-    new-instance v4, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda8;
-
-    move-object/from16 v5, p2
-
-    invoke-direct {v4, v2, v5, v3, v0}, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda8;-><init>(Landroid/app/Dialog;Ljava/util/concurrent/atomic/AtomicBoolean;Landroid/app/Activity;Ljava/lang/Throwable;)V
-
-    invoke-virtual {v1, v4}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
-    :try_end_1a1
-    .catchall {:try_start_194 .. :try_end_1a1} :catchall_1ae
-
-    .line 632
-    if-eqz v9, :cond_1a6
-
-    :goto_1a3
-    invoke-virtual {v9}, Ljava/net/HttpURLConnection;->disconnect()V
-
-    .line 633
-    :cond_1a6
+    .line 757
+    :cond_173
     sget-object v0, Lone/me/mods/ModUpdater;->sDownloading:Ljava/util/concurrent/atomic/AtomicBoolean;
 
-    const/4 v5, 0x0
+    const/4 v1, 0x0
 
-    invoke-virtual {v0, v5}, Ljava/util/concurrent/atomic/AtomicBoolean;->set(Z)V
+    invoke-virtual {v0, v1}, Ljava/util/concurrent/atomic/AtomicBoolean;->set(Z)V
 
-    .line 634
-    nop
-
-    .line 635
+    .line 706
     return-void
 
-    .line 632
-    :catchall_1ae
+    .line 708
+    :cond_17a
+    cmp-long v0, v14, v20
+
+    if-lez v0, :cond_1ac
+
+    cmp-long v0, v7, v14
+
+    if-nez v0, :cond_183
+
+    goto :goto_1ac
+
+    .line 709
+    :cond_183
+    :try_start_183
+    new-instance v0, Ljava/lang/RuntimeException;
+
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v5, "\u0417\u0430\u0433\u0440\u0443\u0437\u043a\u0430 \u043f\u0440\u0435\u0440\u0432\u0430\u043d\u0430 ("
+
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v4
+
+    invoke-virtual {v4, v7, v8}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    move-result-object v4
+
+    const-string v5, " / "
+
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v4
+
+    invoke-virtual {v4, v14, v15}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    move-result-object v4
+
+    const-string v5, " \u0431\u0430\u0439\u0442)"
+
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v4
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-direct {v0, v4}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+
+    .line 712
+    :cond_1ac
+    :goto_1ac
+    new-instance v4, Ljava/io/FileInputStream;
+
+    invoke-direct {v4, v3}, Ljava/io/FileInputStream;-><init>(Ljava/io/File;)V
+    :try_end_1b1
+    .catchall {:try_start_183 .. :try_end_1b1} :catchall_26b
+
+    .line 713
+    :try_start_1b1
+    invoke-virtual {v3}, Ljava/io/File;->length()J
+
+    move-result-wide v5
+
+    const-wide/32 v7, 0x19000
+
+    cmp-long v0, v5, v7
+
+    if-ltz v0, :cond_232
+
+    invoke-virtual {v4}, Ljava/io/FileInputStream;->read()I
+
+    move-result v0
+
+    const/16 v5, 0x50
+
+    if-ne v0, v5, :cond_232
+
+    invoke-virtual {v4}, Ljava/io/FileInputStream;->read()I
+
+    move-result v0
+    :try_end_1c8
+    .catchall {:try_start_1b1 .. :try_end_1c8} :catchall_23a
+
+    const/16 v5, 0x4b
+
+    if-ne v0, v5, :cond_232
+
+    .line 716
+    :try_start_1cc
+    invoke-virtual {v4}, Ljava/io/FileInputStream;->close()V
+
+    .line 717
+    new-instance v4, Ljava/util/zip/ZipFile;
+
+    invoke-direct {v4, v3}, Ljava/util/zip/ZipFile;-><init>(Ljava/io/File;)V
+    :try_end_1d4
+    .catchall {:try_start_1cc .. :try_end_1d4} :catchall_26b
+
+    .line 718
+    :try_start_1d4
+    const-string v0, "AndroidManifest.xml"
+
+    invoke-virtual {v4, v0}, Ljava/util/zip/ZipFile;->getEntry(Ljava/lang/String;)Ljava/util/zip/ZipEntry;
+
+    move-result-object v0
+    :try_end_1da
+    .catchall {:try_start_1d4 .. :try_end_1da} :catchall_227
+
+    if-eqz v0, :cond_21f
+
+    .line 721
+    :try_start_1dc
+    invoke-virtual {v4}, Ljava/util/zip/ZipFile;->close()V
+
+    .line 722
+    invoke-virtual/range {p2 .. p2}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1f7
+
+    .line 723
+    invoke-virtual {v3}, Ljava/io/File;->delete()Z
+    :try_end_1e8
+    .catchall {:try_start_1dc .. :try_end_1e8} :catchall_26b
+
+    .line 755
+    invoke-static {v1, v12, v11}, Lone/me/mods/ModUpdater$$ExternalSyntheticBackportWithForwarding0;->m(Ljava/util/concurrent/atomic/AtomicReference;Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 756
+    if-eqz v12, :cond_1f0
+
+    invoke-virtual {v12}, Ljava/net/HttpURLConnection;->disconnect()V
+
+    .line 757
+    :cond_1f0
+    sget-object v0, Lone/me/mods/ModUpdater;->sDownloading:Ljava/util/concurrent/atomic/AtomicBoolean;
+
+    const/4 v1, 0x0
+
+    invoke-virtual {v0, v1}, Ljava/util/concurrent/atomic/AtomicBoolean;->set(Z)V
+
+    .line 724
+    return-void
+
+    .line 726
+    :cond_1f7
+    :try_start_1f7
+    invoke-static {v3, v10}, Lone/me/mods/ModUpdater;->moveOrCopyFile(Ljava/io/File;Ljava/io/File;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_217
+
+    .line 729
+    new-instance v5, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda12;
+
+    move-object/from16 v8, p0
+
+    move-object/from16 v7, p2
+
+    move-object/from16 v6, p7
+
+    move-object/from16 v9, p8
+
+    invoke-direct/range {v5 .. v10}, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda12;-><init>(Landroid/app/Dialog;Ljava/util/concurrent/atomic/AtomicBoolean;Landroid/content/Context;Landroid/app/Activity;Ljava/io/File;)V
+
+    invoke-virtual {v2, v5}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+    :try_end_20d
+    .catchall {:try_start_1f7 .. :try_end_20d} :catchall_26b
+
+    .line 755
+    invoke-static {v1, v12, v11}, Lone/me/mods/ModUpdater$$ExternalSyntheticBackportWithForwarding0;->m(Ljava/util/concurrent/atomic/AtomicReference;Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 756
+    if-eqz v12, :cond_28a
+
+    invoke-virtual {v12}, Ljava/net/HttpURLConnection;->disconnect()V
+
+    goto/16 :goto_28a
+
+    .line 727
+    :cond_217
+    :try_start_217
+    new-instance v0, Ljava/lang/RuntimeException;
+
+    const-string v4, "\u041d\u0435 \u0443\u0434\u0430\u043b\u043e\u0441\u044c \u0441\u043e\u0445\u0440\u0430\u043d\u0438\u0442\u044c APK \u0434\u043b\u044f \u0443\u0441\u0442\u0430\u043d\u043e\u0432\u043a\u0438"
+
+    invoke-direct {v0, v4}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+    :try_end_21f
+    .catchall {:try_start_217 .. :try_end_21f} :catchall_26b
+
+    .line 719
+    :cond_21f
+    :try_start_21f
+    new-instance v0, Ljava/lang/RuntimeException;
+
+    const-string v5, "\u0412 \u0441\u043a\u0430\u0447\u0430\u043d\u043d\u043e\u043c APK \u043e\u0442\u0441\u0443\u0442\u0441\u0442\u0432\u0443\u0435\u0442 AndroidManifest.xml"
+
+    invoke-direct {v0, v5}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+    :try_end_227
+    .catchall {:try_start_21f .. :try_end_227} :catchall_227
+
+    .line 717
+    :catchall_227
     move-exception v0
 
-    if-eqz v9, :cond_1b4
+    move-object v5, v0
 
-    invoke-virtual {v9}, Ljava/net/HttpURLConnection;->disconnect()V
+    :try_start_229
+    invoke-virtual {v4}, Ljava/util/zip/ZipFile;->close()V
+    :try_end_22c
+    .catchall {:try_start_229 .. :try_end_22c} :catchall_22d
 
-    .line 633
-    :cond_1b4
+    goto :goto_231
+
+    :catchall_22d
+    move-exception v0
+
+    :try_start_22e
+    invoke-virtual {v5, v0}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
+
+    :goto_231
+    throw v5
+    :try_end_232
+    .catchall {:try_start_22e .. :try_end_232} :catchall_26b
+
+    .line 714
+    :cond_232
+    :try_start_232
+    new-instance v0, Ljava/lang/RuntimeException;
+
+    const-string v5, "\u0421\u043a\u0430\u0447\u0430\u043d\u043d\u044b\u0439 \u0444\u0430\u0439\u043b \u043d\u0435 \u044f\u0432\u043b\u044f\u0435\u0442\u0441\u044f \u043a\u043e\u0440\u0440\u0435\u043a\u0442\u043d\u044b\u043c APK"
+
+    invoke-direct {v0, v5}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+    :try_end_23a
+    .catchall {:try_start_232 .. :try_end_23a} :catchall_23a
+
+    .line 712
+    :catchall_23a
+    move-exception v0
+
+    move-object v5, v0
+
+    :try_start_23c
+    invoke-virtual {v4}, Ljava/io/FileInputStream;->close()V
+    :try_end_23f
+    .catchall {:try_start_23c .. :try_end_23f} :catchall_240
+
+    goto :goto_244
+
+    :catchall_240
+    move-exception v0
+
+    :try_start_241
+    invoke-virtual {v5, v0}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
+
+    :goto_244
+    throw v5
+    :try_end_245
+    .catchall {:try_start_241 .. :try_end_245} :catchall_26b
+
+    .line 676
+    :catchall_245
+    move-exception v0
+
+    goto :goto_257
+
+    :catchall_247
+    move-exception v0
+
+    move-object/from16 p1, v5
+
+    :goto_24a
+    move-object v4, v0
+
+    :goto_24b
+    :try_start_24b
+    invoke-virtual {v6}, Ljava/io/FileOutputStream;->close()V
+    :try_end_24e
+    .catchall {:try_start_24b .. :try_end_24e} :catchall_24f
+
+    goto :goto_253
+
+    :catchall_24f
+    move-exception v0
+
+    :try_start_250
+    invoke-virtual {v4, v0}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
+
+    :goto_253
+    throw v4
+    :try_end_254
+    .catchall {:try_start_250 .. :try_end_254} :catchall_245
+
+    :catchall_254
+    move-exception v0
+
+    move-object/from16 p1, v5
+
+    :goto_257
+    move-object v4, v0
+
+    :goto_258
+    if-eqz p1, :cond_262
+
+    :try_start_25a
+    invoke-virtual/range {p1 .. p1}, Ljava/io/InputStream;->close()V
+    :try_end_25d
+    .catchall {:try_start_25a .. :try_end_25d} :catchall_25e
+
+    goto :goto_262
+
+    :catchall_25e
+    move-exception v0
+
+    :try_start_25f
+    invoke-virtual {v4, v0}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
+
+    :cond_262
+    :goto_262
+    throw v4
+
+    .line 673
+    :cond_263
+    new-instance v0, Ljava/lang/RuntimeException;
+
+    const-string v4, "\u041f\u0440\u0435\u0432\u044b\u0448\u0435\u043d \u043b\u0438\u043c\u0438\u0442 \u0440\u0435\u0434\u0438\u0440\u0435\u043a\u0442\u043e\u0432"
+
+    invoke-direct {v0, v4}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+    :try_end_26b
+    .catchall {:try_start_25f .. :try_end_26b} :catchall_26b
+
+    .line 735
+    :catchall_26b
+    move-exception v0
+
+    move-object/from16 v17, v0
+
+    move-object v6, v12
+
+    .line 736
+    :goto_26f
+    :try_start_26f
+    invoke-virtual {v3}, Ljava/io/File;->delete()Z
+
+    .line 737
+    new-instance v13, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda10;
+
+    move-object/from16 v18, p0
+
+    move-object/from16 v15, p2
+
+    move-object/from16 v14, p7
+
+    move-object/from16 v16, p8
+
+    invoke-direct/range {v13 .. v18}, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda10;-><init>(Landroid/app/Dialog;Ljava/util/concurrent/atomic/AtomicBoolean;Landroid/app/Activity;Ljava/lang/Throwable;Landroid/content/Context;)V
+
+    invoke-virtual {v2, v13}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+    :try_end_282
+    .catchall {:try_start_26f .. :try_end_282} :catchall_292
+
+    .line 755
+    invoke-static {v1, v6, v11}, Lone/me/mods/ModUpdater$$ExternalSyntheticBackportWithForwarding0;->m(Ljava/util/concurrent/atomic/AtomicReference;Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 756
+    if-eqz v6, :cond_28a
+
+    invoke-virtual {v6}, Ljava/net/HttpURLConnection;->disconnect()V
+
+    .line 757
+    :cond_28a
+    :goto_28a
+    sget-object v0, Lone/me/mods/ModUpdater;->sDownloading:Ljava/util/concurrent/atomic/AtomicBoolean;
+
+    const/4 v1, 0x0
+
+    invoke-virtual {v0, v1}, Ljava/util/concurrent/atomic/AtomicBoolean;->set(Z)V
+
+    .line 758
+    nop
+
+    .line 759
+    return-void
+
+    .line 755
+    :catchall_292
+    move-exception v0
+
+    invoke-static {v1, v6, v11}, Lone/me/mods/ModUpdater$$ExternalSyntheticBackportWithForwarding0;->m(Ljava/util/concurrent/atomic/AtomicReference;Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 756
+    if-eqz v6, :cond_29b
+
+    invoke-virtual {v6}, Ljava/net/HttpURLConnection;->disconnect()V
+
+    .line 757
+    :cond_29b
     sget-object v1, Lone/me/mods/ModUpdater;->sDownloading:Ljava/util/concurrent/atomic/AtomicBoolean;
 
-    const/4 v5, 0x0
+    const/4 v2, 0x0
 
-    invoke-virtual {v1, v5}, Ljava/util/concurrent/atomic/AtomicBoolean;->set(Z)V
+    invoke-virtual {v1, v2}, Ljava/util/concurrent/atomic/AtomicBoolean;->set(Z)V
 
-    .line 634
+    .line 758
     throw v0
 .end method
 
-.method static synthetic lambda$downloadAndInstall$3(JLandroid/widget/ProgressBar;JLandroid/widget/TextView;)V
+.method static synthetic lambda$downloadAndInstall$4(JLandroid/widget/ProgressBar;JLandroid/widget/TextView;)V
     .registers 11
 
-    .line 587
+    .line 692
     const-wide/16 v0, 0x0
 
     cmp-long v0, p0, v0
@@ -2425,12 +3134,12 @@
 
     if-lez v0, :cond_34
 
-    .line 588
+    .line 693
     const/4 v0, 0x0
 
     invoke-virtual {p2, v0}, Landroid/widget/ProgressBar;->setIndeterminate(Z)V
 
-    .line 589
+    .line 694
     const-wide/16 v3, 0x64
 
     mul-long/2addr v3, p3
@@ -2439,10 +3148,10 @@
 
     long-to-int v0, v3
 
-    .line 590
+    .line 695
     invoke-virtual {p2, v0}, Landroid/widget/ProgressBar;->setProgress(I)V
 
-    .line 591
+    .line 696
     sget-object p2, Ljava/util/Locale;->US:Ljava/util/Locale;
 
     long-to-double p3, p3
@@ -2477,10 +3186,10 @@
 
     invoke-virtual {p5, p0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    .line 592
+    .line 697
     goto :goto_49
 
-    .line 593
+    .line 698
     :cond_34
     sget-object p0, Ljava/util/Locale;->US:Ljava/util/Locale;
 
@@ -2504,15 +3213,15 @@
 
     invoke-virtual {p5, p0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    .line 595
+    .line 700
     :goto_49
     return-void
 .end method
 
-.method static synthetic lambda$downloadAndInstall$4(Landroid/app/Dialog;Landroid/app/Activity;Landroid/content/Context;Ljava/io/File;)V
-    .registers 5
+.method static synthetic lambda$downloadAndInstall$5(Landroid/app/Dialog;Ljava/util/concurrent/atomic/AtomicBoolean;Landroid/content/Context;Landroid/app/Activity;Ljava/io/File;)V
+    .registers 6
 
-    .line 609
+    .line 730
     if-eqz p0, :cond_d
 
     :try_start_2
@@ -2531,76 +3240,78 @@
     :catchall_c
     move-exception p0
 
-    .line 610
-    :cond_d
-    :goto_d
-    invoke-virtual {p1}, Landroid/app/Activity;->isFinishing()Z
-
-    move-result p0
-
-    if-nez p0, :cond_1c
-
-    invoke-virtual {p1}, Landroid/app/Activity;->isDestroyed()Z
-
-    move-result p0
-
-    if-nez p0, :cond_1c
-
-    .line 611
-    invoke-static {p2, p1, p3}, Lone/me/mods/ModUpdater;->launchApkInstaller(Landroid/content/Context;Landroid/app/Activity;Ljava/io/File;)V
-
-    .line 613
-    :cond_1c
-    return-void
-.end method
-
-.method static synthetic lambda$downloadAndInstall$5(Landroid/app/Dialog;Ljava/util/concurrent/atomic/AtomicBoolean;Landroid/app/Activity;Ljava/lang/Throwable;)V
-    .registers 17
-
-    .line 617
-    if-eqz p0, :cond_d
-
-    :try_start_2
-    invoke-virtual {p0}, Landroid/app/Dialog;->isShowing()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_d
-
-    invoke-virtual {p0}, Landroid/app/Dialog;->dismiss()V
-    :try_end_b
-    .catchall {:try_start_2 .. :try_end_b} :catchall_c
-
-    goto :goto_d
-
-    :catchall_c
-    move-exception v0
-
-    .line 618
+    .line 731
     :cond_d
     :goto_d
     invoke-virtual {p1}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
 
     move-result p0
 
-    if-nez p0, :cond_38
+    if-nez p0, :cond_1e
 
-    invoke-virtual {p2}, Landroid/app/Activity;->isFinishing()Z
-
-    move-result p0
-
-    if-nez p0, :cond_38
-
-    invoke-virtual {p2}, Landroid/app/Activity;->isDestroyed()Z
+    .line 732
+    invoke-static {p3}, Lone/me/mods/ModUpdater;->isActivityAlive(Landroid/app/Activity;)Z
 
     move-result p0
 
-    if-nez p0, :cond_38
+    if-eqz p0, :cond_1a
 
-    .line 619
+    goto :goto_1b
+
+    :cond_1a
+    const/4 p3, 0x0
+
+    :goto_1b
+    invoke-static {p2, p3, p4}, Lone/me/mods/ModUpdater;->launchApkInstaller(Landroid/content/Context;Landroid/app/Activity;Ljava/io/File;)V
+
+    .line 734
+    :cond_1e
+    return-void
+.end method
+
+.method static synthetic lambda$downloadAndInstall$6(Landroid/app/Dialog;Ljava/util/concurrent/atomic/AtomicBoolean;Landroid/app/Activity;Ljava/lang/Throwable;Landroid/content/Context;)V
+    .registers 18
+
+    .line 738
+    move-object/from16 v1, p4
+
+    if-eqz p0, :cond_f
+
+    :try_start_4
+    invoke-virtual {p0}, Landroid/app/Dialog;->isShowing()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_f
+
+    invoke-virtual {p0}, Landroid/app/Dialog;->dismiss()V
+    :try_end_d
+    .catchall {:try_start_4 .. :try_end_d} :catchall_e
+
+    goto :goto_f
+
+    :catchall_e
+    move-exception v0
+
+    .line 739
+    :cond_f
+    :goto_f
+    invoke-virtual {p1}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
+
+    move-result p0
+
+    if-nez p0, :cond_35
+
+    invoke-static {p2}, Lone/me/mods/ModUpdater;->isActivityAlive(Landroid/app/Activity;)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_35
+
+    .line 740
     nop
 
-    .line 622
+    .line 743
     invoke-virtual/range {p3 .. p3}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
 
     move-result-object p0
@@ -2609,7 +3320,7 @@
 
     move-result-object v3
 
-    .line 619
+    .line 740
     const-string v2, "\u041e\u0448\u0438\u0431\u043a\u0430 \u0437\u0430\u0433\u0440\u0443\u0437\u043a\u0438"
 
     const/4 v4, 0x0
@@ -2634,15 +3345,59 @@
 
     invoke-static/range {v1 .. v12}, Lone/me/mods/Mods;->showNativeDialog(Landroid/app/Activity;Ljava/lang/String;Ljava/lang/CharSequence;Landroid/view/View;Ljava/lang/String;Ljava/lang/Runnable;ZLjava/lang/String;Ljava/lang/Runnable;Ljava/lang/String;Ljava/lang/Runnable;Z)Landroid/app/Dialog;
 
-    .line 630
-    :cond_38
+    goto :goto_5c
+
+    .line 750
+    :cond_35
+    invoke-virtual {p1}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
+
+    move-result p0
+
+    if-nez p0, :cond_5c
+
+    if-eqz v1, :cond_5c
+
+    .line 751
+    invoke-virtual/range {p3 .. p3}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+
+    move-result-object p0
+
+    new-instance p1, Ljava/lang/StringBuilder;
+
+    invoke-direct {p1}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string p2, "\u041e\u0448\u0438\u0431\u043a\u0430 \u0437\u0430\u0433\u0440\u0443\u0437\u043a\u0438: "
+
+    invoke-virtual {p1, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object p1
+
+    invoke-virtual {p1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    const/4 p1, 0x1
+
+    invoke-static {v1, p0, p1}, Landroid/widget/Toast;->makeText(Landroid/content/Context;Ljava/lang/CharSequence;I)Landroid/widget/Toast;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Landroid/widget/Toast;->show()V
+
+    .line 753
+    :cond_5c
+    :goto_5c
     return-void
 .end method
 
 .method static synthetic lambda$forceUpdate$0(Landroid/content/Context;)V
     .registers 3
 
-    .line 137
+    .line 148
     const-string v0, "\u041f\u043e\u0434\u0433\u043e\u0442\u043e\u0432\u043a\u0430 \u043f\u0440\u0438\u043d\u0443\u0434\u0438\u0442\u0435\u043b\u044c\u043d\u043e\u0433\u043e \u043e\u0431\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u044f..."
 
     const/4 v1, 0x0
@@ -2659,7 +3414,7 @@
 .method static synthetic lambda$forceUpdate$1(Landroid/os/Handler;Landroid/content/Context;Landroid/app/Activity;)V
     .registers 8
 
-    .line 142
+    .line 153
     :try_start_0
     invoke-static {}, Lone/me/mods/ModUpdater;->fetchLatestRelease()Lone/me/mods/ModUpdater$ReleaseInfo;
 
@@ -2667,14 +3422,14 @@
     :try_end_4
     .catchall {:try_start_0 .. :try_end_4} :catchall_5
 
-    .line 145
+    .line 156
     goto :goto_12
 
-    .line 143
+    .line 154
     :catchall_5
     move-exception v0
 
-    .line 144
+    .line 155
     new-instance v0, Lone/me/mods/ModUpdater$ReleaseInfo;
 
     const-string v1, "\u041f\u0440\u044f\u043c\u0430\u044f \u0437\u0430\u0433\u0440\u0443\u0437\u043a\u0430 whitemax.apk \u0441 GitHub."
@@ -2687,25 +3442,25 @@
 
     invoke-direct {v0, v3, v4, v1, v2}, Lone/me/mods/ModUpdater$ReleaseInfo;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)V
 
-    .line 146
+    .line 157
     :goto_12
     nop
 
-    .line 147
-    new-instance v1, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda1;
+    .line 158
+    new-instance v1, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda3;
 
-    invoke-direct {v1, p1, p2, v0}, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda1;-><init>(Landroid/content/Context;Landroid/app/Activity;Lone/me/mods/ModUpdater$ReleaseInfo;)V
+    invoke-direct {v1, p1, p2, v0}, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda3;-><init>(Landroid/content/Context;Landroid/app/Activity;Lone/me/mods/ModUpdater$ReleaseInfo;)V
 
     invoke-virtual {p0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
-    .line 148
+    .line 159
     return-void
 .end method
 
 .method static synthetic lambda$forceUpdate$2(Landroid/content/Context;Landroid/app/Activity;Lone/me/mods/ModUpdater$ReleaseInfo;)V
     .registers 4
 
-    .line 147
+    .line 158
     const/4 v0, 0x1
 
     invoke-static {p0, p1, p2, v0}, Lone/me/mods/ModUpdater;->showUpdateDialog(Landroid/content/Context;Landroid/app/Activity;Lone/me/mods/ModUpdater$ReleaseInfo;Z)V
@@ -2714,58 +3469,100 @@
 .end method
 
 .method static synthetic lambda$showInstallPermissionDialogIfNeeded$0(Landroid/content/Context;)V
-    .registers 5
+    .registers 6
 
-    .line 470
+    .line 561
+    :try_start_0
     new-instance v0, Landroid/content/Intent;
 
-    .line 471
+    const-string v1, "android.settings.MANAGE_UNKNOWN_APP_SOURCES"
+
+    .line 562
     invoke-virtual {p0}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
-
-    move-result-object v1
-
-    new-instance v2, Ljava/lang/StringBuilder;
-
-    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v3, "package:"
-
-    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v2
 
-    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    new-instance v3, Ljava/lang/StringBuilder;
 
-    move-result-object v1
+    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    const-string v4, "package:"
 
-    move-result-object v1
+    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-static {v1}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
+    move-result-object v3
 
-    move-result-object v1
+    invoke-virtual {v3, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const-string v2, "android.settings.MANAGE_UNKNOWN_APP_SOURCES"
+    move-result-object v2
 
-    invoke-direct {v0, v2, v1}, Landroid/content/Intent;-><init>(Ljava/lang/String;Landroid/net/Uri;)V
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    .line 472
+    move-result-object v2
+
+    invoke-static {v2}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
+
+    move-result-object v2
+
+    invoke-direct {v0, v1, v2}, Landroid/content/Intent;-><init>(Ljava/lang/String;Landroid/net/Uri;)V
+
+    .line 563
     const/high16 v1, 0x10000000
 
     invoke-virtual {v0, v1}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
 
-    .line 473
+    .line 564
     invoke-virtual {p0, v0}, Landroid/content/Context;->startActivity(Landroid/content/Intent;)V
+    :try_end_2a
+    .catchall {:try_start_0 .. :try_end_2a} :catchall_2b
 
-    .line 474
+    .line 567
+    goto :goto_4b
+
+    .line 565
+    :catchall_2b
+    move-exception v0
+
+    .line 566
+    invoke-virtual {v0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+
+    move-result-object v0
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v2, "\u041d\u0435 \u0443\u0434\u0430\u043b\u043e\u0441\u044c \u043e\u0442\u043a\u0440\u044b\u0442\u044c \u043d\u0430\u0441\u0442\u0440\u043e\u0439\u043a\u0438: "
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v1
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    const/4 v1, 0x1
+
+    invoke-static {p0, v0, v1}, Landroid/widget/Toast;->makeText(Landroid/content/Context;Ljava/lang/CharSequence;I)Landroid/widget/Toast;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Landroid/widget/Toast;->show()V
+
+    .line 568
+    :goto_4b
     return-void
 .end method
 
 .method static synthetic lambda$showUpdateDialog$0(Landroid/content/Context;Landroid/app/Activity;Lone/me/mods/ModUpdater$ReleaseInfo;)V
     .registers 3
 
-    .line 454
+    .line 545
     iget-object p2, p2, Lone/me/mods/ModUpdater$ReleaseInfo;->downloadUrl:Ljava/lang/String;
 
     invoke-static {p0, p1, p2}, Lone/me/mods/ModUpdater;->downloadAndInstall(Landroid/content/Context;Landroid/app/Activity;Ljava/lang/String;)V
@@ -2776,7 +3573,7 @@
 .method public static launchApkInstaller(Landroid/content/Context;Landroid/app/Activity;Ljava/io/File;)V
     .registers 4
 
-    .line 640
+    .line 764
     :try_start_0
     invoke-static {p0, p1}, Lone/me/mods/ModUpdater;->showInstallPermissionDialogIfNeeded(Landroid/content/Context;Landroid/app/Activity;)Z
 
@@ -2786,42 +3583,42 @@
 
     return-void
 
-    .line 641
+    .line 765
     :cond_7
     invoke-static {p0, p2}, Lone/me/mods/Mods;->getApkProviderUri(Landroid/content/Context;Ljava/io/File;)Landroid/net/Uri;
 
     move-result-object p1
 
-    .line 642
+    .line 766
     new-instance p2, Landroid/content/Intent;
 
     const-string v0, "android.intent.action.VIEW"
 
     invoke-direct {p2, v0}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
 
-    .line 643
+    .line 767
     const-string v0, "application/vnd.android.package-archive"
 
     invoke-virtual {p2, p1, v0}, Landroid/content/Intent;->setDataAndType(Landroid/net/Uri;Ljava/lang/String;)Landroid/content/Intent;
 
-    .line 644
+    .line 768
     const p1, 0x10000001
 
     invoke-virtual {p2, p1}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
 
-    .line 645
+    .line 769
     invoke-virtual {p0, p2}, Landroid/content/Context;->startActivity(Landroid/content/Intent;)V
     :try_end_20
     .catchall {:try_start_0 .. :try_end_20} :catchall_21
 
-    .line 648
+    .line 772
     goto :goto_41
 
-    .line 646
+    .line 770
     :catchall_21
     move-exception p1
 
-    .line 647
+    .line 771
     invoke-virtual {p1}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
 
     move-result-object p1
@@ -2852,7 +3649,7 @@
 
     invoke-virtual {p0}, Landroid/widget/Toast;->show()V
 
-    .line 649
+    .line 773
     :goto_41
     return-void
 .end method
@@ -2860,7 +3657,7 @@
 .method private static moveOrCopyFile(Ljava/io/File;Ljava/io/File;)Z
     .registers 8
 
-    .line 486
+    .line 577
     invoke-virtual {p1}, Ljava/io/File;->exists()Z
 
     move-result v0
@@ -2869,7 +3666,7 @@
 
     invoke-virtual {p1}, Ljava/io/File;->delete()Z
 
-    .line 487
+    .line 578
     :cond_9
     invoke-virtual {p0, p1}, Ljava/io/File;->renameTo(Ljava/io/File;)Z
 
@@ -2881,7 +3678,7 @@
 
     return v1
 
-    .line 488
+    .line 579
     :cond_11
     const/4 v0, 0x0
 
@@ -2899,13 +3696,13 @@
     :try_end_1c
     .catchall {:try_start_17 .. :try_end_1c} :catchall_44
 
-    .line 489
+    .line 580
     const p1, 0x8000
 
     :try_start_1f
     new-array p1, p1, [B
 
-    .line 491
+    .line 582
     :goto_21
     invoke-virtual {v2, p1}, Ljava/io/FileInputStream;->read([B)I
 
@@ -2919,19 +3716,19 @@
 
     goto :goto_21
 
-    .line 492
+    .line 583
     :cond_2c
     invoke-virtual {v3}, Ljava/io/FileOutputStream;->flush()V
 
-    .line 493
+    .line 584
     invoke-virtual {p0}, Ljava/io/File;->delete()Z
     :try_end_32
     .catchall {:try_start_1f .. :try_end_32} :catchall_3a
 
-    .line 494
+    .line 585
     nop
 
-    .line 495
+    .line 586
     :try_start_33
     invoke-virtual {v3}, Ljava/io/FileOutputStream;->close()V
     :try_end_36
@@ -2942,10 +3739,10 @@
     :try_end_39
     .catchall {:try_start_36 .. :try_end_39} :catchall_4e
 
-    .line 494
+    .line 585
     return v1
 
-    .line 488
+    .line 579
     :catchall_3a
     move-exception p0
 
@@ -2988,18 +3785,18 @@
     :try_end_4e
     .catchall {:try_start_4a .. :try_end_4e} :catchall_4e
 
-    .line 495
+    .line 586
     :catchall_4e
     move-exception p0
 
-    .line 496
+    .line 587
     return v0
 .end method
 
 .method public static normalizeVersion(Ljava/lang/String;)Ljava/lang/String;
     .registers 1
 
-    .line 233
+    .line 261
     invoke-static {p0}, Lone/me/mods/ModUpdater;->cleanTag(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
@@ -3008,55 +3805,120 @@
 .end method
 
 .method private static parseIntSafe(Ljava/lang/String;)I
-    .registers 4
+    .registers 7
 
-    .line 288
+    .line 330
     const/4 v0, 0x0
 
-    :try_start_1
-    const-string v1, "[^0-9]"
+    if-eqz p0, :cond_43
 
-    const-string v2, ""
-
-    invoke-virtual {p0, v1, v2}, Ljava/lang/String;->replaceAll(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object p0
-
-    .line 289
     invoke-virtual {p0}, Ljava/lang/String;->isEmpty()Z
 
     move-result v1
 
-    if-eqz v1, :cond_10
+    if-eqz v1, :cond_a
 
-    goto :goto_14
+    goto :goto_43
 
-    :cond_10
-    invoke-static {p0}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
+    .line 331
+    :cond_a
+    nop
 
-    move-result v0
-    :try_end_14
-    .catchall {:try_start_1 .. :try_end_14} :catchall_15
+    .line 332
+    invoke-virtual {p0}, Ljava/lang/String;->length()I
 
-    :goto_14
+    move-result v1
+
+    move v2, v0
+
+    .line 333
+    :goto_10
+    if-ge v2, v1, :cond_1f
+
+    invoke-virtual {p0, v2}, Ljava/lang/String;->charAt(I)C
+
+    move-result v3
+
+    invoke-static {v3}, Ljava/lang/Character;->isWhitespace(C)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_1f
+
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_10
+
+    .line 334
+    :cond_1f
+    move v3, v2
+
+    .line 335
+    :goto_20
+    if-ge v3, v1, :cond_35
+
+    invoke-virtual {p0, v3}, Ljava/lang/String;->charAt(I)C
+
+    move-result v4
+
+    const/16 v5, 0x30
+
+    if-lt v4, v5, :cond_35
+
+    invoke-virtual {p0, v3}, Ljava/lang/String;->charAt(I)C
+
+    move-result v4
+
+    const/16 v5, 0x39
+
+    if-gt v4, v5, :cond_35
+
+    add-int/lit8 v3, v3, 0x1
+
+    goto :goto_20
+
+    .line 336
+    :cond_35
+    if-ne v3, v2, :cond_38
+
     return v0
 
-    .line 290
-    :catchall_15
+    .line 338
+    :cond_38
+    :try_start_38
+    invoke-virtual {p0, v2, v3}, Ljava/lang/String;->substring(II)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {p0}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
+
+    move-result p0
+    :try_end_40
+    .catchall {:try_start_38 .. :try_end_40} :catchall_41
+
+    return p0
+
+    .line 339
+    :catchall_41
     move-exception p0
 
-    .line 291
+    .line 340
+    return v0
+
+    .line 330
+    :cond_43
+    :goto_43
     return v0
 .end method
 
 .method private static parsePart(Ljava/lang/String;I)[I
     .registers 5
 
-    .line 243
+    .line 271
     new-array v0, p1, [I
 
-    .line 244
-    if-eqz p0, :cond_23
+    .line 272
+    if-eqz p0, :cond_30
 
     invoke-virtual {p0}, Ljava/lang/String;->isEmpty()Z
 
@@ -3064,59 +3926,76 @@
 
     if-eqz v1, :cond_b
 
-    goto :goto_23
+    goto :goto_30
 
-    .line 245
+    .line 273
     :cond_b
+    const/16 v1, 0x2b
+
+    invoke-virtual {p0, v1}, Ljava/lang/String;->indexOf(I)I
+
+    move-result v1
+
+    .line 274
+    const/4 v2, 0x0
+
+    if-ltz v1, :cond_18
+
+    invoke-virtual {p0, v2, v1}, Ljava/lang/String;->substring(II)Ljava/lang/String;
+
+    move-result-object p0
+
+    .line 275
+    :cond_18
     const-string v1, "[.]"
 
     invoke-virtual {p0, v1}, Ljava/lang/String;->split(Ljava/lang/String;)[Ljava/lang/String;
 
     move-result-object p0
 
-    .line 246
-    const/4 v1, 0x0
+    .line 276
+    nop
 
-    :goto_12
-    if-ge v1, p1, :cond_22
+    :goto_1f
+    if-ge v2, p1, :cond_2f
 
-    array-length v2, p0
+    array-length v1, p0
 
-    if-ge v1, v2, :cond_22
+    if-ge v2, v1, :cond_2f
 
-    .line 247
-    aget-object v2, p0, v1
+    .line 277
+    aget-object v1, p0, v2
 
-    invoke-static {v2}, Lone/me/mods/ModUpdater;->parseIntSafe(Ljava/lang/String;)I
+    invoke-static {v1}, Lone/me/mods/ModUpdater;->parseIntSafe(Ljava/lang/String;)I
 
-    move-result v2
+    move-result v1
 
-    aput v2, v0, v1
+    aput v1, v0, v2
 
-    .line 246
-    add-int/lit8 v1, v1, 0x1
+    .line 276
+    add-int/lit8 v2, v2, 0x1
 
-    goto :goto_12
+    goto :goto_1f
 
-    .line 249
-    :cond_22
+    .line 279
+    :cond_2f
     return-object v0
 
-    .line 244
-    :cond_23
-    :goto_23
+    .line 272
+    :cond_30
+    :goto_30
     return-object v0
 .end method
 
 .method private static parseVersion(Ljava/lang/String;)Lone/me/mods/ModUpdater$ParsedVersion;
-    .registers 7
+    .registers 9
 
-    .line 253
+    .line 283
     invoke-static {p0}, Lone/me/mods/ModUpdater;->cleanTag(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
-    .line 254
+    .line 284
     invoke-virtual {p0}, Ljava/lang/String;->isEmpty()Z
 
     move-result v0
@@ -3137,42 +4016,47 @@
 
     return-object p0
 
-    .line 255
+    .line 285
     :cond_16
     const/16 v0, 0x2d
 
     invoke-virtual {p0, v0}, Ljava/lang/String;->indexOf(I)I
 
-    move-result v0
+    move-result v3
 
-    .line 256
-    const/16 v3, 0x14
+    .line 286
+    const/16 v4, 0x14
 
-    if-lez v0, :cond_63
+    if-lez v3, :cond_97
 
     invoke-virtual {p0}, Ljava/lang/String;->length()I
 
-    move-result v4
+    move-result v5
 
-    add-int/lit8 v4, v4, -0x1
+    add-int/lit8 v5, v5, -0x1
 
-    if-ge v0, v4, :cond_63
+    if-ge v3, v5, :cond_97
 
-    .line 257
-    const/4 v4, 0x0
+    .line 287
+    const/4 v5, 0x0
 
-    invoke-virtual {p0, v4, v0}, Ljava/lang/String;->substring(II)Ljava/lang/String;
+    invoke-virtual {p0, v5, v3}, Ljava/lang/String;->substring(II)Ljava/lang/String;
 
-    move-result-object v4
+    move-result-object v5
 
-    invoke-virtual {v4}, Ljava/lang/String;->trim()Ljava/lang/String;
+    invoke-virtual {v5}, Ljava/lang/String;->trim()Ljava/lang/String;
 
-    move-result-object v4
+    move-result-object v5
 
-    .line 258
-    add-int/lit8 v0, v0, 0x1
+    .line 288
+    invoke-virtual {p0, v0}, Ljava/lang/String;->lastIndexOf(I)I
 
-    invoke-virtual {p0, v0}, Ljava/lang/String;->substring(I)Ljava/lang/String;
+    move-result v0
+
+    .line 289
+    add-int/lit8 v6, v0, 0x1
+
+    invoke-virtual {p0, v6}, Ljava/lang/String;->substring(I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -3180,29 +4064,32 @@
 
     move-result-object p0
 
-    .line 259
-    invoke-static {v4}, Lone/me/mods/ModUpdater;->firstInt(Ljava/lang/String;)I
+    .line 290
+    invoke-static {v5}, Lone/me/mods/ModUpdater;->firstInt(Ljava/lang/String;)I
 
-    move-result v0
+    move-result v6
 
-    .line 260
+    .line 291
     invoke-static {p0}, Lone/me/mods/ModUpdater;->firstInt(Ljava/lang/String;)I
 
-    move-result v5
+    move-result v7
 
-    .line 261
-    if-lt v0, v3, :cond_55
+    .line 292
+    if-ne v0, v3, :cond_79
 
-    if-ge v5, v3, :cond_55
+    .line 293
+    if-lt v6, v4, :cond_5b
 
-    .line 263
+    if-ge v7, v4, :cond_5b
+
+    .line 295
     new-instance v0, Lone/me/mods/ModUpdater$ParsedVersion;
 
     invoke-static {p0, v2}, Lone/me/mods/ModUpdater;->parsePart(Ljava/lang/String;I)[I
 
     move-result-object p0
 
-    invoke-static {v4, v1}, Lone/me/mods/ModUpdater;->parsePart(Ljava/lang/String;I)[I
+    invoke-static {v5, v1}, Lone/me/mods/ModUpdater;->parsePart(Ljava/lang/String;I)[I
 
     move-result-object v1
 
@@ -3210,11 +4097,16 @@
 
     return-object v0
 
-    .line 266
-    :cond_55
+    .line 297
+    :cond_5b
+    if-ge v6, v4, :cond_6d
+
+    if-lt v7, v4, :cond_6d
+
+    .line 299
     new-instance v0, Lone/me/mods/ModUpdater$ParsedVersion;
 
-    invoke-static {v4, v2}, Lone/me/mods/ModUpdater;->parsePart(Ljava/lang/String;I)[I
+    invoke-static {v5, v2}, Lone/me/mods/ModUpdater;->parsePart(Ljava/lang/String;I)[I
 
     move-result-object v2
 
@@ -3226,15 +4118,64 @@
 
     return-object v0
 
-    .line 268
-    :cond_63
+    .line 302
+    :cond_6d
+    new-instance p0, Lone/me/mods/ModUpdater$ParsedVersion;
+
+    invoke-static {v5, v2}, Lone/me/mods/ModUpdater;->parsePart(Ljava/lang/String;I)[I
+
+    move-result-object v0
+
+    new-array v1, v1, [I
+
+    invoke-direct {p0, v0, v1}, Lone/me/mods/ModUpdater$ParsedVersion;-><init>([I[I)V
+
+    return-object p0
+
+    .line 305
+    :cond_79
+    if-ge v6, v4, :cond_8b
+
+    if-lt v7, v4, :cond_8b
+
+    .line 306
+    new-instance v0, Lone/me/mods/ModUpdater$ParsedVersion;
+
+    invoke-static {v5, v2}, Lone/me/mods/ModUpdater;->parsePart(Ljava/lang/String;I)[I
+
+    move-result-object v2
+
+    invoke-static {p0, v1}, Lone/me/mods/ModUpdater;->parsePart(Ljava/lang/String;I)[I
+
+    move-result-object p0
+
+    invoke-direct {v0, v2, p0}, Lone/me/mods/ModUpdater$ParsedVersion;-><init>([I[I)V
+
+    return-object v0
+
+    .line 308
+    :cond_8b
+    new-instance p0, Lone/me/mods/ModUpdater$ParsedVersion;
+
+    invoke-static {v5, v2}, Lone/me/mods/ModUpdater;->parsePart(Ljava/lang/String;I)[I
+
+    move-result-object v0
+
+    new-array v1, v1, [I
+
+    invoke-direct {p0, v0, v1}, Lone/me/mods/ModUpdater$ParsedVersion;-><init>([I[I)V
+
+    return-object p0
+
+    .line 311
+    :cond_97
     invoke-static {p0}, Lone/me/mods/ModUpdater;->firstInt(Ljava/lang/String;)I
 
     move-result v0
 
-    if-lt v0, v3, :cond_75
+    if-lt v0, v4, :cond_a9
 
-    .line 269
+    .line 312
     new-instance v0, Lone/me/mods/ModUpdater$ParsedVersion;
 
     new-array v2, v2, [I
@@ -3247,8 +4188,8 @@
 
     return-object v0
 
-    .line 271
-    :cond_75
+    .line 314
+    :cond_a9
     new-instance v0, Lone/me/mods/ModUpdater$ParsedVersion;
 
     invoke-static {p0, v2}, Lone/me/mods/ModUpdater;->parsePart(Ljava/lang/String;I)[I
@@ -3263,15 +4204,15 @@
 .end method
 
 .method private static renderMarkdown(Ljava/lang/String;Z)Ljava/lang/CharSequence;
-    .registers 14
+    .registers 16
 
-    .line 296
+    .line 345
     new-instance v0, Landroid/text/SpannableStringBuilder;
 
     invoke-direct {v0}, Landroid/text/SpannableStringBuilder;-><init>()V
 
-    .line 297
-    if-eqz p0, :cond_133
+    .line 346
+    if-eqz p0, :cond_179
 
     invoke-virtual {p0}, Ljava/lang/String;->isEmpty()Z
 
@@ -3279,9 +4220,9 @@
 
     if-eqz v1, :cond_f
 
-    goto/16 :goto_133
+    goto/16 :goto_179
 
-    .line 298
+    .line 347
     :cond_f
     const-string v1, "\r\n"
 
@@ -3305,7 +4246,7 @@
 
     move-result-object p0
 
-    .line 299
+    .line 348
     if-eqz p1, :cond_2a
 
     const v1, -0x827a6c
@@ -3315,342 +4256,425 @@
     :cond_2a
     const v1, -0x635c51
 
-    .line 300
+    .line 349
     :goto_2d
-    const/4 v2, 0x0
+    if-eqz p1, :cond_33
 
-    move v4, v2
+    const v2, 0x33ffffff
 
-    :goto_2f
-    array-length v5, p0
+    goto :goto_35
 
-    if-ge v4, v5, :cond_132
+    :cond_33
+    const/high16 v2, 0x18000000
 
-    .line 301
-    if-lez v4, :cond_37
-
-    invoke-virtual {v0, v3}, Landroid/text/SpannableStringBuilder;->append(C)Landroid/text/SpannableStringBuilder;
-
-    .line 302
-    :cond_37
-    aget-object v5, p0, v4
-
-    .line 303
-    invoke-virtual {v5}, Ljava/lang/String;->trim()Ljava/lang/String;
-
-    move-result-object v6
-
-    .line 304
-    const-string v7, "---"
-
-    invoke-virtual {v7, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v7
-
-    const/16 v8, 0x21
-
-    if-nez v7, :cond_118
-
-    const-string v7, "***"
-
-    invoke-virtual {v7, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v7
-
-    if-nez v7, :cond_118
-
-    const-string v7, "___"
-
-    invoke-virtual {v7, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v7
-
-    if-eqz v7, :cond_59
-
-    goto/16 :goto_118
-
-    .line 310
-    :cond_59
+    .line 350
+    :goto_35
     nop
 
-    .line 311
+    .line 351
+    const/4 v4, 0x0
+
+    move v5, v4
+
+    move v6, v5
+
+    :goto_39
+    array-length v7, p0
+
+    if-ge v5, v7, :cond_178
+
+    .line 352
+    aget-object v7, p0, v5
+
+    .line 353
+    invoke-virtual {v7}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object v8
+
+    .line 354
+    const-string v9, "```"
+
+    invoke-virtual {v8, v9}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result v9
+
+    if-eqz v9, :cond_4f
+
+    .line 355
     nop
 
-    .line 312
-    const-string v7, "### "
+    .line 356
+    xor-int/lit8 v6, v6, 0x1
 
-    invoke-virtual {v6, v7}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+    goto/16 :goto_174
 
-    move-result v7
-
-    const/4 v9, 0x0
-
-    if-eqz v7, :cond_6f
-
-    .line 313
-    nop
-
-    .line 314
-    const/4 v5, 0x4
-
-    invoke-virtual {v6, v5}, Ljava/lang/String;->substring(I)Ljava/lang/String;
-
-    move-result-object v5
-
-    const v6, 0x3f8a3d71    # 1.08f
-
-    goto/16 :goto_ed
-
-    .line 315
-    :cond_6f
-    const-string v7, "## "
-
-    invoke-virtual {v6, v7}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
-
-    move-result v7
-
-    if-eqz v7, :cond_82
-
-    .line 316
-    nop
-
-    .line 317
-    const/4 v5, 0x3
-
-    invoke-virtual {v6, v5}, Ljava/lang/String;->substring(I)Ljava/lang/String;
-
-    move-result-object v5
-
-    const v6, 0x3f933333    # 1.15f
-
-    goto/16 :goto_ed
-
-    .line 318
-    :cond_82
-    const-string v7, "# "
-
-    invoke-virtual {v6, v7}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
-
-    move-result v7
-
-    const/4 v10, 0x2
-
-    if-eqz v7, :cond_94
-
-    .line 319
-    nop
-
-    .line 320
-    invoke-virtual {v6, v10}, Ljava/lang/String;->substring(I)Ljava/lang/String;
-
-    move-result-object v5
-
-    const v6, 0x3f9eb852    # 1.24f
-
-    goto :goto_ed
-
-    .line 322
-    :cond_94
-    move v6, v2
-
-    .line 323
-    :goto_95
-    invoke-virtual {v5}, Ljava/lang/String;->length()I
-
-    move-result v7
-
-    if-ge v6, v7, :cond_ae
-
-    invoke-virtual {v5, v6}, Ljava/lang/String;->charAt(I)C
-
-    move-result v7
-
-    const/16 v11, 0x20
-
-    if-eq v7, v11, :cond_ab
-
-    invoke-virtual {v5, v6}, Ljava/lang/String;->charAt(I)C
-
-    move-result v7
-
-    const/16 v11, 0x9
-
-    if-ne v7, v11, :cond_ae
-
-    :cond_ab
-    add-int/lit8 v6, v6, 0x1
-
-    goto :goto_95
-
-    .line 324
-    :cond_ae
-    invoke-virtual {v5, v6}, Ljava/lang/String;->substring(I)Ljava/lang/String;
-
-    move-result-object v7
-
-    .line 325
-    const-string v11, "- "
-
-    invoke-virtual {v7, v11}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
-
-    move-result v11
-
-    if-nez v11, :cond_cd
-
-    const-string v11, "* "
-
-    invoke-virtual {v7, v11}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
-
-    move-result v11
-
-    if-nez v11, :cond_cd
-
-    const-string v11, "+ "
-
-    invoke-virtual {v7, v11}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
-
-    move-result v11
-
-    if-eqz v11, :cond_cb
-
-    goto :goto_cd
-
-    :cond_cb
-    move v6, v9
-
-    goto :goto_ed
-
-    .line 326
-    :cond_cd
-    :goto_cd
-    invoke-virtual {v5, v2, v6}, Ljava/lang/String;->substring(II)Ljava/lang/String;
-
-    move-result-object v5
-
-    invoke-virtual {v7, v10}, Ljava/lang/String;->substring(I)Ljava/lang/String;
-
-    move-result-object v6
-
-    new-instance v7, Ljava/lang/StringBuilder;
-
-    invoke-direct {v7}, Ljava/lang/StringBuilder;-><init>()V
-
-    invoke-virtual {v7, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v5
-
-    const-string v7, "\u2022 "
-
-    invoke-virtual {v5, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v5
-
-    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v5
-
-    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v5
-
-    move v6, v9
-
-    .line 329
-    :goto_ed
-    invoke-virtual {v0}, Landroid/text/SpannableStringBuilder;->length()I
-
-    move-result v7
-
-    .line 330
-    invoke-static {v0, v5, p1}, Lone/me/mods/ModUpdater;->appendInlineMarkdown(Landroid/text/SpannableStringBuilder;Ljava/lang/String;Z)V
-
-    .line 331
-    cmpl-float v5, v6, v9
-
-    if-lez v5, :cond_12e
-
-    invoke-virtual {v0}, Landroid/text/SpannableStringBuilder;->length()I
-
-    move-result v5
-
-    if-le v5, v7, :cond_12e
-
-    .line 332
-    new-instance v5, Landroid/text/style/StyleSpan;
-
-    const/4 v9, 0x1
-
-    invoke-direct {v5, v9}, Landroid/text/style/StyleSpan;-><init>(I)V
-
+    .line 358
+    :cond_4f
     invoke-virtual {v0}, Landroid/text/SpannableStringBuilder;->length()I
 
     move-result v9
 
-    invoke-virtual {v0, v5, v7, v9, v8}, Landroid/text/SpannableStringBuilder;->setSpan(Ljava/lang/Object;III)V
+    if-lez v9, :cond_58
 
-    .line 333
-    new-instance v5, Landroid/text/style/RelativeSizeSpan;
+    invoke-virtual {v0, v3}, Landroid/text/SpannableStringBuilder;->append(C)Landroid/text/SpannableStringBuilder;
 
-    invoke-direct {v5, v6}, Landroid/text/style/RelativeSizeSpan;-><init>(F)V
+    .line 359
+    :cond_58
+    const/16 v9, 0x21
+
+    if-eqz v6, :cond_85
+
+    .line 360
+    invoke-virtual {v0}, Landroid/text/SpannableStringBuilder;->length()I
+
+    move-result v8
+
+    .line 361
+    invoke-virtual {v0, v7}, Landroid/text/SpannableStringBuilder;->append(Ljava/lang/CharSequence;)Landroid/text/SpannableStringBuilder;
+
+    .line 362
+    invoke-virtual {v0}, Landroid/text/SpannableStringBuilder;->length()I
+
+    move-result v7
+
+    if-le v7, v8, :cond_174
+
+    .line 363
+    new-instance v7, Landroid/text/style/TypefaceSpan;
+
+    const-string v10, "monospace"
+
+    invoke-direct {v7, v10}, Landroid/text/style/TypefaceSpan;-><init>(Ljava/lang/String;)V
 
     invoke-virtual {v0}, Landroid/text/SpannableStringBuilder;->length()I
 
-    move-result v6
+    move-result v10
 
-    invoke-virtual {v0, v5, v7, v6, v8}, Landroid/text/SpannableStringBuilder;->setSpan(Ljava/lang/Object;III)V
+    invoke-virtual {v0, v7, v8, v10, v9}, Landroid/text/SpannableStringBuilder;->setSpan(Ljava/lang/Object;III)V
 
-    goto :goto_12e
+    .line 364
+    new-instance v7, Landroid/text/style/BackgroundColorSpan;
 
-    .line 305
-    :cond_118
-    :goto_118
+    invoke-direct {v7, v2}, Landroid/text/style/BackgroundColorSpan;-><init>(I)V
+
     invoke-virtual {v0}, Landroid/text/SpannableStringBuilder;->length()I
 
-    move-result v5
+    move-result v10
 
-    .line 306
-    const-string v6, "\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500"
+    invoke-virtual {v0, v7, v8, v10, v9}, Landroid/text/SpannableStringBuilder;->setSpan(Ljava/lang/Object;III)V
 
-    invoke-virtual {v0, v6}, Landroid/text/SpannableStringBuilder;->append(Ljava/lang/CharSequence;)Landroid/text/SpannableStringBuilder;
+    goto/16 :goto_174
 
-    .line 307
-    new-instance v6, Landroid/text/style/ForegroundColorSpan;
+    .line 368
+    :cond_85
+    const-string v10, "---"
 
-    invoke-direct {v6, v1}, Landroid/text/style/ForegroundColorSpan;-><init>(I)V
+    invoke-virtual {v10, v8}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v10
+
+    if-nez v10, :cond_15e
+
+    const-string v10, "***"
+
+    invoke-virtual {v10, v8}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v10
+
+    if-nez v10, :cond_15e
+
+    const-string v10, "___"
+
+    invoke-virtual {v10, v8}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v10
+
+    if-eqz v10, :cond_9f
+
+    goto/16 :goto_15e
+
+    .line 374
+    :cond_9f
+    nop
+
+    .line 375
+    nop
+
+    .line 376
+    const-string v10, "### "
+
+    invoke-virtual {v8, v10}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result v10
+
+    const/4 v11, 0x0
+
+    if-eqz v10, :cond_b5
+
+    .line 377
+    nop
+
+    .line 378
+    const/4 v7, 0x4
+
+    invoke-virtual {v8, v7}, Ljava/lang/String;->substring(I)Ljava/lang/String;
+
+    move-result-object v7
+
+    const v8, 0x3f8a3d71    # 1.08f
+
+    goto/16 :goto_133
+
+    .line 379
+    :cond_b5
+    const-string v10, "## "
+
+    invoke-virtual {v8, v10}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result v10
+
+    if-eqz v10, :cond_c8
+
+    .line 380
+    nop
+
+    .line 381
+    const/4 v7, 0x3
+
+    invoke-virtual {v8, v7}, Ljava/lang/String;->substring(I)Ljava/lang/String;
+
+    move-result-object v7
+
+    const v8, 0x3f933333    # 1.15f
+
+    goto/16 :goto_133
+
+    .line 382
+    :cond_c8
+    const-string v10, "# "
+
+    invoke-virtual {v8, v10}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result v10
+
+    const/4 v12, 0x2
+
+    if-eqz v10, :cond_da
+
+    .line 383
+    nop
+
+    .line 384
+    invoke-virtual {v8, v12}, Ljava/lang/String;->substring(I)Ljava/lang/String;
+
+    move-result-object v7
+
+    const v8, 0x3f9eb852    # 1.24f
+
+    goto :goto_133
+
+    .line 386
+    :cond_da
+    move v8, v4
+
+    .line 387
+    :goto_db
+    invoke-virtual {v7}, Ljava/lang/String;->length()I
+
+    move-result v10
+
+    if-ge v8, v10, :cond_f4
+
+    invoke-virtual {v7, v8}, Ljava/lang/String;->charAt(I)C
+
+    move-result v10
+
+    const/16 v13, 0x20
+
+    if-eq v10, v13, :cond_f1
+
+    invoke-virtual {v7, v8}, Ljava/lang/String;->charAt(I)C
+
+    move-result v10
+
+    const/16 v13, 0x9
+
+    if-ne v10, v13, :cond_f4
+
+    :cond_f1
+    add-int/lit8 v8, v8, 0x1
+
+    goto :goto_db
+
+    .line 388
+    :cond_f4
+    invoke-virtual {v7, v8}, Ljava/lang/String;->substring(I)Ljava/lang/String;
+
+    move-result-object v10
+
+    .line 389
+    const-string v13, "- "
+
+    invoke-virtual {v10, v13}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result v13
+
+    if-nez v13, :cond_113
+
+    const-string v13, "* "
+
+    invoke-virtual {v10, v13}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result v13
+
+    if-nez v13, :cond_113
+
+    const-string v13, "+ "
+
+    invoke-virtual {v10, v13}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result v13
+
+    if-eqz v13, :cond_111
+
+    goto :goto_113
+
+    :cond_111
+    move v8, v11
+
+    goto :goto_133
+
+    .line 390
+    :cond_113
+    :goto_113
+    invoke-virtual {v7, v4, v8}, Ljava/lang/String;->substring(II)Ljava/lang/String;
+
+    move-result-object v7
+
+    invoke-virtual {v10, v12}, Ljava/lang/String;->substring(I)Ljava/lang/String;
+
+    move-result-object v8
+
+    new-instance v10, Ljava/lang/StringBuilder;
+
+    invoke-direct {v10}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v10, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v7
+
+    const-string v10, "\u2022 "
+
+    invoke-virtual {v7, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v7
+
+    invoke-virtual {v7, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v7
+
+    invoke-virtual {v7}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v7
+
+    move v8, v11
+
+    .line 393
+    :goto_133
+    invoke-virtual {v0}, Landroid/text/SpannableStringBuilder;->length()I
+
+    move-result v10
+
+    .line 394
+    invoke-static {v0, v7, p1}, Lone/me/mods/ModUpdater;->appendInlineMarkdown(Landroid/text/SpannableStringBuilder;Ljava/lang/String;Z)V
+
+    .line 395
+    cmpl-float v7, v8, v11
+
+    if-lez v7, :cond_174
 
     invoke-virtual {v0}, Landroid/text/SpannableStringBuilder;->length()I
 
     move-result v7
 
-    invoke-virtual {v0, v6, v5, v7, v8}, Landroid/text/SpannableStringBuilder;->setSpan(Ljava/lang/Object;III)V
+    if-le v7, v10, :cond_174
 
-    .line 308
+    .line 396
+    new-instance v7, Landroid/text/style/StyleSpan;
+
+    const/4 v11, 0x1
+
+    invoke-direct {v7, v11}, Landroid/text/style/StyleSpan;-><init>(I)V
+
+    invoke-virtual {v0}, Landroid/text/SpannableStringBuilder;->length()I
+
+    move-result v11
+
+    invoke-virtual {v0, v7, v10, v11, v9}, Landroid/text/SpannableStringBuilder;->setSpan(Ljava/lang/Object;III)V
+
+    .line 397
+    new-instance v7, Landroid/text/style/RelativeSizeSpan;
+
+    invoke-direct {v7, v8}, Landroid/text/style/RelativeSizeSpan;-><init>(F)V
+
+    invoke-virtual {v0}, Landroid/text/SpannableStringBuilder;->length()I
+
+    move-result v8
+
+    invoke-virtual {v0, v7, v10, v8, v9}, Landroid/text/SpannableStringBuilder;->setSpan(Ljava/lang/Object;III)V
+
+    goto :goto_174
+
+    .line 369
+    :cond_15e
+    :goto_15e
+    invoke-virtual {v0}, Landroid/text/SpannableStringBuilder;->length()I
+
+    move-result v7
+
+    .line 370
+    const-string v8, "\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500"
+
+    invoke-virtual {v0, v8}, Landroid/text/SpannableStringBuilder;->append(Ljava/lang/CharSequence;)Landroid/text/SpannableStringBuilder;
+
+    .line 371
+    new-instance v8, Landroid/text/style/ForegroundColorSpan;
+
+    invoke-direct {v8, v1}, Landroid/text/style/ForegroundColorSpan;-><init>(I)V
+
+    invoke-virtual {v0}, Landroid/text/SpannableStringBuilder;->length()I
+
+    move-result v10
+
+    invoke-virtual {v0, v8, v7, v10, v9}, Landroid/text/SpannableStringBuilder;->setSpan(Ljava/lang/Object;III)V
+
+    .line 372
     nop
 
-    .line 300
-    :cond_12e
-    :goto_12e
-    add-int/lit8 v4, v4, 0x1
+    .line 351
+    :cond_174
+    :goto_174
+    add-int/lit8 v5, v5, 0x1
 
-    goto/16 :goto_2f
+    goto/16 :goto_39
 
-    .line 336
-    :cond_132
+    .line 400
+    :cond_178
     return-object v0
 
-    .line 297
-    :cond_133
-    :goto_133
+    .line 346
+    :cond_179
+    :goto_179
     return-object v0
 .end method
 
 .method private static resolveLatestTagRedirect()Ljava/lang/String;
     .registers 4
 
-    .line 181
+    .line 192
     nop
 
-    .line 183
+    .line 194
     const/4 v0, 0x0
 
     :try_start_2
@@ -3660,7 +4684,7 @@
 
     invoke-direct {v1, v2}, Ljava/net/URL;-><init>(Ljava/lang/String;)V
 
-    .line 184
+    .line 195
     invoke-virtual {v1}, Ljava/net/URL;->openConnection()Ljava/net/URLConnection;
 
     move-result-object v1
@@ -3669,45 +4693,45 @@
     :try_end_f
     .catchall {:try_start_2 .. :try_end_f} :catchall_5c
 
-    .line 185
+    .line 196
     const/4 v0, 0x0
 
     :try_start_10
     invoke-virtual {v1, v0}, Ljava/net/HttpURLConnection;->setInstanceFollowRedirects(Z)V
 
-    .line 186
+    .line 197
     const-string v0, "HEAD"
 
     invoke-virtual {v1, v0}, Ljava/net/HttpURLConnection;->setRequestMethod(Ljava/lang/String;)V
 
-    .line 187
+    .line 198
     const/16 v0, 0x2710
 
     invoke-virtual {v1, v0}, Ljava/net/HttpURLConnection;->setConnectTimeout(I)V
 
-    .line 188
+    .line 199
     invoke-virtual {v1, v0}, Ljava/net/HttpURLConnection;->setReadTimeout(I)V
 
-    .line 189
+    .line 200
     const-string v0, "User-Agent"
 
-    const-string v2, "WhiteMAX-Mod/2.0.0-26.45.0"
+    const-string v2, "WhiteMAX-Mod/2.0.1-26.45.0"
 
     invoke-virtual {v1, v0, v2}, Ljava/net/HttpURLConnection;->setRequestProperty(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 190
+    .line 201
     invoke-virtual {v1}, Ljava/net/HttpURLConnection;->getResponseCode()I
 
     move-result v0
 
-    .line 191
+    .line 202
     const-string v2, "Location"
 
     invoke-virtual {v1, v2}, Ljava/net/HttpURLConnection;->getHeaderField(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 
-    .line 192
+    .line 203
     const/16 v3, 0x12c
 
     if-lt v0, v3, :cond_53
@@ -3718,14 +4742,14 @@
 
     if-eqz v2, :cond_53
 
-    .line 193
+    .line 204
     const-string v0, "/tag/"
 
     invoke-virtual {v2, v0}, Ljava/lang/String;->lastIndexOf(Ljava/lang/String;)I
 
     move-result v0
 
-    .line 194
+    .line 205
     if-ltz v0, :cond_53
 
     add-int/lit8 v0, v0, 0x5
@@ -3740,16 +4764,16 @@
     :try_end_4d
     .catchall {:try_start_10 .. :try_end_4d} :catchall_59
 
-    .line 198
+    .line 209
     if-eqz v1, :cond_52
 
     invoke-virtual {v1}, Ljava/net/HttpURLConnection;->disconnect()V
 
-    .line 194
+    .line 205
     :cond_52
     return-object v0
 
-    .line 198
+    .line 209
     :cond_53
     if-eqz v1, :cond_62
 
@@ -3757,7 +4781,7 @@
 
     goto :goto_62
 
-    .line 196
+    .line 207
     :catchall_59
     move-exception v0
 
@@ -3768,13 +4792,13 @@
     :catchall_5c
     move-exception v1
 
-    .line 198
+    .line 209
     :goto_5d
     if-eqz v0, :cond_62
 
     invoke-virtual {v0}, Ljava/net/HttpURLConnection;->disconnect()V
 
-    .line 200
+    .line 211
     :cond_62
     :goto_62
     const-string v0, ""
@@ -3783,9 +4807,9 @@
 .end method
 
 .method private static showInstallPermissionDialogIfNeeded(Landroid/content/Context;Landroid/app/Activity;)Z
-    .registers 15
+    .registers 9
 
-    .line 462
+    .line 553
     invoke-virtual {p0}, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
 
     move-result-object v0
@@ -3794,317 +4818,85 @@
 
     move-result v0
 
-    if-nez v0, :cond_2b
+    if-nez v0, :cond_22
 
-    .line 463
-    if-eqz p1, :cond_29
-
-    invoke-virtual {p1}, Landroid/app/Activity;->isFinishing()Z
+    .line 554
+    invoke-static {p1}, Lone/me/mods/ModUpdater;->isActivityAlive(Landroid/app/Activity;)Z
 
     move-result v0
 
-    if-nez v0, :cond_29
+    if-eqz v0, :cond_20
 
-    .line 464
-    new-instance v6, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda0;
+    .line 555
+    new-instance v5, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda2;
 
-    invoke-direct {v6, p0}, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda0;-><init>(Landroid/content/Context;)V
+    invoke-direct {v5, p0}, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda2;-><init>(Landroid/content/Context;)V
 
-    const/4 v11, 0x0
-
-    const/4 v12, 0x1
+    const/4 v6, 0x0
 
     const-string v2, "\u0420\u0430\u0437\u0440\u0435\u0448\u0438\u0442\u0435 \u0443\u0441\u0442\u0430\u043d\u043e\u0432\u043a\u0443"
 
     const-string v3, "\u0414\u043b\u044f \u0443\u0441\u0442\u0430\u043d\u043e\u0432\u043a\u0438 \u043e\u0431\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u044f \u043d\u0435\u043e\u0431\u0445\u043e\u0434\u0438\u043c\u043e \u0440\u0430\u0437\u0440\u0435\u0448\u0438\u0442\u044c \u0443\u0441\u0442\u0430\u043d\u043e\u0432\u043a\u0443 \u043f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u0439 \u0438\u0437 \u044d\u0442\u043e\u0433\u043e \u0438\u0441\u0442\u043e\u0447\u043d\u0438\u043a\u0430. \u041f\u043e\u0441\u043b\u0435 \u0432\u043a\u043b\u044e\u0447\u0435\u043d\u0438\u044f \u0432\u0435\u0440\u043d\u0438\u0442\u0435\u0441\u044c \u0438 \u043d\u0430\u0436\u043c\u0438\u0442\u0435 \u00ab\u0421\u043a\u0430\u0447\u0430\u0442\u044c \u0438 \u0443\u0441\u0442\u0430\u043d\u043e\u0432\u0438\u0442\u044c\u00bb."
 
-    const/4 v4, 0x0
-
-    const-string v5, "\u041d\u0430\u0441\u0442\u0440\u043e\u0439\u043a\u0438"
-
-    const/4 v7, 0x0
-
-    const/4 v8, 0x0
-
-    const/4 v9, 0x0
-
-    const-string v10, "\u041e\u0442\u043c\u0435\u043d\u0430"
+    const-string v4, "\u041d\u0430\u0441\u0442\u0440\u043e\u0439\u043a\u0438"
 
     move-object v1, p1
 
-    invoke-static/range {v1 .. v12}, Lone/me/mods/Mods;->showNativeDialog(Landroid/app/Activity;Ljava/lang/String;Ljava/lang/CharSequence;Landroid/view/View;Ljava/lang/String;Ljava/lang/Runnable;ZLjava/lang/String;Ljava/lang/Runnable;Ljava/lang/String;Ljava/lang/Runnable;Z)Landroid/app/Dialog;
+    invoke-static/range {v1 .. v6}, Lone/me/mods/Mods;->showConfirm(Landroid/app/Activity;Ljava/lang/String;Ljava/lang/CharSequence;Ljava/lang/String;Ljava/lang/Runnable;Z)Landroid/app/Dialog;
 
-    .line 480
-    :cond_29
+    .line 571
+    :cond_20
     const/4 p0, 0x1
 
     return p0
 
-    .line 482
-    :cond_2b
+    .line 573
+    :cond_22
     const/4 p0, 0x0
 
     return p0
 .end method
 
 .method public static showUpdateDialog(Landroid/content/Context;Landroid/app/Activity;Lone/me/mods/ModUpdater$ReleaseInfo;Z)V
-    .registers 16
+    .registers 5
 
-    .line 413
-    if-eqz p1, :cond_cf
+    .line 493
+    const/4 v0, 0x0
 
-    invoke-virtual {p1}, Landroid/app/Activity;->isFinishing()Z
+    invoke-static {p0, p1, p2, p3, v0}, Lone/me/mods/ModUpdater;->showUpdateDialog(Landroid/content/Context;Landroid/app/Activity;Lone/me/mods/ModUpdater$ReleaseInfo;ZZ)V
+
+    .line 494
+    return-void
+.end method
+
+.method public static showUpdateDialog(Landroid/content/Context;Landroid/app/Activity;Lone/me/mods/ModUpdater$ReleaseInfo;ZZ)V
+    .registers 17
+
+    .line 497
+    if-nez p4, :cond_9
+
+    invoke-static {}, Lone/me/mods/Mods;->isPanicActive()Z
 
     move-result v3
 
-    if-eqz v3, :cond_a
+    if-eqz v3, :cond_9
 
-    goto/16 :goto_cf
-
-    .line 419
-    :cond_a
-    const-string v3, "\n\u0422\u0435\u043a\u0443\u0449\u0430\u044f \u0432\u0435\u0440\u0441\u0438\u044f: 2.0.0-26.45.0"
-
-    if-eqz p3, :cond_28
-
-    .line 420
-    iget-object v4, p2, Lone/me/mods/ModUpdater$ReleaseInfo;->version:Ljava/lang/String;
-
-    new-instance v5, Ljava/lang/StringBuilder;
-
-    invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v6, "\u041f\u0440\u0438\u043d\u0443\u0434\u0438\u0442\u0435\u043b\u044c\u043d\u0430\u044f \u0443\u0441\u0442\u0430\u043d\u043e\u0432\u043a\u0430 \u0441 GitHub.\n\u0412\u0435\u0440\u0441\u0438\u044f \u043d\u0430 GitHub: "
-
-    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v5
-
-    invoke-virtual {v5, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v4
-
-    invoke-virtual {v4, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v3
-
-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v3
-
-    goto :goto_41
-
-    .line 421
-    :cond_28
-    iget-object v4, p2, Lone/me/mods/ModUpdater$ReleaseInfo;->version:Ljava/lang/String;
-
-    new-instance v5, Ljava/lang/StringBuilder;
-
-    invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v6, "\u0414\u043e\u0441\u0442\u0443\u043f\u043d\u0430 \u043d\u043e\u0432\u0430\u044f \u0432\u0435\u0440\u0441\u0438\u044f: "
-
-    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v5
-
-    invoke-virtual {v5, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v4
-
-    invoke-virtual {v4, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v3
-
-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v3
-
-    .line 423
-    :goto_41
-    nop
-
-    .line 424
-    iget-object v4, p2, Lone/me/mods/ModUpdater$ReleaseInfo;->notes:Ljava/lang/String;
-
-    const/4 v5, 0x0
-
-    if-eqz v4, :cond_b0
-
-    iget-object v4, p2, Lone/me/mods/ModUpdater$ReleaseInfo;->notes:Ljava/lang/String;
-
-    invoke-virtual {v4}, Ljava/lang/String;->trim()Ljava/lang/String;
-
-    move-result-object v4
-
-    invoke-virtual {v4}, Ljava/lang/String;->isEmpty()Z
-
-    move-result v4
-
-    if-nez v4, :cond_b0
-
-    .line 425
-    invoke-virtual {p1}, Landroid/app/Activity;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v4
-
-    invoke-virtual {v4}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
-
-    move-result-object v4
-
-    iget v4, v4, Landroid/util/DisplayMetrics;->density:F
-
-    .line 426
-    invoke-virtual {p1}, Landroid/app/Activity;->getWindow()Landroid/view/Window;
-
-    move-result-object v6
-
-    if-eqz v6, :cond_6b
-
-    invoke-virtual {p1}, Landroid/app/Activity;->getWindow()Landroid/view/Window;
-
-    move-result-object v5
-
-    invoke-virtual {v5}, Landroid/view/Window;->getDecorView()Landroid/view/View;
-
-    move-result-object v5
-
-    :cond_6b
-    invoke-static {p1, v5}, Lone/me/mods/Mods;->isNightContext(Landroid/content/Context;Landroid/view/View;)Z
-
-    move-result v5
-
-    .line 427
-    const/high16 v6, 0x43820000    # 260.0f
-
-    mul-float/2addr v6, v4
-
-    float-to-int v6, v6
-
-    .line 428
-    new-instance v7, Lone/me/mods/ModUpdater$1;
-
-    invoke-direct {v7, p1, v6}, Lone/me/mods/ModUpdater$1;-><init>(Landroid/content/Context;I)V
-
-    .line 437
-    new-instance v6, Landroid/widget/TextView;
-
-    invoke-direct {v6, p1}, Landroid/widget/TextView;-><init>(Landroid/content/Context;)V
-
-    .line 438
-    iget-object v8, p2, Lone/me/mods/ModUpdater$ReleaseInfo;->notes:Ljava/lang/String;
-
-    invoke-virtual {v8}, Ljava/lang/String;->trim()Ljava/lang/String;
-
-    move-result-object v8
-
-    invoke-static {v8, v5}, Lone/me/mods/ModUpdater;->renderMarkdown(Ljava/lang/String;Z)Ljava/lang/CharSequence;
-
-    move-result-object v8
-
-    invoke-virtual {v6, v8}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
-
-    .line 439
-    const/high16 v8, 0x41580000    # 13.5f
-
-    invoke-virtual {v6, v8}, Landroid/widget/TextView;->setTextSize(F)V
-
-    .line 440
-    const/high16 v8, 0x40000000    # 2.0f
-
-    mul-float/2addr v8, v4
-
-    const v9, 0x3f99999a    # 1.2f
-
-    invoke-virtual {v6, v8, v9}, Landroid/widget/TextView;->setLineSpacing(FF)V
-
-    .line 441
-    if-eqz v5, :cond_9e
-
-    const v5, -0x2a251d
-
-    goto :goto_a1
-
-    :cond_9e
-    const v5, -0xc8beaf
-
-    :goto_a1
-    invoke-virtual {v6, v5}, Landroid/widget/TextView;->setTextColor(I)V
-
-    .line 442
-    const/high16 v5, 0x40800000    # 4.0f
-
-    mul-float/2addr v4, v5
-
-    float-to-int v4, v4
-
-    .line 443
-    nop
-
-    .line 444
-    invoke-virtual {v6, v4, v4, v4, v4}, Landroid/widget/TextView;->setPadding(IIII)V
-
-    .line 445
-    invoke-virtual {v7, v6}, Landroid/widget/ScrollView;->addView(Landroid/view/View;)V
-
-    .line 446
-    move-object v5, v7
-
-    .line 449
-    :cond_b0
-    nop
-
-    .line 451
-    if-eqz p3, :cond_b6
-
-    const-string v4, "\u0423\u0441\u0442\u0430\u043d\u043e\u0432\u0438\u0442\u044c whitemax.apk"
-
-    goto :goto_b8
-
-    :cond_b6
-    const-string v4, "\u0414\u043e\u0441\u0442\u0443\u043f\u043d\u043e \u043e\u0431\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u0435"
-
-    :goto_b8
-    move-object v6, v3
-
-    move-object v3, v5
-
-    new-instance v5, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda10;
-
-    invoke-direct {v5, p0, p1, p2}, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda10;-><init>(Landroid/content/Context;Landroid/app/Activity;Lone/me/mods/ModUpdater$ReleaseInfo;)V
-
-    .line 449
-    move-object v1, v4
-
-    const-string v4, "\u0421\u043a\u0430\u0447\u0430\u0442\u044c \u0438 \u0443\u0441\u0442\u0430\u043d\u043e\u0432\u0438\u0442\u044c"
-
-    move-object v2, v6
-
-    const/4 v6, 0x0
-
-    const/4 v7, 0x0
-
-    const/4 v8, 0x0
-
-    const-string v9, "\u041f\u043e\u0437\u0436\u0435"
-
-    const/4 v10, 0x0
-
-    const/4 v11, 0x1
-
-    move-object v0, p1
-
-    invoke-static/range {v0 .. v11}, Lone/me/mods/Mods;->showNativeDialog(Landroid/app/Activity;Ljava/lang/String;Ljava/lang/CharSequence;Landroid/view/View;Ljava/lang/String;Ljava/lang/Runnable;ZLjava/lang/String;Ljava/lang/Runnable;Ljava/lang/String;Ljava/lang/Runnable;Z)Landroid/app/Dialog;
-
-    .line 459
     return-void
 
-    .line 414
-    :cond_cf
-    :goto_cf
-    if-eqz p0, :cond_f4
+    .line 498
+    :cond_9
+    invoke-static {p1}, Lone/me/mods/ModUpdater;->isActivityAlive(Landroid/app/Activity;)Z
 
-    .line 415
+    move-result v3
+
+    if-nez v3, :cond_37
+
+    .line 499
+    if-eqz p0, :cond_36
+
+    if-nez p4, :cond_36
+
+    .line 500
     iget-object v1, p2, Lone/me/mods/ModUpdater$ReleaseInfo;->version:Ljava/lang/String;
 
     new-instance v2, Ljava/lang/StringBuilder;
@@ -4139,7 +4931,311 @@
 
     invoke-virtual {v0}, Landroid/widget/Toast;->show()V
 
-    .line 417
-    :cond_f4
+    .line 502
+    :cond_36
+    return-void
+
+    .line 504
+    :cond_37
+    if-nez p3, :cond_3e
+
+    if-nez p4, :cond_3e
+
+    .line 505
+    invoke-static {p0}, Lone/me/mods/Mods;->markUpdatePromptShown(Landroid/content/Context;)V
+
+    .line 507
+    :cond_3e
+    if-eqz p4, :cond_43
+
+    .line 508
+    const-string v3, "\u0422\u0435\u0441\u0442\u043e\u0432\u044b\u0439 \u043f\u0440\u0435\u0434\u043f\u0440\u043e\u0441\u043c\u043e\u0442\u0440 Markdown (.md) \u2014 \u0437\u0430\u0433\u0440\u0443\u0437\u043a\u0430 \u043e\u0442\u043a\u043b\u044e\u0447\u0435\u043d\u0430."
+
+    goto :goto_7a
+
+    .line 509
+    :cond_43
+    const-string v3, "\n\u0422\u0435\u043a\u0443\u0449\u0430\u044f \u0432\u0435\u0440\u0441\u0438\u044f: 2.0.1-26.45.0"
+
+    if-eqz p3, :cond_61
+
+    .line 510
+    iget-object v4, p2, Lone/me/mods/ModUpdater$ReleaseInfo;->version:Ljava/lang/String;
+
+    new-instance v5, Ljava/lang/StringBuilder;
+
+    invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v6, "\u041f\u0440\u0438\u043d\u0443\u0434\u0438\u0442\u0435\u043b\u044c\u043d\u0430\u044f \u0443\u0441\u0442\u0430\u043d\u043e\u0432\u043a\u0430 \u0441 GitHub.\n\u0412\u0435\u0440\u0441\u0438\u044f \u043d\u0430 GitHub: "
+
+    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v5
+
+    invoke-virtual {v5, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v4
+
+    invoke-virtual {v4, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v3
+
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v3
+
+    goto :goto_7a
+
+    .line 511
+    :cond_61
+    iget-object v4, p2, Lone/me/mods/ModUpdater$ReleaseInfo;->version:Ljava/lang/String;
+
+    new-instance v5, Ljava/lang/StringBuilder;
+
+    invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v6, "\u0414\u043e\u0441\u0442\u0443\u043f\u043d\u0430 \u043d\u043e\u0432\u0430\u044f \u0432\u0435\u0440\u0441\u0438\u044f: "
+
+    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v5
+
+    invoke-virtual {v5, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v4
+
+    invoke-virtual {v4, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v3
+
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v3
+
+    .line 513
+    :goto_7a
+    nop
+
+    .line 514
+    iget-object v4, p2, Lone/me/mods/ModUpdater$ReleaseInfo;->notes:Ljava/lang/String;
+
+    const/4 v5, 0x0
+
+    if-eqz v4, :cond_f2
+
+    iget-object v4, p2, Lone/me/mods/ModUpdater$ReleaseInfo;->notes:Ljava/lang/String;
+
+    invoke-virtual {v4}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-virtual {v4}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v4
+
+    if-nez v4, :cond_f2
+
+    .line 515
+    invoke-virtual {p1}, Landroid/app/Activity;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v4
+
+    invoke-virtual {v4}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
+
+    move-result-object v4
+
+    iget v4, v4, Landroid/util/DisplayMetrics;->density:F
+
+    .line 516
+    invoke-virtual {p1}, Landroid/app/Activity;->getWindow()Landroid/view/Window;
+
+    move-result-object v6
+
+    if-eqz v6, :cond_a5
+
+    invoke-virtual {p1}, Landroid/app/Activity;->getWindow()Landroid/view/Window;
+
+    move-result-object v6
+
+    invoke-virtual {v6}, Landroid/view/Window;->getDecorView()Landroid/view/View;
+
+    move-result-object v6
+
+    goto :goto_a6
+
+    :cond_a5
+    move-object v6, v5
+
+    :goto_a6
+    invoke-static {p1, v6}, Lone/me/mods/Mods;->isNightContext(Landroid/content/Context;Landroid/view/View;)Z
+
+    move-result v6
+
+    .line 517
+    const/high16 v7, 0x43820000    # 260.0f
+
+    mul-float/2addr v7, v4
+
+    float-to-int v7, v7
+
+    .line 518
+    new-instance v8, Lone/me/mods/ModUpdater$1;
+
+    invoke-direct {v8, p1, v7}, Lone/me/mods/ModUpdater$1;-><init>(Landroid/content/Context;I)V
+
+    .line 527
+    new-instance v7, Landroid/widget/TextView;
+
+    invoke-direct {v7, p1}, Landroid/widget/TextView;-><init>(Landroid/content/Context;)V
+
+    .line 528
+    iget-object v9, p2, Lone/me/mods/ModUpdater$ReleaseInfo;->notes:Ljava/lang/String;
+
+    invoke-virtual {v9}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object v9
+
+    invoke-static {v9, v6}, Lone/me/mods/ModUpdater;->renderMarkdown(Ljava/lang/String;Z)Ljava/lang/CharSequence;
+
+    move-result-object v9
+
+    invoke-virtual {v7, v9}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    .line 529
+    invoke-static {}, Landroid/text/method/LinkMovementMethod;->getInstance()Landroid/text/method/MovementMethod;
+
+    move-result-object v9
+
+    invoke-virtual {v7, v9}, Landroid/widget/TextView;->setMovementMethod(Landroid/text/method/MovementMethod;)V
+
+    .line 530
+    const/high16 v9, 0x41580000    # 13.5f
+
+    invoke-virtual {v7, v9}, Landroid/widget/TextView;->setTextSize(F)V
+
+    .line 531
+    const/high16 v9, 0x40000000    # 2.0f
+
+    mul-float/2addr v9, v4
+
+    const v10, 0x3f99999a    # 1.2f
+
+    invoke-virtual {v7, v9, v10}, Landroid/widget/TextView;->setLineSpacing(FF)V
+
+    .line 532
+    if-eqz v6, :cond_e0
+
+    const v6, -0x2a251d
+
+    goto :goto_e3
+
+    :cond_e0
+    const v6, -0xc8beaf
+
+    :goto_e3
+    invoke-virtual {v7, v6}, Landroid/widget/TextView;->setTextColor(I)V
+
+    .line 533
+    const/high16 v6, 0x40800000    # 4.0f
+
+    mul-float/2addr v4, v6
+
+    float-to-int v4, v4
+
+    .line 534
+    nop
+
+    .line 535
+    invoke-virtual {v7, v4, v4, v4, v4}, Landroid/widget/TextView;->setPadding(IIII)V
+
+    .line 536
+    invoke-virtual {v8, v7}, Landroid/widget/ScrollView;->addView(Landroid/view/View;)V
+
+    .line 537
+    goto :goto_f3
+
+    .line 540
+    :cond_f2
+    move-object v8, v5
+
+    :goto_f3
+    nop
+
+    .line 542
+    if-eqz p4, :cond_f9
+
+    const-string v4, "\u041f\u0440\u0435\u0434\u043f\u0440\u043e\u0441\u043c\u043e\u0442\u0440 Markdown"
+
+    goto :goto_100
+
+    :cond_f9
+    if-eqz p3, :cond_fe
+
+    const-string v4, "\u0423\u0441\u0442\u0430\u043d\u043e\u0432\u0438\u0442\u044c whitemax.apk"
+
+    goto :goto_100
+
+    :cond_fe
+    const-string v4, "\u0414\u043e\u0441\u0442\u0443\u043f\u043d\u043e \u043e\u0431\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u0435"
+
+    .line 545
+    :goto_100
+    if-eqz p4, :cond_104
+
+    move-object v6, v5
+
+    goto :goto_106
+
+    :cond_104
+    const-string v6, "\u0421\u043a\u0430\u0447\u0430\u0442\u044c \u0438 \u0443\u0441\u0442\u0430\u043d\u043e\u0432\u0438\u0442\u044c"
+
+    :goto_106
+    if-eqz p4, :cond_109
+
+    goto :goto_10e
+
+    :cond_109
+    new-instance v5, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda4;
+
+    invoke-direct {v5, p0, p1, p2}, Lone/me/mods/ModUpdater$$ExternalSyntheticLambda4;-><init>(Landroid/content/Context;Landroid/app/Activity;Lone/me/mods/ModUpdater$ReleaseInfo;)V
+
+    .line 547
+    :goto_10e
+    if-eqz p4, :cond_113
+
+    const-string v0, "\u0417\u0430\u043a\u0440\u044b\u0442\u044c"
+
+    goto :goto_115
+
+    :cond_113
+    const-string v0, "\u041f\u043e\u0437\u0436\u0435"
+
+    :goto_115
+    move-object v9, v0
+
+    .line 540
+    move-object v1, v4
+
+    move-object v4, v6
+
+    const/4 v6, 0x0
+
+    const/4 v7, 0x0
+
+    move-object v2, v3
+
+    move-object v3, v8
+
+    const/4 v8, 0x0
+
+    const/4 v10, 0x0
+
+    const/4 v11, 0x1
+
+    move-object v0, p1
+
+    invoke-static/range {v0 .. v11}, Lone/me/mods/Mods;->showNativeDialog(Landroid/app/Activity;Ljava/lang/String;Ljava/lang/CharSequence;Landroid/view/View;Ljava/lang/String;Ljava/lang/Runnable;ZLjava/lang/String;Ljava/lang/Runnable;Ljava/lang/String;Ljava/lang/Runnable;Z)Landroid/app/Dialog;
+
+    .line 550
     return-void
 .end method

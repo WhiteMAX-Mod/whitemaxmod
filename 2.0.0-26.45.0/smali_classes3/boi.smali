@@ -427,6 +427,12 @@
     sget-object v4, Landroid/graphics/Path$Direction;->CCW:Landroid/graphics/Path$Direction;
 
     invoke-virtual {v0, v2, v3, v4}, Landroid/graphics/Path;->addRoundRect(Landroid/graphics/RectF;[FLandroid/graphics/Path$Direction;)V
+    invoke-static {p1, v0, v2}, Lone/me/mods/Mods;->drawModCardInDecor(Landroid/graphics/Canvas;Landroid/graphics/Path;Landroid/graphics/RectF;)Z
+    move-result v4
+    if-eqz v4, :wm_decor_std
+    goto :wm_decor_reset
+    :wm_decor_std
+
 
     iget-object p0, p0, Lboi;->f:Landroid/graphics/Paint;
 
@@ -443,6 +449,7 @@
     invoke-virtual {p1, v0, v1}, Landroid/graphics/Canvas;->drawPath(Landroid/graphics/Path;Landroid/graphics/Paint;)V
 
     :cond_0
+    :wm_decor_reset
     invoke-virtual {v0}, Landroid/graphics/Path;->reset()V
 
     const p0, 0x7f7fffff    # Float.MAX_VALUE
@@ -833,6 +840,7 @@
 
     iget-object v14, v0, Lboi;->l:Landroid/graphics/Rect;
 
+    invoke-static {v8}, Lone/me/mods/Mods;->onCardDecorChild(Landroid/view/View;)V
     invoke-virtual {v13, v14, v8, v9}, Lyga;->b(Landroid/graphics/Rect;Landroid/view/View;I)V
 
     iget-boolean v13, v0, Lboi;->e:Z

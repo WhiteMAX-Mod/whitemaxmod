@@ -24,15 +24,15 @@
 .method constructor <init>([I[I)V
     .registers 3
 
-    .line 65
+    .line 69
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 66
+    .line 70
     iput-object p1, p0, Lone/me/mods/ModUpdater$ParsedVersion;->wm:[I
 
-    .line 67
+    .line 71
     iput-object p2, p0, Lone/me/mods/ModUpdater$ParsedVersion;->max:[I
 
-    .line 68
+    .line 72
     return-void
 .end method

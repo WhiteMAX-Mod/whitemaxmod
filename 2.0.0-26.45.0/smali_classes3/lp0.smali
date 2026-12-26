@@ -396,14 +396,7 @@
 .end method
 
 .method public final e()Z
-    .locals 1
-    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
-    move-result v0
-    if-nez v0, :wm_allow_z
-    const/4 v0, 0x0
-    return v0
-    :wm_allow_z
-
+    .locals 0
 
     invoke-virtual {p0}, Llp0;->c()Lru;
 
@@ -413,13 +406,7 @@
 .end method
 
 .method public final f(Lx1;)V
-    .locals 1
-    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
-    move-result v0
-    if-nez v0, :wm_allow_v
-    return-void
-    :wm_allow_v
-
+    .locals 0
 
     invoke-virtual {p0}, Llp0;->c()Lru;
 
@@ -432,13 +419,6 @@
 
 .method public final g()Z
     .locals 1
-    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
-    move-result v0
-    if-nez v0, :wm_allow_z
-    const/4 v0, 0x0
-    return v0
-    :wm_allow_z
-
 
     iget-object p0, p0, Llp0;->d:Ljava/lang/Object;
 
@@ -458,12 +438,6 @@
 
 .method public final h(Lru;)V
     .locals 5
-    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
-    move-result v0
-    if-nez v0, :wm_allow_v
-    return-void
-    :wm_allow_v
-
 
     const-string v0, "referrer"
 
@@ -561,12 +535,6 @@
 
 .method public final j(Lvbp;)V
     .locals 5
-    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
-    move-result v0
-    if-nez v0, :wm_allow_v
-    return-void
-    :wm_allow_v
-
 
     const-string v0, "CallAnalyticsSender"
 
@@ -660,14 +628,7 @@
 .end method
 
 .method public final n()Z
-    .locals 1
-    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
-    move-result v0
-    if-nez v0, :wm_allow_z
-    const/4 v0, 0x0
-    return v0
-    :wm_allow_z
-
+    .locals 0
 
     invoke-virtual {p0}, Llp0;->c()Lru;
 
@@ -679,13 +640,7 @@
 .end method
 
 .method public final p(Lx1;)V
-    .locals 1
-    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
-    move-result v0
-    if-nez v0, :wm_allow_v
-    return-void
-    :wm_allow_v
-
+    .locals 0
 
     invoke-virtual {p0}, Llp0;->c()Lru;
 
@@ -693,14 +648,7 @@
 .end method
 
 .method public final q()Z
-    .locals 1
-    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
-    move-result v0
-    if-nez v0, :wm_allow_z
-    const/4 v0, 0x0
-    return v0
-    :wm_allow_z
-
+    .locals 0
 
     invoke-virtual {p0}, Llp0;->c()Lru;
 
@@ -711,12 +659,6 @@
 
 .method public final s(ZZ)V
     .locals 4
-    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
-    move-result v0
-    if-nez v0, :wm_allow_v
-    return-void
-    :wm_allow_v
-
 
     sget-object v0, Lni1;->b:Lyp1;
 

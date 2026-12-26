@@ -32,7 +32,7 @@
         }
     .end annotation
 
-    .line 2297
+    .line 2658
     iput-object p1, p0, Lone/me/mods/Mods$6;->val$tv:Landroid/widget/TextView;
 
     iput-object p2, p0, Lone/me/mods/Mods$6;->val$fBtn:Landroid/widget/ImageView;
@@ -47,7 +47,7 @@
 .method public onViewAttachedToWindow(Landroid/view/View;)V
     .registers 4
 
-    .line 2300
+    .line 2661
     iget-object p1, p0, Lone/me/mods/Mods$6;->val$tv:Landroid/widget/TextView;
 
     iget-object v0, p0, Lone/me/mods/Mods$6;->val$fBtn:Landroid/widget/ImageView;
@@ -56,14 +56,14 @@
 
     invoke-static {p1, v0, v1}, Lone/me/mods/Mods;->-$$Nest$smapplyPhoneMaskState(Landroid/widget/TextView;Landroid/widget/ImageView;Z)V
 
-    .line 2301
+    .line 2662
     return-void
 .end method
 
 .method public onViewDetachedFromWindow(Landroid/view/View;)V
     .registers 4
 
-    .line 2304
+    .line 2665
     iget-object p1, p0, Lone/me/mods/Mods$6;->val$tv:Landroid/widget/TextView;
 
     iget-object v0, p0, Lone/me/mods/Mods$6;->val$fBtn:Landroid/widget/ImageView;
@@ -72,6 +72,6 @@
 
     invoke-static {p1, v0, v1}, Lone/me/mods/Mods;->-$$Nest$smapplyPhoneMaskState(Landroid/widget/TextView;Landroid/widget/ImageView;Z)V
 
-    .line 2305
+    .line 2666
     return-void
 .end method

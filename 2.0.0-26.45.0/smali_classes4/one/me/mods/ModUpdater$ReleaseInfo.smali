@@ -28,21 +28,21 @@
 .method public constructor <init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)V
     .registers 5
 
-    .line 54
+    .line 58
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 55
+    .line 59
     iput-object p1, p0, Lone/me/mods/ModUpdater$ReleaseInfo;->version:Ljava/lang/String;
 
-    .line 56
+    .line 60
     iput-object p2, p0, Lone/me/mods/ModUpdater$ReleaseInfo;->downloadUrl:Ljava/lang/String;
 
-    .line 57
+    .line 61
     iput-object p3, p0, Lone/me/mods/ModUpdater$ReleaseInfo;->notes:Ljava/lang/String;
 
-    .line 58
+    .line 62
     iput-boolean p4, p0, Lone/me/mods/ModUpdater$ReleaseInfo;->usedFallback:Z
 
-    .line 59
+    .line 63
     return-void
 .end method

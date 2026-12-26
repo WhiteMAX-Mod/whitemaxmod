@@ -36,7 +36,7 @@
 
     iget-object v1, p0, Lone/me/mods/Mods$$ExternalSyntheticLambda2;->f$1:Ljava/lang/Runnable;
 
-    invoke-static {v0, v1, p1}, Lone/me/mods/Mods;->lambda$showNativeDialog$2(Landroid/app/Dialog;Ljava/lang/Runnable;Landroid/view/View;)V
+    invoke-static {v0, v1, p1}, Lone/me/mods/Mods;->lambda$showNativeDialog$1(Landroid/app/Dialog;Ljava/lang/Runnable;Landroid/view/View;)V
 
     return-void
 .end method

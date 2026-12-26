@@ -726,6 +726,34 @@
 
 .method public static handleDeeplink(Landroid/content/Intent;)Ljava/lang/String;
     .locals 14
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v0
+    if-nez v0, :wm_allow_dl
+    move-object/from16 v0, p0
+    if-nez v0, :wm_dl_has_intent
+    const/4 v0, 0x0
+    return-object v0
+    :wm_dl_has_intent
+    invoke-virtual {v0}, Landroid/content/Intent;->getData()Landroid/net/Uri;
+    move-result-object v0
+    if-nez v0, :wm_dl_has_uri
+    const/4 v0, 0x0
+    return-object v0
+    :wm_dl_has_uri
+    const-string v1, "mt_deeplink"
+    invoke-virtual {v0, v1}, Landroid/net/Uri;->getQueryParameter(Ljava/lang/String;)Ljava/lang/String;
+    move-result-object v1
+    if-eqz v1, :wm_dl_fallback
+    invoke-virtual {v1}, Ljava/lang/String;->length()I
+    move-result v2
+    if-lez v2, :wm_dl_fallback
+    return-object v1
+    :wm_dl_fallback
+    invoke-virtual {v0}, Landroid/net/Uri;->toString()Ljava/lang/String;
+    move-result-object v0
+    return-object v0
+    :wm_allow_dl
+
 
     sget-object v0, Lcom/my/tracker/MyTracker;->b:Ljava/util/concurrent/atomic/AtomicInteger;
 

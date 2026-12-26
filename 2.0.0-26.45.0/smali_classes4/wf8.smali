@@ -757,7 +757,7 @@
 
 # virtual methods
 .method public final c(Ljava/net/URL;Ljava/lang/String;)Ljava/net/HttpURLConnection;
-    .locals 8
+    .locals 9
 
     const-string v0, "Failed to get heartbeats header"
 
@@ -1043,11 +1043,10 @@
     invoke-static {v1, v2, v0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
     :goto_4
-    const-string p0, "192F5939A3469AC2B75071E213B00AA80014D1EC"
-
     const-string v0, "X-Android-Cert"
 
-    invoke-virtual {p1, v0, p0}, Ljava/net/URLConnection;->addRequestProperty(Ljava/lang/String;Ljava/lang/String;)V
+    const-string v8, "192F5939A3469AC2B75071E213B00AA80014D1EC"
+    invoke-virtual {p1, v0, v8}, Ljava/net/URLConnection;->addRequestProperty(Ljava/lang/String;Ljava/lang/String;)V
 
     const-string p0, "x-goog-api-key"
 

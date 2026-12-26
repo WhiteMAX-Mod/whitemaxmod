@@ -22,7 +22,7 @@
 .method constructor <init>(Landroid/content/Context;I)V
     .registers 3
 
-    .line 1840
+    .line 2084
     iput p2, p0, Lone/me/mods/Mods$5;->val$maxH:I
 
     invoke-direct {p0, p1}, Landroid/widget/FrameLayout;-><init>(Landroid/content/Context;)V
@@ -35,17 +35,17 @@
 .method protected onMeasure(II)V
     .registers 4
 
-    .line 1843
+    .line 2087
     invoke-static {p2}, Landroid/view/View$MeasureSpec;->getMode(I)I
 
     move-result v0
 
-    .line 1844
+    .line 2088
     invoke-static {p2}, Landroid/view/View$MeasureSpec;->getSize(I)I
 
     move-result p2
 
-    .line 1845
+    .line 2089
     if-nez v0, :cond_d
 
     iget p2, p0, Lone/me/mods/Mods$5;->val$maxH:I
@@ -59,7 +59,7 @@
 
     move-result p2
 
-    .line 1846
+    .line 2090
     :goto_13
     const/high16 v0, -0x80000000
 
@@ -69,6 +69,6 @@
 
     invoke-super {p0, p1, p2}, Landroid/widget/FrameLayout;->onMeasure(II)V
 
-    .line 1847
+    .line 2091
     return-void
 .end method

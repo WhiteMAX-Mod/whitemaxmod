@@ -34,7 +34,7 @@
         }
     .end annotation
 
-    .line 48
+    .line 47
     iput p2, p0, Lone/me/mods/ModHeaderView$1;->val$d:F
 
     iput-object p1, p0, Lone/me/mods/ModHeaderView$1;->this$0:Lone/me/mods/ModHeaderView;
@@ -49,7 +49,7 @@
 .method public getOutline(Landroid/view/View;Landroid/graphics/Outline;)V
     .registers 9
 
-    .line 51
+    .line 50
     invoke-virtual {p1}, Landroid/view/View;->getWidth()I
 
     move-result v3
@@ -72,6 +72,6 @@
 
     invoke-virtual/range {v0 .. v5}, Landroid/graphics/Outline;->setRoundRect(IIIIF)V
 
-    .line 52
+    .line 51
     return-void
 .end method

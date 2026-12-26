@@ -2830,6 +2830,7 @@
     iget-boolean v5, v0, Lnwm;->a:Z
     invoke-static {v5}, Lone/me/mods/Mods;->overrideVideoCircleFrontCamera(Z)Z
     move-result v5
+    iput-boolean v5, v0, Lnwm;->a:Z
 
     if-eqz v5, :cond_0
 

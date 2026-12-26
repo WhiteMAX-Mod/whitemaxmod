@@ -421,28 +421,56 @@
     const/16 v6, 0x20
     invoke-static {v4, v5, v0, v6, v2}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
 
+    const-string v5, ""
+    if-eqz p1, :so_nat_fb
+    invoke-virtual {p1}, Landroid/content/Context;->getApplicationInfo()Landroid/content/pm/ApplicationInfo;
+    move-result-object v6
+    if-eqz v6, :so_nat_fb
+    iget-object v6, v6, Landroid/content/pm/ApplicationInfo;->nativeLibraryDir:Ljava/lang/String;
+    if-eqz v6, :so_nat_fb
+    move-object v5, v6
+    :so_nat_fb
+    invoke-virtual {v5}, Ljava/lang/String;->isEmpty()Z
+    move-result v6
+    if-eqz v6, :so_have_dir
     sget-object v5, Landroid/os/Build;->SUPPORTED_ABIS:[Ljava/lang/String;
     const/4 v6, 0x0
     aget-object v5, v5, v6
+    :so_have_dir
     new-array v3, v2, [B
     const-string v7, "armeabi-v7a"
     invoke-virtual {v5, v7}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     move-result v6
+    if-nez v6, :so_hit_0
+    const-string v7, "/arm"
+    invoke-virtual {v5, v7}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+    move-result v6
     if-eqz v6, :so_c0
+    :so_hit_0
     fill-array-data v3, :d_so_armeabi_v7a
     goto :so_done
     :so_c0
     const-string v7, "x86_64"
     invoke-virtual {v5, v7}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     move-result v6
+    if-nez v6, :so_hit_1
+    const-string v7, "/x86_64"
+    invoke-virtual {v5, v7}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+    move-result v6
     if-eqz v6, :so_c1
+    :so_hit_1
     fill-array-data v3, :d_so_x86_64
     goto :so_done
     :so_c1
     const-string v7, "x86"
     invoke-virtual {v5, v7}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     move-result v6
+    if-nez v6, :so_hit_2
+    const-string v7, "/x86"
+    invoke-virtual {v5, v7}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+    move-result v6
     if-eqz v6, :so_c2
+    :so_hit_2
     fill-array-data v3, :d_so_x86
     goto :so_done
     :so_c2

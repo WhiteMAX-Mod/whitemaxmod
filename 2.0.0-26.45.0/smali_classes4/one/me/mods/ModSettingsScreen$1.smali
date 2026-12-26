@@ -33,7 +33,7 @@
         }
     .end annotation
 
-    .line 135
+    .line 146
     iput-object p1, p0, Lone/me/mods/ModSettingsScreen$1;->this$0:Lone/me/mods/ModSettingsScreen;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -46,12 +46,12 @@
 .method public b(Ljava/lang/Object;)Ljava/lang/Object;
     .registers 2
 
-    .line 138
+    .line 149
     iget-object p1, p0, Lone/me/mods/ModSettingsScreen$1;->this$0:Lone/me/mods/ModSettingsScreen;
 
     invoke-static {p1}, Lone/me/mods/ModSettingsScreen;->-$$Nest$mpopSelf(Lone/me/mods/ModSettingsScreen;)V
 
-    .line 139
+    .line 150
     const/4 p1, 0x0
 
     return-object p1

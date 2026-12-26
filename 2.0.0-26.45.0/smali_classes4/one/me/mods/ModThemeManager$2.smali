@@ -42,7 +42,7 @@
         }
     .end annotation
 
-    .line 1600
+    .line 1812
     iput-object p1, p0, Lone/me/mods/ModThemeManager$2;->val$syncingUi:[Z
 
     iput-object p2, p0, Lone/me/mods/ModThemeManager$2;->val$cols:[I
@@ -67,7 +67,7 @@
 .method public afterTextChanged(Landroid/text/Editable;)V
     .registers 6
 
-    .line 1605
+    .line 1817
     iget-object v0, p0, Lone/me/mods/ModThemeManager$2;->val$syncingUi:[Z
 
     const/4 v1, 0x0
@@ -80,7 +80,7 @@
 
     goto :goto_7a
 
-    .line 1606
+    .line 1818
     :cond_a
     invoke-virtual {p1}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
@@ -90,7 +90,7 @@
 
     move-result-object p1
 
-    .line 1607
+    .line 1819
     const-string v0, "#"
 
     invoke-virtual {p1, v0}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
@@ -105,7 +105,7 @@
 
     move-result-object p1
 
-    .line 1608
+    .line 1820
     :cond_1f
     invoke-virtual {p1}, Ljava/lang/String;->length()I
 
@@ -115,7 +115,7 @@
 
     if-ne v0, v3, :cond_79
 
-    .line 1610
+    .line 1822
     const/16 v0, 0x10
 
     :try_start_28
@@ -127,7 +127,7 @@
 
     or-int/2addr p1, v0
 
-    .line 1611
+    .line 1823
     iget-object v0, p0, Lone/me/mods/ModThemeManager$2;->val$cols:[I
 
     iget-object v3, p0, Lone/me/mods/ModThemeManager$2;->val$activeIdx:[I
@@ -136,23 +136,23 @@
 
     aput p1, v0, v3
 
-    .line 1612
+    .line 1824
     iget-object v0, p0, Lone/me/mods/ModThemeManager$2;->val$syncingUi:[Z
 
     aput-boolean v2, v0, v1
     :try_end_3b
     .catchall {:try_start_28 .. :try_end_3b} :catchall_77
 
-    .line 1614
+    .line 1826
     const/4 v0, 0x3
 
     :try_start_3c
     new-array v0, v0, [F
 
-    .line 1615
+    .line 1827
     invoke-static {p1, v0}, Landroid/graphics/Color;->colorToHSV(I[F)V
 
-    .line 1616
+    .line 1828
     iget-object p1, p0, Lone/me/mods/ModThemeManager$2;->val$sbH:Landroid/widget/SeekBar;
 
     aget v3, v0, v1
@@ -163,7 +163,7 @@
 
     invoke-virtual {p1, v3}, Landroid/widget/SeekBar;->setProgress(I)V
 
-    .line 1617
+    .line 1829
     iget-object p1, p0, Lone/me/mods/ModThemeManager$2;->val$sbS:Landroid/widget/SeekBar;
 
     aget v2, v0, v2
@@ -178,7 +178,7 @@
 
     invoke-virtual {p1, v2}, Landroid/widget/SeekBar;->setProgress(I)V
 
-    .line 1618
+    .line 1830
     iget-object p1, p0, Lone/me/mods/ModThemeManager$2;->val$sbV:Landroid/widget/SeekBar;
 
     const/4 v2, 0x2
@@ -193,23 +193,23 @@
 
     invoke-virtual {p1, v0}, Landroid/widget/SeekBar;->setProgress(I)V
 
-    .line 1619
+    .line 1831
     iget-object p1, p0, Lone/me/mods/ModThemeManager$2;->val$updatePreviewAndTabs:Ljava/lang/Runnable;
 
     invoke-interface {p1}, Ljava/lang/Runnable;->run()V
     :try_end_6c
     .catchall {:try_start_3c .. :try_end_6c} :catchall_71
 
-    .line 1621
+    .line 1833
     :try_start_6c
     iget-object p1, p0, Lone/me/mods/ModThemeManager$2;->val$syncingUi:[Z
 
     aput-boolean v1, p1, v1
 
-    .line 1622
+    .line 1834
     goto :goto_78
 
-    .line 1621
+    .line 1833
     :catchall_71
     move-exception p1
 
@@ -217,23 +217,23 @@
 
     aput-boolean v1, v0, v1
 
-    .line 1622
+    .line 1834
     throw p1
     :try_end_77
     .catchall {:try_start_6c .. :try_end_77} :catchall_77
 
-    .line 1623
+    .line 1835
     :catchall_77
     move-exception p1
 
     :goto_78
     nop
 
-    .line 1625
+    .line 1837
     :cond_79
     return-void
 
-    .line 1605
+    .line 1817
     :cond_7a
     :goto_7a
     return-void
@@ -242,13 +242,13 @@
 .method public beforeTextChanged(Ljava/lang/CharSequence;III)V
     .registers 5
 
-    .line 1601
+    .line 1813
     return-void
 .end method
 
 .method public onTextChanged(Ljava/lang/CharSequence;III)V
     .registers 5
 
-    .line 1602
+    .line 1814
     return-void
 .end method

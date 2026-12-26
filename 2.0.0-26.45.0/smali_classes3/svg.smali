@@ -132,13 +132,6 @@
 # virtual methods
 .method public final a(Lone/me/promoted/model/CompositeBannerId;)Llvg;
     .locals 4
-    invoke-static {}, Lone/me/mods/Mods;->isAdBlockEnabled()Z
-    move-result v0
-    if-eqz v0, :wm_adb_pass
-    const/4 v0, 0x0
-    return-object v0
-    :wm_adb_pass
-
 
     iget-object p0, p0, Lsvg;->j:Ljava/util/concurrent/ConcurrentHashMap;
 

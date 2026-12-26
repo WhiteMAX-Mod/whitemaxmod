@@ -5,7 +5,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lone/me/mods/ModUpdater;->showUpdateDialog(Landroid/content/Context;Landroid/app/Activity;Lone/me/mods/ModUpdater$ReleaseInfo;Z)V
+    value = Lone/me/mods/ModUpdater;->showUpdateDialog(Landroid/content/Context;Landroid/app/Activity;Lone/me/mods/ModUpdater$ReleaseInfo;ZZ)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -22,7 +22,7 @@
 .method constructor <init>(Landroid/content/Context;I)V
     .registers 3
 
-    .line 428
+    .line 518
     iput p2, p0, Lone/me/mods/ModUpdater$1;->val$maxH:I
 
     invoke-direct {p0, p1}, Landroid/widget/ScrollView;-><init>(Landroid/content/Context;)V
@@ -35,17 +35,17 @@
 .method protected onMeasure(II)V
     .registers 4
 
-    .line 431
+    .line 521
     invoke-static {p2}, Landroid/view/View$MeasureSpec;->getMode(I)I
 
     move-result v0
 
-    .line 432
+    .line 522
     invoke-static {p2}, Landroid/view/View$MeasureSpec;->getSize(I)I
 
     move-result p2
 
-    .line 433
+    .line 523
     if-nez v0, :cond_d
 
     iget p2, p0, Lone/me/mods/ModUpdater$1;->val$maxH:I
@@ -59,7 +59,7 @@
 
     move-result p2
 
-    .line 434
+    .line 524
     :goto_13
     const/high16 v0, -0x80000000
 
@@ -69,6 +69,6 @@
 
     invoke-super {p0, p1, p2}, Landroid/widget/ScrollView;->onMeasure(II)V
 
-    .line 435
+    .line 525
     return-void
 .end method

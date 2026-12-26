@@ -7,21 +7,21 @@
 
 
 # instance fields
-.field public final synthetic f$0:Landroid/view/View;
+.field public final synthetic f$0:[Z
 
-.field public final synthetic f$1:Ljava/lang/Runnable;
+.field public final synthetic f$1:Landroid/widget/CheckBox;
 
 
 # direct methods
-.method public synthetic constructor <init>(Landroid/view/View;Ljava/lang/Runnable;)V
+.method public synthetic constructor <init>([ZLandroid/widget/CheckBox;)V
     .registers 3
 
     .line 0
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lone/me/mods/Mods$$ExternalSyntheticLambda5;->f$0:Landroid/view/View;
+    iput-object p1, p0, Lone/me/mods/Mods$$ExternalSyntheticLambda5;->f$0:[Z
 
-    iput-object p2, p0, Lone/me/mods/Mods$$ExternalSyntheticLambda5;->f$1:Ljava/lang/Runnable;
+    iput-object p2, p0, Lone/me/mods/Mods$$ExternalSyntheticLambda5;->f$1:Landroid/widget/CheckBox;
 
     return-void
 .end method
@@ -32,11 +32,11 @@
     .registers 3
 
     .line 0
-    iget-object v0, p0, Lone/me/mods/Mods$$ExternalSyntheticLambda5;->f$0:Landroid/view/View;
+    iget-object v0, p0, Lone/me/mods/Mods$$ExternalSyntheticLambda5;->f$0:[Z
 
-    iget-object v1, p0, Lone/me/mods/Mods$$ExternalSyntheticLambda5;->f$1:Ljava/lang/Runnable;
+    iget-object v1, p0, Lone/me/mods/Mods$$ExternalSyntheticLambda5;->f$1:Landroid/widget/CheckBox;
 
-    invoke-static {v0, v1}, Lone/me/mods/Mods;->lambda$attachVideoCircleRecordMenuBar$2(Landroid/view/View;Ljava/lang/Runnable;)V
+    invoke-static {v0, v1}, Lone/me/mods/Mods;->lambda$attachVideoCircleRecordMenuBar$0([ZLandroid/widget/CheckBox;)V
 
     return-void
 .end method

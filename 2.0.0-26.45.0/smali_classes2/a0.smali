@@ -290,7 +290,7 @@
 
     const-string v11, "26.45.0"
 
-    goto/32 :cond_1d
+    goto/32 :cond_1d  # wm_aa_updates_skipped
 
     instance-of v7, v7, Lyti;
 

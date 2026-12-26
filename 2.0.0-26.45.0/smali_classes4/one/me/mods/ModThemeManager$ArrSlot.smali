@@ -26,13 +26,13 @@
 .method constructor <init>([IZ)V
     .registers 3
 
-    .line 229
+    .line 406
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 230
+    .line 407
     iput-object p1, p0, Lone/me/mods/ModThemeManager$ArrSlot;->target:[I
 
-    .line 231
+    .line 408
     invoke-virtual {p1}, [I->clone()Ljava/lang/Object;
 
     move-result-object p1
@@ -41,10 +41,10 @@
 
     iput-object p1, p0, Lone/me/mods/ModThemeManager$ArrSlot;->orig:[I
 
-    .line 232
+    .line 409
     iput-boolean p2, p0, Lone/me/mods/ModThemeManager$ArrSlot;->isOutgoingBubble:Z
 
-    .line 233
+    .line 410
     return-void
 .end method
 
@@ -53,7 +53,7 @@
 .method restore()V
     .registers 5
 
-    .line 236
+    .line 413
     iget-object v0, p0, Lone/me/mods/ModThemeManager$ArrSlot;->orig:[I
 
     iget-object v1, p0, Lone/me/mods/ModThemeManager$ArrSlot;->target:[I
@@ -66,6 +66,6 @@
 
     invoke-static {v0, v3, v1, v3, v2}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
 
-    .line 237
+    .line 414
     return-void
 .end method

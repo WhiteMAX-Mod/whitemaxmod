@@ -485,11 +485,7 @@
 
     invoke-direct {v5, v2, v4}, Liih;-><init>(Lone/me/sdk/messagewrite/recordcontrols/RecordControlType;Lone/me/sdk/textsource/TextSource;)V
 
-    invoke-static {v2}, Lone/me/mods/Mods;->onHoldToRecordTap(Ljava/lang/Object;)Z
-    move-result v2
-    if-nez v2, :wm_hold_skip
     invoke-virtual {v0, v5}, Lwt7;->e(Ljava/lang/Object;)V
-    :wm_hold_skip
 
     invoke-virtual {v1}, Ldjh;->f1()Luhh;
 

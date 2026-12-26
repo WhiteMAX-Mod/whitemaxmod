@@ -250,7 +250,7 @@
 жауап беру"</string>
     <string name="call_incoming_audio_call">WhiteMAX кіріс аудиоқоңырауы</string>
     <string name="call_incoming_audio_call_for">%s үшін қоңырау</string>
-    <string name="call_incoming_audio_call_from_accessibility">%1$s пайдаланушысынан WhiteMAX аудиоқоңырауы</string>
+    <string name="call_incoming_audio_call_from_accessibility">%1$s пайдаланушысынан MAX аудиоқоңырауы</string>
     <string name="call_incoming_call_video_disable">Камераны өшіру</string>
     <string name="call_incoming_call_video_enable">Камераны қосу</string>
     <string name="call_incoming_cancel_call_description">Қабылдамау</string>
@@ -258,7 +258,7 @@
     <string name="call_incoming_reject_accessibility">Қабылдамау</string>
     <string name="call_incoming_video_call">WhiteMAX кіріс бейнеқоңырауы</string>
     <string name="call_incoming_video_call_for">%s үшін бейнеқоңырау</string>
-    <string name="call_incoming_video_call_from_accessibility">%1$s пайдаланушысынан WhiteMAX бейнеқоңырауы</string>
+    <string name="call_incoming_video_call_from_accessibility">%1$s пайдаланушысынан MAX бейнеқоңырауы</string>
     <string name="call_incoming_warning_not_contact">Контактілерде жоқ</string>
     <string name="call_indicator_expand_accessibility">Белсенді қоңырауды жаю</string>
     <string name="call_indicator_unavailable_call">Қоңырау шалу мүмкін болмады</string>
@@ -942,7 +942,7 @@
     <string name="faq_title">Көмек</string>
     <string name="favorite_chats_limit_exceeded">Таңдаулыға ең көбі %d чат пен арнаны қосуға болады</string>
     <string name="feedback_subject">WhiteMAX Android feedback</string>
-    <string name="feedback_subject_auth" formatted="false">WhiteMAX Android feedback from %s (#%s)</string>
+    <string name="feedback_subject_auth" formatted="false">MAX Android feedback from %s (#%s)</string>
     <string name="feedback_user_info" formatted="false">"user: %s (#%s)
 "</string>
     <string name="file_deleted">Жүктеп алынған файл табылмады</string>
@@ -1508,7 +1508,7 @@
     <string name="oneme_login_confirm_callout_title">"Кіруді растау үшін %s нөмірінен 
 қоңырау шалыңыз"</string>
     <string name="oneme_login_confirm_description_confirm_codes">«Растау кодтары»</string>
-    <string name="oneme_login_confirm_description_foreign_with_chat_name">Кіріс нөмірдің соңғы 6 цифрын енгізіңіз. Қоңырау болмаса, SMS пен WhiteMAX-тағы %s чатын тексеріңіз</string>
+    <string name="oneme_login_confirm_description_foreign_with_chat_name">Кіріс нөмірдің соңғы 6 цифрын енгізіңіз. Қоңырау болмаса, SMS пен MAX-тағы %s чатын тексеріңіз</string>
     <string name="oneme_login_confirm_description_russian_no_chat_name">Кіріс СМС хабарламаларын тексеріңіз</string>
     <string name="oneme_login_confirm_info_loading_1">Сәл күтіңіз…</string>
     <string name="oneme_login_confirm_info_loading_2">Тағы сәл күтіңіз…</string>
@@ -2931,7 +2931,7 @@ QR арқылы растаңыз"</string>
     <string name="tt_scheduled_message_send_failure">Хабар жіберілмеді: %s</string>
     <string name="tt_scheduled_message_send_success">Хабар жіберілді: %s</string>
     <string name="tt_scheduled_reminder_title">Еске салғыш</string>
-    <string name="tt_sms_invite_text">WhiteMAX қолданбасын орнатып ал! Мен енді тек сонда сөйлесемін. %s</string>
+    <string name="tt_sms_invite_text">MAX қолданбасын орнатып ал! Мен енді тек сонда сөйлесемін. %s</string>
     <string name="tt_sticker">жапсырма</string>
     <string name="tt_typing">теріп жатыр</string>
     <string name="tt_typing_audio">аудио жазып жатыр</string>

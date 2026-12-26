@@ -254,7 +254,7 @@
 с видео"</string>
     <string name="call_incoming_audio_call">Входящий аудиозвонок WhiteMAX</string>
     <string name="call_incoming_audio_call_for">Звонок для %s</string>
-    <string name="call_incoming_audio_call_from_accessibility">Аудиозвонок WhiteMAX от %1$s</string>
+    <string name="call_incoming_audio_call_from_accessibility">Аудиозвонок MAX от %1$s</string>
     <string name="call_incoming_call_video_disable">Выключить камеру</string>
     <string name="call_incoming_call_video_enable">Включить камеру</string>
     <string name="call_incoming_cancel_call_description">Отклонить</string>
@@ -262,7 +262,7 @@
     <string name="call_incoming_reject_accessibility">Отклонить</string>
     <string name="call_incoming_video_call">Входящий видеозвонок WhiteMAX</string>
     <string name="call_incoming_video_call_for">Видеозвонок для %s</string>
-    <string name="call_incoming_video_call_from_accessibility">Видеозвонок WhiteMAX от %1$s</string>
+    <string name="call_incoming_video_call_from_accessibility">Видеозвонок MAX от %1$s</string>
     <string name="call_incoming_warning_not_contact">Нет в контактах</string>
     <string name="call_indicator_expand_accessibility">Развернуть активный звонок</string>
     <string name="call_indicator_unavailable_call">Не смогли дозвониться</string>
@@ -958,7 +958,7 @@
     <string name="faq_title">Помощь</string>
     <string name="favorite_chats_limit_exceeded">Добавить в избранное можно не более %d чатов и каналов</string>
     <string name="feedback_subject">WhiteMAX Android feedback</string>
-    <string name="feedback_subject_auth" formatted="false">WhiteMAX Android feedback from %s (#%s)</string>
+    <string name="feedback_subject_auth" formatted="false">MAX Android feedback from %s (#%s)</string>
     <string name="feedback_user_info" formatted="false">"user: %s (#%s)
 "</string>
     <string name="file_deleted">Скачанный файл не найден</string>
@@ -1542,7 +1542,7 @@
     <string name="oneme_login_confirm_callout_title">"Позвоните с номера %s,
 чтобы подтвердить вход"</string>
     <string name="oneme_login_confirm_description_confirm_codes">«Коды подтверждения»</string>
-    <string name="oneme_login_confirm_description_foreign_with_chat_name">Введите последние 6 цифр входящего номера. Если звонка нет, проверьте СМС и чат %s в WhiteMAX</string>
+    <string name="oneme_login_confirm_description_foreign_with_chat_name">Введите последние 6 цифр входящего номера. Если звонка нет, проверьте СМС и чат %s в MAX</string>
     <string name="oneme_login_confirm_description_russian_no_chat_name">Проверьте входящие СМС</string>
     <string name="oneme_login_confirm_info_loading_1">Секундочку…</string>
     <string name="oneme_login_confirm_info_loading_2">Ещё секундочку…</string>
@@ -3005,7 +3005,7 @@
     <string name="tt_scheduled_message_send_failure">Сообщение не отправлено: %s</string>
     <string name="tt_scheduled_message_send_success">Сообщение отправлено: %s</string>
     <string name="tt_scheduled_reminder_title">Напоминание</string>
-    <string name="tt_sms_invite_text">Я пользуюсь мессенджером WhiteMAX. Присоединяйся! %s</string>
+    <string name="tt_sms_invite_text">Я пользуюсь мессенджером MAX. Присоединяйся! %s</string>
     <string name="tt_sticker">стикер</string>
     <string name="tt_typing">печатает</string>
     <string name="tt_typing_audio">записывает аудио</string>

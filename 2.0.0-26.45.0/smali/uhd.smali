@@ -1485,7 +1485,7 @@
 
 .method public static M(Landroid/content/Context;JLjava/util/Locale;)Ljava/lang/String;
     .locals 1
-    invoke-static {p0, p1, p2, p3}, Lone/me/mods/Mods;->formatMessageTime(Landroid/content/Context;JLjava/util/Locale;)Ljava/lang/String;
+    invoke-static/range {p0 .. p3}, Lone/me/mods/Mods;->formatMessageTime(Landroid/content/Context;JLjava/util/Locale;)Ljava/lang/String;
     move-result-object v0
     return-object v0
 
@@ -2740,7 +2740,7 @@
     const-string p0, "h:mm a"
 
     :goto_0
-    invoke-static {p0}, Lone/me/mods/Mods;->patchTimePattern(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static/range {p0 .. p0}, Lone/me/mods/Mods;->patchTimePattern(Ljava/lang/String;)Ljava/lang/String;
     move-result-object p0
     invoke-direct {v0, p0, p1}, Ljava/text/SimpleDateFormat;-><init>(Ljava/lang/String;Ljava/util/Locale;)V
 

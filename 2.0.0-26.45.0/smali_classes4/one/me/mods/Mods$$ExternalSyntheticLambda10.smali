@@ -3,40 +3,40 @@
 .source "D8$$SyntheticClass"
 
 # interfaces
-.implements Landroid/view/View$OnClickListener;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic f$0:Landroid/view/View$OnClickListener;
+.field public final synthetic f$0:Landroid/view/View;
 
-.field public final synthetic f$1:Ljava/lang/Runnable;
+.field public final synthetic f$1:Z
 
 
 # direct methods
-.method public synthetic constructor <init>(Landroid/view/View$OnClickListener;Ljava/lang/Runnable;)V
+.method public synthetic constructor <init>(Landroid/view/View;Z)V
     .registers 3
 
     .line 0
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lone/me/mods/Mods$$ExternalSyntheticLambda10;->f$0:Landroid/view/View$OnClickListener;
+    iput-object p1, p0, Lone/me/mods/Mods$$ExternalSyntheticLambda10;->f$0:Landroid/view/View;
 
-    iput-object p2, p0, Lone/me/mods/Mods$$ExternalSyntheticLambda10;->f$1:Ljava/lang/Runnable;
+    iput-boolean p2, p0, Lone/me/mods/Mods$$ExternalSyntheticLambda10;->f$1:Z
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final onClick(Landroid/view/View;)V
-    .registers 4
+.method public final run()V
+    .registers 3
 
     .line 0
-    iget-object v0, p0, Lone/me/mods/Mods$$ExternalSyntheticLambda10;->f$0:Landroid/view/View$OnClickListener;
+    iget-object v0, p0, Lone/me/mods/Mods$$ExternalSyntheticLambda10;->f$0:Landroid/view/View;
 
-    iget-object v1, p0, Lone/me/mods/Mods$$ExternalSyntheticLambda10;->f$1:Ljava/lang/Runnable;
+    iget-boolean v1, p0, Lone/me/mods/Mods$$ExternalSyntheticLambda10;->f$1:Z
 
-    invoke-static {v0, v1, p1}, Lone/me/mods/Mods;->lambda$attachVideoCircleRecordMenuBar$3(Landroid/view/View$OnClickListener;Ljava/lang/Runnable;Landroid/view/View;)V
+    invoke-static {v0, v1}, Lone/me/mods/Mods;->lambda$refreshSpherumFolderTabs$0(Landroid/view/View;Z)V
 
     return-void
 .end method

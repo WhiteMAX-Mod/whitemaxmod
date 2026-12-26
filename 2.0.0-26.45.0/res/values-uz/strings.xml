@@ -250,7 +250,7 @@ bilan javob berish"</string>
 orqali javob berish"</string>
     <string name="call_incoming_audio_call">WhiteMAX kiruvchi audioqo‘ng‘iroq</string>
     <string name="call_incoming_audio_call_for">%s uchun qo‘ng‘iroq</string>
-    <string name="call_incoming_audio_call_from_accessibility">%1$s dan WhiteMAX audio qo‘ng‘irog‘i</string>
+    <string name="call_incoming_audio_call_from_accessibility">%1$s dan MAX audio qo‘ng‘irog‘i</string>
     <string name="call_incoming_call_video_disable">Kamerani o‘chirish</string>
     <string name="call_incoming_call_video_enable">Kamerani yoqish</string>
     <string name="call_incoming_cancel_call_description">Rad etish</string>
@@ -258,7 +258,7 @@ orqali javob berish"</string>
     <string name="call_incoming_reject_accessibility">Rad etish</string>
     <string name="call_incoming_video_call">WhiteMAX kiruvchi videoqo‘ng‘iroq</string>
     <string name="call_incoming_video_call_for">%s uchun videoqo‘ng‘iroq</string>
-    <string name="call_incoming_video_call_from_accessibility">%1$s dan WhiteMAX videoqo‘ng‘irog‘i</string>
+    <string name="call_incoming_video_call_from_accessibility">%1$s dan MAX videoqo‘ng‘irog‘i</string>
     <string name="call_incoming_warning_not_contact">Kontaktlarda yo‘q</string>
     <string name="call_indicator_expand_accessibility">Faol qo‘ng‘iroqni ochish</string>
     <string name="call_indicator_unavailable_call">Telefon orqali bog‘lana olmadik</string>
@@ -942,7 +942,7 @@ imkoni bo‘lmadi"</string>
     <string name="faq_title">Yordam</string>
     <string name="favorite_chats_limit_exceeded">Ko‘pi bilan %d ta chat yoki kanalni tanlanganlarga qo‘shish mumkin</string>
     <string name="feedback_subject">WhiteMAX Android feedback</string>
-    <string name="feedback_subject_auth" formatted="false">WhiteMAX Android feedback from %s (#%s)</string>
+    <string name="feedback_subject_auth" formatted="false">MAX Android feedback from %s (#%s)</string>
     <string name="feedback_user_info" formatted="false">"user: %s (#%s)
 "</string>
     <string name="file_deleted">Yuklab olingan fayl topilmadi</string>
@@ -1507,7 +1507,7 @@ va qo‘ng‘iroq qila olmaysiz"</string>
     <string name="oneme_login_confirm_callout_title">"Kirishni tasdiqlash uchun %s
 raqamidan qo‘ng‘iroq qiling"</string>
     <string name="oneme_login_confirm_description_confirm_codes">\"Tasdiqlash kodlari\"</string>
-    <string name="oneme_login_confirm_description_foreign_with_chat_name">Kiruvchi raqamning oxirgi 6 ta raqamini kiriting. Agar qo‘ng‘iroq bo‘lmasa, WhiteMAX da %s SMS va chatni tekshiring</string>
+    <string name="oneme_login_confirm_description_foreign_with_chat_name">Kiruvchi raqamning oxirgi 6 ta raqamini kiriting. Agar qo‘ng‘iroq bo‘lmasa, MAX da %s SMS va chatni tekshiring</string>
     <string name="oneme_login_confirm_description_russian_no_chat_name">Проверьте входящие СМС</string>
     <string name="oneme_login_confirm_info_loading_1">Bir daqiqa…</string>
     <string name="oneme_login_confirm_info_loading_2">Yana bir daqiqa…</string>
@@ -2930,7 +2930,7 @@ va qaytadan urining"</string>
     <string name="tt_scheduled_message_send_failure">Xabar yuborilmadi: %s</string>
     <string name="tt_scheduled_message_send_success">Xabar yuborildi: %s</string>
     <string name="tt_scheduled_reminder_title">Eslatma</string>
-    <string name="tt_sms_invite_text">Men WhiteMAX messenjeridan foydalanaman. Qo‘shil! %s</string>
+    <string name="tt_sms_invite_text">Men MAX messenjeridan foydalanaman. Qo‘shil! %s</string>
     <string name="tt_sticker">stiker</string>
     <string name="tt_typing">yozmoqda</string>
     <string name="tt_typing_audio">audio yozib olmoqda</string>

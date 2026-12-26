@@ -34,10 +34,10 @@
 .method constructor <init>(Landroid/graphics/Bitmap;)V
     .registers 4
 
-    .line 143
+    .line 320
     invoke-direct {p0}, Landroid/graphics/drawable/Drawable;-><init>()V
 
-    .line 140
+    .line 317
     new-instance v0, Landroid/graphics/Paint;
 
     const/4 v1, 0x3
@@ -46,31 +46,31 @@
 
     iput-object v0, p0, Lone/me/mods/ModThemeManager$CenterCropBitmapDrawable;->paint:Landroid/graphics/Paint;
 
-    .line 141
+    .line 318
     new-instance v0, Landroid/graphics/Matrix;
 
     invoke-direct {v0}, Landroid/graphics/Matrix;-><init>()V
 
     iput-object v0, p0, Lone/me/mods/ModThemeManager$CenterCropBitmapDrawable;->matrix:Landroid/graphics/Matrix;
 
-    .line 147
+    .line 324
     const/4 v0, -0x1
 
     iput v0, p0, Lone/me/mods/ModThemeManager$CenterCropBitmapDrawable;->lastBw:I
 
     iput v0, p0, Lone/me/mods/ModThemeManager$CenterCropBitmapDrawable;->lastBh:I
 
-    .line 148
+    .line 325
     const/4 v0, 0x0
 
     iput v0, p0, Lone/me/mods/ModThemeManager$CenterCropBitmapDrawable;->lastBl:I
 
     iput v0, p0, Lone/me/mods/ModThemeManager$CenterCropBitmapDrawable;->lastBt:I
 
-    .line 144
+    .line 321
     iput-object p1, p0, Lone/me/mods/ModThemeManager$CenterCropBitmapDrawable;->bitmap:Landroid/graphics/Bitmap;
 
-    .line 145
+    .line 322
     return-void
 .end method
 
@@ -79,7 +79,7 @@
 .method public draw(Landroid/graphics/Canvas;)V
     .registers 11
 
-    .line 159
+    .line 336
     iget-object v0, p0, Lone/me/mods/ModThemeManager$CenterCropBitmapDrawable;->bitmap:Landroid/graphics/Bitmap;
 
     if-eqz v0, :cond_b1
@@ -94,13 +94,13 @@
 
     goto/16 :goto_b1
 
-    .line 160
+    .line 337
     :cond_e
     invoke-virtual {p0}, Lone/me/mods/ModThemeManager$CenterCropBitmapDrawable;->getBounds()Landroid/graphics/Rect;
 
     move-result-object v0
 
-    .line 161
+    .line 338
     invoke-virtual {v0}, Landroid/graphics/Rect;->width()I
 
     move-result v1
@@ -118,7 +118,7 @@
 
     move-result v1
 
-    .line 162
+    .line 339
     :goto_21
     invoke-virtual {v0}, Landroid/graphics/Rect;->height()I
 
@@ -137,7 +137,7 @@
 
     move-result v2
 
-    .line 163
+    .line 340
     :goto_30
     iget-object v3, p0, Lone/me/mods/ModThemeManager$CenterCropBitmapDrawable;->bitmap:Landroid/graphics/Bitmap;
 
@@ -145,14 +145,14 @@
 
     move-result v3
 
-    .line 164
+    .line 341
     iget-object v4, p0, Lone/me/mods/ModThemeManager$CenterCropBitmapDrawable;->bitmap:Landroid/graphics/Bitmap;
 
     invoke-virtual {v4}, Landroid/graphics/Bitmap;->getHeight()I
 
     move-result v4
 
-    .line 165
+    .line 342
     if-lez v1, :cond_b0
 
     if-lez v2, :cond_b0
@@ -163,7 +163,7 @@
 
     goto :goto_b0
 
-    .line 166
+    .line 343
     :cond_45
     iget v5, p0, Lone/me/mods/ModThemeManager$CenterCropBitmapDrawable;->lastBw:I
 
@@ -185,7 +185,7 @@
 
     if-eq v5, v6, :cond_90
 
-    .line 167
+    .line 344
     :cond_59
     int-to-float v5, v1
 
@@ -203,7 +203,7 @@
 
     move-result v6
 
-    .line 168
+    .line 345
     iget v8, v0, Landroid/graphics/Rect;->left:I
 
     int-to-float v8, v8
@@ -218,7 +218,7 @@
 
     add-float/2addr v8, v5
 
-    .line 169
+    .line 346
     iget v5, v0, Landroid/graphics/Rect;->top:I
 
     int-to-float v5, v5
@@ -231,44 +231,44 @@
 
     add-float/2addr v5, v7
 
-    .line 170
+    .line 347
     iget-object v3, p0, Lone/me/mods/ModThemeManager$CenterCropBitmapDrawable;->matrix:Landroid/graphics/Matrix;
 
     invoke-virtual {v3}, Landroid/graphics/Matrix;->reset()V
 
-    .line 171
+    .line 348
     iget-object v3, p0, Lone/me/mods/ModThemeManager$CenterCropBitmapDrawable;->matrix:Landroid/graphics/Matrix;
 
     invoke-virtual {v3, v6, v6}, Landroid/graphics/Matrix;->setScale(FF)V
 
-    .line 172
+    .line 349
     iget-object v3, p0, Lone/me/mods/ModThemeManager$CenterCropBitmapDrawable;->matrix:Landroid/graphics/Matrix;
 
     invoke-virtual {v3, v8, v5}, Landroid/graphics/Matrix;->postTranslate(FF)Z
 
-    .line 173
+    .line 350
     iput v1, p0, Lone/me/mods/ModThemeManager$CenterCropBitmapDrawable;->lastBw:I
 
-    .line 174
+    .line 351
     iput v2, p0, Lone/me/mods/ModThemeManager$CenterCropBitmapDrawable;->lastBh:I
 
-    .line 175
+    .line 352
     iget v1, v0, Landroid/graphics/Rect;->left:I
 
     iput v1, p0, Lone/me/mods/ModThemeManager$CenterCropBitmapDrawable;->lastBl:I
 
-    .line 176
+    .line 353
     iget v1, v0, Landroid/graphics/Rect;->top:I
 
     iput v1, p0, Lone/me/mods/ModThemeManager$CenterCropBitmapDrawable;->lastBt:I
 
-    .line 178
+    .line 355
     :cond_90
     invoke-virtual {p1}, Landroid/graphics/Canvas;->save()I
 
     move-result v1
 
-    .line 179
+    .line 356
     invoke-virtual {v0}, Landroid/graphics/Rect;->width()I
 
     move-result v2
@@ -281,10 +281,10 @@
 
     if-lez v2, :cond_a3
 
-    .line 180
+    .line 357
     invoke-virtual {p1, v0}, Landroid/graphics/Canvas;->clipRect(Landroid/graphics/Rect;)Z
 
-    .line 182
+    .line 359
     :cond_a3
     iget-object v0, p0, Lone/me/mods/ModThemeManager$CenterCropBitmapDrawable;->bitmap:Landroid/graphics/Bitmap;
 
@@ -294,18 +294,18 @@
 
     invoke-virtual {p1, v0, v2, v3}, Landroid/graphics/Canvas;->drawBitmap(Landroid/graphics/Bitmap;Landroid/graphics/Matrix;Landroid/graphics/Paint;)V
 
-    .line 183
+    .line 360
     invoke-virtual {p1, v1}, Landroid/graphics/Canvas;->restoreToCount(I)V
 
-    .line 184
+    .line 361
     return-void
 
-    .line 165
+    .line 342
     :cond_b0
     :goto_b0
     return-void
 
-    .line 159
+    .line 336
     :cond_b1
     :goto_b1
     return-void
@@ -314,7 +314,7 @@
 .method public getOpacity()I
     .registers 2
 
-    .line 199
+    .line 376
     const/4 v0, -0x1
 
     return v0
@@ -323,41 +323,41 @@
 .method protected onBoundsChange(Landroid/graphics/Rect;)V
     .registers 2
 
-    .line 152
+    .line 329
     invoke-super {p0, p1}, Landroid/graphics/drawable/Drawable;->onBoundsChange(Landroid/graphics/Rect;)V
 
-    .line 153
+    .line 330
     const/4 p1, -0x1
 
     iput p1, p0, Lone/me/mods/ModThemeManager$CenterCropBitmapDrawable;->lastBw:I
 
-    .line 154
+    .line 331
     iput p1, p0, Lone/me/mods/ModThemeManager$CenterCropBitmapDrawable;->lastBh:I
 
-    .line 155
+    .line 332
     return-void
 .end method
 
 .method public setAlpha(I)V
     .registers 3
 
-    .line 188
+    .line 365
     iget-object v0, p0, Lone/me/mods/ModThemeManager$CenterCropBitmapDrawable;->paint:Landroid/graphics/Paint;
 
     invoke-virtual {v0, p1}, Landroid/graphics/Paint;->setAlpha(I)V
 
-    .line 189
+    .line 366
     return-void
 .end method
 
 .method public setColorFilter(Landroid/graphics/ColorFilter;)V
     .registers 3
 
-    .line 193
+    .line 370
     iget-object v0, p0, Lone/me/mods/ModThemeManager$CenterCropBitmapDrawable;->paint:Landroid/graphics/Paint;
 
     invoke-virtual {v0, p1}, Landroid/graphics/Paint;->setColorFilter(Landroid/graphics/ColorFilter;)Landroid/graphics/ColorFilter;
 
-    .line 194
+    .line 371
     return-void
 .end method

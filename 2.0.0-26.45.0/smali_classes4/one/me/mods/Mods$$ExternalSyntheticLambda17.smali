@@ -42,7 +42,7 @@
 
     iget-object v2, p0, Lone/me/mods/Mods$$ExternalSyntheticLambda17;->f$2:Ljava/lang/Runnable;
 
-    invoke-static {v0, v1, v2, p1}, Lone/me/mods/Mods;->lambda$buildCameraChoiceBar$2(Landroid/content/Context;Ljava/lang/Runnable;Ljava/lang/Runnable;Landroid/view/View;)V
+    invoke-static {v0, v1, v2, p1}, Lone/me/mods/Mods;->lambda$buildCameraChoiceBar$1(Landroid/content/Context;Ljava/lang/Runnable;Ljava/lang/Runnable;Landroid/view/View;)V
 
     return-void
 .end method

@@ -250,7 +250,7 @@ avec audio"</string>
 avec vidéo"</string>
     <string name="call_incoming_audio_call">Appel audio entrant sur WhiteMAX</string>
     <string name="call_incoming_audio_call_for">Appel pour %s</string>
-    <string name="call_incoming_audio_call_from_accessibility">Appel audio WhiteMAX de %1$s</string>
+    <string name="call_incoming_audio_call_from_accessibility">Appel audio MAX de %1$s</string>
     <string name="call_incoming_call_video_disable">Désactiver la caméra</string>
     <string name="call_incoming_call_video_enable">Activer la caméra</string>
     <string name="call_incoming_cancel_call_description">Raccrocher</string>
@@ -258,7 +258,7 @@ avec vidéo"</string>
     <string name="call_incoming_reject_accessibility">Refuser</string>
     <string name="call_incoming_video_call">Appel vidéo entrant sur WhiteMAX</string>
     <string name="call_incoming_video_call_for">Appel vidéo pour %s</string>
-    <string name="call_incoming_video_call_from_accessibility">Appel vidéo WhiteMAX de %1$s</string>
+    <string name="call_incoming_video_call_from_accessibility">Appel vidéo MAX de %1$s</string>
     <string name="call_incoming_warning_not_contact">Hors de vos contacts</string>
     <string name="call_indicator_expand_accessibility">"Agrandir l'appel en cours"</string>
     <string name="call_indicator_unavailable_call">Non disponible</string>
@@ -942,7 +942,7 @@ aux fichiers"</string>
     <string name="faq_title">Aide</string>
     <string name="favorite_chats_limit_exceeded">Vous ne pouvez pas ajouter plus de %d conversations et chaînes à vos favoris</string>
     <string name="feedback_subject">WhiteMAX Android feedback</string>
-    <string name="feedback_subject_auth" formatted="false">WhiteMAX Android feedback from %s (#%s)</string>
+    <string name="feedback_subject_auth" formatted="false">MAX Android feedback from %s (#%s)</string>
     <string name="feedback_user_info" formatted="false">"utilisateur : %s (#%s)
 "</string>
     <string name="file_deleted">Impossible de trouver le fichier téléchargé</string>
@@ -1507,7 +1507,7 @@ et suivez ses instructions"</string>
     <string name="oneme_login_confirm_callout_title">"Appelez depuis le numéro %s
 pour confirmer la connexion"</string>
     <string name="oneme_login_confirm_description_confirm_codes">Codes de confirmation</string>
-    <string name="oneme_login_confirm_description_foreign_with_chat_name">"Saisissez les 6 derniers chiffres du numéro qui vous a appelé. Si vous n'avez pas reçu d'appel, vérifiez les SMS et la conversation %s sur WhiteMAX"</string>
+    <string name="oneme_login_confirm_description_foreign_with_chat_name">"Saisissez les 6 derniers chiffres du numéro qui vous a appelé. Si vous n'avez pas reçu d'appel, vérifiez les SMS et la conversation %s sur MAX"</string>
     <string name="oneme_login_confirm_description_russian_no_chat_name">Проверьте входящие СМС</string>
     <string name="oneme_login_confirm_info_loading_1">Un instant…</string>
     <string name="oneme_login_confirm_info_loading_2">Encore une seconde…</string>
@@ -2931,7 +2931,7 @@ et gérez les sessions"</string>
     <string name="tt_scheduled_message_send_failure">Message non envoyé : %s</string>
     <string name="tt_scheduled_message_send_success">Message envoyé : %s</string>
     <string name="tt_scheduled_reminder_title">Rappel</string>
-    <string name="tt_sms_invite_text">"J'utilise WhiteMAX messenger. Rejoins-moi ! %s"</string>
+    <string name="tt_sms_invite_text">"J'utilise MAX messenger. Rejoins-moi ! %s"</string>
     <string name="tt_sticker">autocollant</string>
     <string name="tt_typing">"est en train d'écrire"</string>
     <string name="tt_typing_audio">"est en train d'enregistrer un message vocal"</string>

@@ -1737,6 +1737,8 @@
 
     iput-byte v4, v5, Lfk4;->f:B
 
+    invoke-static {v2, v1}, Lone/me/mods/Mods;->filterChatFolders(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    move-result-object v1
     invoke-virtual {v2, v1}, Lu3k;->setValue(Ljava/lang/Object;)V
 
     if-ne v0, v3, :cond_30

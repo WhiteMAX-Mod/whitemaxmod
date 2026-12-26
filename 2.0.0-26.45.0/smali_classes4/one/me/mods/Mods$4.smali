@@ -32,7 +32,7 @@
         }
     .end annotation
 
-    .line 1643
+    .line 1837
     iput-object p1, p0, Lone/me/mods/Mods$4;->val$ctrl:Lcom/bluelinelabs/conductor/Controller;
 
     iput-object p2, p0, Lone/me/mods/Mods$4;->val$ctx:Landroid/content/Context;
@@ -47,7 +47,7 @@
 .method public run()V
     .registers 6
 
-    .line 1647
+    .line 1841
     :try_start_0
     iget-object v0, p0, Lone/me/mods/Mods$4;->val$ctrl:Lcom/bluelinelabs/conductor/Controller;
 
@@ -55,7 +55,7 @@
 
     move-result-object v0
 
-    .line 1648
+    .line 1842
     if-eqz v0, :cond_5b
 
     invoke-virtual {v0}, Landroid/app/Activity;->isFinishing()Z
@@ -82,7 +82,7 @@
 
     goto :goto_5b
 
-    .line 1652
+    .line 1846
     :cond_1f
     iget-object v1, p0, Lone/me/mods/Mods$4;->val$ctx:Landroid/content/Context;
 
@@ -90,14 +90,14 @@
 
     move-result-object v1
 
-    .line 1653
+    .line 1847
     invoke-static {}, Lone/me/mods/Mods;->getBuildStamp()Ljava/lang/String;
 
     move-result-object v2
     :try_end_29
     .catchall {:try_start_0 .. :try_end_29} :catchall_60
 
-    .line 1654
+    .line 1848
     const-string v3, "mod_last_seen_version"
 
     const-string v4, ""
@@ -109,7 +109,7 @@
 
     move-result-object v4
 
-    .line 1655
+    .line 1849
     :cond_33
     invoke-virtual {v2, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -117,7 +117,7 @@
 
     if-nez v4, :cond_4c
 
-    .line 1656
+    .line 1850
     if-eqz v1, :cond_46
 
     invoke-interface {v1}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
@@ -130,7 +130,7 @@
 
     invoke-interface {v1}, Landroid/content/SharedPreferences$Editor;->apply()V
 
-    .line 1657
+    .line 1851
     :cond_46
     iget-object v1, p0, Lone/me/mods/Mods$4;->val$ctrl:Lcom/bluelinelabs/conductor/Controller;
 
@@ -138,7 +138,7 @@
 
     goto :goto_61
 
-    .line 1658
+    .line 1852
     :cond_4c
     iget-object v1, p0, Lone/me/mods/Mods$4;->val$ctx:Landroid/content/Context;
 
@@ -148,7 +148,7 @@
 
     if-eqz v1, :cond_61
 
-    .line 1659
+    .line 1853
     iget-object v1, p0, Lone/me/mods/Mods$4;->val$ctx:Landroid/content/Context;
 
     const/4 v2, 0x1
@@ -157,7 +157,7 @@
 
     goto :goto_61
 
-    .line 1649
+    .line 1843
     :cond_5b
     :goto_5b
     const/4 v0, 0x0
@@ -166,10 +166,10 @@
     :try_end_5f
     .catchall {:try_start_2f .. :try_end_5f} :catchall_60
 
-    .line 1650
+    .line 1844
     return-void
 
-    .line 1661
+    .line 1855
     :catchall_60
     move-exception v0
 
@@ -177,6 +177,6 @@
     :goto_61
     nop
 
-    .line 1662
+    .line 1856
     return-void
 .end method
