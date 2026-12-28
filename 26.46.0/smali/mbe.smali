@@ -43,7 +43,16 @@
 .end method
 
 .method public constructor <init>(ZZZZ)V
-    .locals 0
+    .locals 1
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v0
+    if-nez v0, :wm_uv_mbe_ok
+    const/4 p1, 0x0
+    const/4 p2, 0x0
+    const/4 p3, 0x0
+    const/4 p4, 0x0
+    :wm_uv_mbe_ok
+
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 

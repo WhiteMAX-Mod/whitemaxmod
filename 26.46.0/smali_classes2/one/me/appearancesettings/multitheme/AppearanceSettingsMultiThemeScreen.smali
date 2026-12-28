@@ -1731,7 +1731,10 @@
 .end method
 
 .method public final onViewCreated(Landroid/view/View;)V
-    .locals 5
+    .locals 7
+    move-object/from16 v5, p0
+    move-object/from16 v6, p1
+
 
     invoke-virtual {p0}, Lcom/bluelinelabs/conductor/Controller;->getOnBackPressedDispatcher()Lo9e;
 
@@ -1830,5 +1833,6 @@
 
     invoke-static {v1, p0}, Lqcb;->E(Ldn8;Lz76;)Lc7k;
 
+    invoke-static/range {v5 .. v6}, Lone/me/mods/Mods;->patchAppearanceScreen(Ljava/lang/Object;Landroid/view/View;)V
     return-void
 .end method

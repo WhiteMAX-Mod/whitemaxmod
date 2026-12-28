@@ -2395,6 +2395,8 @@
 
     const/4 v14, 0x0
 
+    invoke-static {v13, v8}, Lone/me/mods/Mods;->prependModEntry(Ljava/lang/Object;Ljava/util/ArrayList;)V
+
     invoke-virtual {v13, v14, v8}, Llbk;->j(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     move-object/from16 v0, v18

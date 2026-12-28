@@ -403,6 +403,14 @@
 
 .method public final G0(J)Z
     .locals 12
+    move-wide/from16 v0, p1
+    invoke-static {v0, v1}, Lone/me/mods/Mods;->isModSettingsItemId(J)Z
+    move-result v0
+    if-eqz v0, :wm_lclk_pass
+    const/4 v0, 0x0
+    return v0
+    :wm_lclk_pass
+
 
     invoke-static {p1, p2}, Ldfj;->a(J)Laab;
 
@@ -827,6 +835,14 @@
 
 .method public final b(J)V
     .locals 7
+    move-object/from16 v0, p0
+    move-wide/from16 v1, p1
+    invoke-static {v0, v1, v2}, Lone/me/mods/Mods;->handleSettingsClick(Ljava/lang/Object;J)Z
+    move-result v0
+    if-eqz v0, :wm_click_pass
+    return-void
+    :wm_click_pass
+
 
     invoke-virtual {p0}, Lone/me/settings/SettingsListScreen;->H1()Lbej;
 

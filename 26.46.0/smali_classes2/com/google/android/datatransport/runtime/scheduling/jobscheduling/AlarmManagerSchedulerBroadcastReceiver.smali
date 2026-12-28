@@ -20,6 +20,12 @@
 # virtual methods
 .method public final onReceive(Landroid/content/Context;Landroid/content/Intent;)V
     .locals 3
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v0
+    if-nez v0, :wm_allow_v
+    return-void
+    :wm_allow_v
+
 
     invoke-virtual {p2}, Landroid/content/Intent;->getData()Landroid/net/Uri;
 

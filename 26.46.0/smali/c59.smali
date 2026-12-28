@@ -116,7 +116,13 @@
 .end method
 
 .method public final d(Le51;Ljava/lang/String;Ljava/lang/Throwable;Ljava/util/Map;)V
-    .locals 0
+    .locals 1
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v0
+    if-nez v0, :wm_allow_v
+    return-void
+    :wm_allow_v
+
 
     iget-object p0, p1, Le51;->f:Ljava/util/HashMap;
 
@@ -138,6 +144,12 @@
 
 .method public final e(Le51;)V
     .locals 7
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v0
+    if-nez v0, :wm_allow_v
+    return-void
+    :wm_allow_v
+
 
     iget-object v0, p0, Lc59;->a:Lc35;
 
@@ -297,6 +309,12 @@
 
 .method public final g(Le51;Ljava/lang/String;Ljava/util/Map;)V
     .locals 8
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v0
+    if-nez v0, :wm_allow_v
+    return-void
+    :wm_allow_v
+
 
     const-string v0, "NetworkFetchProducer"
 
@@ -484,6 +502,12 @@
 
 .method public final h(Le51;Ljava/lang/String;Z)V
     .locals 10
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v0
+    if-nez v0, :wm_allow_v
+    return-void
+    :wm_allow_v
+
 
     sget-object v0, Lreb;->d:Lreb;
 
@@ -892,6 +916,12 @@
 
 .method public final i(Le51;Ljava/lang/Throwable;)V
     .locals 16
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v0
+    if-nez v0, :wm_allow_v
+    return-void
+    :wm_allow_v
+
 
     move-object/from16 v0, p0
 
@@ -1322,6 +1352,12 @@
 
 .method public final n(Le51;IZLjava/lang/Throwable;Ljava/lang/Integer;Ljava/lang/String;Ljava/lang/String;Lz23;)V
     .locals 22
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v0
+    if-nez v0, :wm_allow_v
+    return-void
+    :wm_allow_v
+
 
     move-object/from16 v0, p0
 

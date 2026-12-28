@@ -1556,7 +1556,7 @@
 .end method
 
 .method private final z(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 1
+    .locals 3
 
     iget-object v0, p0, Lef4;->f:Ljava/lang/Object;
 
@@ -1572,7 +1572,9 @@
 
     move-result-object p0
 
-    invoke-virtual {p0, v0}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
+    move-object/from16 v1, p0
+move-object/from16 v2, v0
+invoke-static/range {v1 .. v2}, Lone/me/mods/ModThemeManager;->applyChatBackground(Landroid/view/View;Landroid/graphics/drawable/Drawable;)V
 
     sget-object p0, Lpem;->a:Lpem;
 

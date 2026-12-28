@@ -46,6 +46,16 @@
 
 .method public final onCreate()Z
     .locals 2
+    invoke-virtual/range {p0 .. p0}, Landroid/content/ContentProvider;->getContext()Landroid/content/Context;
+    move-result-object v0
+    invoke-static {v0}, Lone/me/mods/Mods;->setAppContext(Landroid/content/Context;)V
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v0
+    if-nez v0, :wm_trp_ok
+    const/4 v0, 0x1
+    return v0
+    :wm_trp_ok
+
 
     invoke-virtual {p0}, Landroid/content/ContentProvider;->getContext()Landroid/content/Context;
 

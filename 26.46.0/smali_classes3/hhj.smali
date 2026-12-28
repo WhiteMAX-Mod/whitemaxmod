@@ -39,6 +39,10 @@
     invoke-virtual {p1}, Landroid/view/View;->isPressed()Z
 
     move-result v1
+    if-nez v1, :wm_sw_ok
+    invoke-static {v0}, Lone/me/mods/Mods;->shouldAcceptSwitchEvent(Landroid/view/View;)Z
+    move-result v1
+    :wm_sw_ok
 
     if-nez v1, :cond_1
 

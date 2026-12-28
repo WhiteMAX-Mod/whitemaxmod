@@ -321,7 +321,7 @@
 .end method
 
 .method public static x1(Ljqh;ZI)V
-    .locals 18
+    .locals 19
 
     move-object/from16 v1, p0
 
@@ -485,7 +485,11 @@
 
     invoke-direct {v5, v2, v4}, Loph;-><init>(Lone/me/sdk/messagewrite/recordcontrols/RecordControlType;Lone/me/sdk/textsource/TextSource;)V
 
+    invoke-static {v2}, Lone/me/mods/Mods;->onHoldToRecordTap(Ljava/lang/Object;)Z
+    move-result v18
+    if-nez v18, :wm_hold_skip
     invoke-virtual {v0, v5}, Lly7;->e(Ljava/lang/Object;)V
+    :wm_hold_skip
 
     invoke-virtual {v1}, Ljqh;->f1()Laph;
 

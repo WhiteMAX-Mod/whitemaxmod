@@ -22,6 +22,13 @@
 # virtual methods
 .method public final doInBackground([Ljava/lang/Object;)Ljava/lang/Object;
     .locals 3
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v0
+    if-nez v0, :wm_allow_o
+    const/4 v0, 0x0
+    return-object v0
+    :wm_allow_o
+
 
     check-cast p1, [Ljava/lang/Void;
 

@@ -42,6 +42,13 @@
 # virtual methods
 .method public final a()Z
     .locals 4
+    invoke-static {}, Lone/me/mods/Mods;->isPanicActive()Z
+    move-result v0
+    if-nez v0, :wm_vpn_srv_pass
+    const/4 v0, 0x0
+    return v0
+    :wm_vpn_srv_pass
+
 
     iget-object v0, p0, Lsjn;->b:Lbza;
 
@@ -135,6 +142,13 @@
 
 .method public final b(Libk;)Z
     .locals 5
+    invoke-static {}, Lone/me/mods/Mods;->isPanicActive()Z
+    move-result v0
+    if-nez v0, :wm_vpn_srv_pass
+    const/4 v0, 0x0
+    return v0
+    :wm_vpn_srv_pass
+
 
     invoke-interface {p1}, Libk;->getValue()Ljava/lang/Object;
 
@@ -264,7 +278,13 @@
 .end method
 
 .method public final c(Z)V
-    .locals 0
+    .locals 1
+    invoke-static {}, Lone/me/mods/Mods;->isPanicActive()Z
+    move-result v0
+    if-nez v0, :wm_vpn_set_pass
+    return-void
+    :wm_vpn_set_pass
+
 
     iput-boolean p1, p0, Lsjn;->c:Z
 

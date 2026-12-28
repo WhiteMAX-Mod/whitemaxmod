@@ -267,6 +267,7 @@
     move-result-object p1
 
     iput-object p1, p0, Lyw8;->m:Llbk;
+    invoke-static/range {p1 .. p1}, Lone/me/mods/Mods;->registerChatFoldersFlow(Ljava/lang/Object;)V
 
     invoke-static {p1}, Lhco;->c(Lwld;)Lwkh;
 

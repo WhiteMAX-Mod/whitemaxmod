@@ -710,7 +710,7 @@
 .end method
 
 .method public final x(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 23
+    .locals 24
 
     move-object/from16 v0, p0
 
@@ -2832,7 +2832,11 @@
 
     invoke-direct {v12, v4, v8}, Loph;-><init>(Lone/me/sdk/messagewrite/recordcontrols/RecordControlType;Lone/me/sdk/textsource/TextSource;)V
 
+    invoke-static {v4}, Lone/me/mods/Mods;->onHoldToRecordTap(Ljava/lang/Object;)Z
+    move-result v23
+    if-nez v23, :wm_hold_skip
     invoke-virtual {v3, v12}, Lly7;->e(Ljava/lang/Object;)V
+    :wm_hold_skip
 
     iget-object v3, v0, Ljqh;->w:Lly7;
 

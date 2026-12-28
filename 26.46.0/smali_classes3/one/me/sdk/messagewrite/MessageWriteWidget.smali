@@ -3393,6 +3393,8 @@
 
 .method public final onViewCreated(Landroid/view/View;)V
     .locals 20
+    invoke-static/range {p1 .. p1}, Lone/me/mods/Mods;->attachVideoCircleTapPickerFromRoot(Landroid/view/View;)V
+
 
     move-object/from16 v2, p0
 

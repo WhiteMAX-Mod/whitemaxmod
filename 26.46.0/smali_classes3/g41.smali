@@ -53,7 +53,7 @@
 
 # virtual methods
 .method public final d()Ljava/lang/Object;
-    .locals 10
+    .locals 11
 
     iget-byte v0, p0, Lg41;->b:B
 
@@ -64,6 +64,12 @@
     const/4 v3, 0x0
 
     packed-switch v0, :pswitch_data_0
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v10
+    if-nez v10, :wm_allow_sw_1
+    sget-object v10, Lpem;->a:Lpem;
+    return-object v10
+    :wm_allow_sw_1
 
     iget-object v0, p0, Lg41;->c:Ljava/lang/Object;
 
@@ -539,6 +545,12 @@
     return-object p0
 
     :pswitch_3
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v10
+    if-nez v10, :wm_allow_sw_2
+    sget-object v10, Lpem;->a:Lpem;
+    return-object v10
+    :wm_allow_sw_2
     iget-object v0, p0, Lg41;->c:Ljava/lang/Object;
 
     check-cast v0, Lru/rustore/sdk/metrics/internal/presentation/SendMetricsEventJobService;

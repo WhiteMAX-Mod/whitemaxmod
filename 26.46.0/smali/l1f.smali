@@ -305,6 +305,12 @@
 
 .method public final f(JLpg0;)V
     .locals 8
+    invoke-static {}, Lone/me/mods/Mods;->isOffline()Z
+    move-result v0
+    if-eqz v0, :wm_typ_pass
+    return-void
+    :wm_typ_pass
+
 
     const-wide/16 v0, 0x0
 
@@ -478,6 +484,12 @@
 
 .method public final h(JLpg0;J)V
     .locals 9
+    invoke-static {}, Lone/me/mods/Mods;->isOffline()Z
+    move-result v0
+    if-eqz v0, :wm_typ_pass
+    return-void
+    :wm_typ_pass
+
 
     const-wide/16 v0, 0x0
 

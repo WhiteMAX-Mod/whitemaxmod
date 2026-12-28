@@ -61,6 +61,13 @@
 
 .method public final b(Landroid/content/Context;)Ljava/lang/Object;
     .locals 2
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v0
+    if-nez v0, :wm_allow_o
+    const/4 v0, 0x0
+    return-object v0
+    :wm_allow_o
+
 
     sget-object p0, Lczl;->a:Lczl;
 

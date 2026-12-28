@@ -44,6 +44,12 @@
 # virtual methods
 .method public final F0()V
     .locals 3
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v0
+    if-nez v0, :wm_allow_v
+    return-void
+    :wm_allow_v
+
 
     new-instance v0, Lzzk;
 
@@ -62,6 +68,12 @@
 
 .method public final M0()V
     .locals 15
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v0
+    if-nez v0, :wm_allow_v
+    return-void
+    :wm_allow_v
+
 
     const-string v0, "UV token request failed: HTTP "
 

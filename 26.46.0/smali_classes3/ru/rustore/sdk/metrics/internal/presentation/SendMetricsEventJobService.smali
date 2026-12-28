@@ -36,6 +36,13 @@
 # virtual methods
 .method public final onStartJob(Landroid/app/job/JobParameters;)Z
     .locals 5
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v0
+    if-nez v0, :wm_allow_z
+    const/4 v0, 0x0
+    return v0
+    :wm_allow_z
+
 
     new-instance v0, Lr2j;
 

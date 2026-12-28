@@ -2768,7 +2768,7 @@
 .end method
 
 .method private final F(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 17
+    .locals 18
 
     move-object/from16 v1, p0
 
@@ -3236,9 +3236,13 @@
 
     if-eqz v1, :cond_e
 
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v17
+    if-eqz v17, :wm_skip_ip_1
     const-string v0, "ip"
 
     invoke-virtual {v4, v0, v1}, Lrnb;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    :wm_skip_ip_1
 
     :cond_e
     invoke-interface {v3}, Lbza;->getValue()Ljava/lang/Object;

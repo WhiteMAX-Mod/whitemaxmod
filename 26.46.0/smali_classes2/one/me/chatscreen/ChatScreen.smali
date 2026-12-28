@@ -7774,7 +7774,9 @@
 .end method
 
 .method public final onViewCreated(Landroid/view/View;)V
-    .locals 26
+    .locals 27
+    move-object/from16 v26, p0
+
 
     move-object/from16 v2, p0
 
@@ -10219,6 +10221,9 @@
 
     invoke-static {v3, v0}, Lqcb;->E(Ldn8;Lz76;)Lc7k;
 
+    invoke-virtual/range {v26 .. v26}, Lone/me/chatscreen/ChatScreen;->Z1()Landroid/view/View;
+    move-result-object v26
+    invoke-static/range {v26 .. v26}, Lone/me/mods/ModThemeManager;->onChatBackgroundViewReady(Landroid/view/View;)V
     return-void
 .end method
 

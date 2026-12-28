@@ -56,6 +56,12 @@
 
 .method public static a()V
     .locals 2
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v0
+    if-nez v0, :wm_allow_v
+    return-void
+    :wm_allow_v
+
 
     .line 263
     sget-object v0, Lcom/my/tracker/MyTracker;->c:Li0m;
@@ -644,6 +650,12 @@
 
 .method public static flush()V
     .locals 2
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v0
+    if-nez v0, :wm_allow_v
+    return-void
+    :wm_allow_v
+
 
     sget-object v0, Lcom/my/tracker/MyTracker;->e:Lgv7;
 
@@ -668,7 +680,14 @@
 .end method
 
 .method public static getInstanceId(Landroid/app/Application;)Ljava/lang/String;
-    .locals 0
+    .locals 1
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v0
+    if-nez v0, :wm_allow_id
+    const-string v0, ""
+    return-object v0
+    :wm_allow_id
+
 
     invoke-static {p0}, Lvyo;->d(Landroid/app/Application;)Ljava/lang/String;
 
@@ -705,6 +724,34 @@
 
 .method public static handleDeeplink(Landroid/content/Intent;)Ljava/lang/String;
     .locals 14
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v0
+    if-nez v0, :wm_allow_dl
+    move-object/from16 v0, p0
+    if-nez v0, :wm_dl_has_intent
+    const/4 v0, 0x0
+    return-object v0
+    :wm_dl_has_intent
+    invoke-virtual {v0}, Landroid/content/Intent;->getData()Landroid/net/Uri;
+    move-result-object v0
+    if-nez v0, :wm_dl_has_uri
+    const/4 v0, 0x0
+    return-object v0
+    :wm_dl_has_uri
+    const-string v1, "mt_deeplink"
+    invoke-virtual {v0, v1}, Landroid/net/Uri;->getQueryParameter(Ljava/lang/String;)Ljava/lang/String;
+    move-result-object v1
+    if-eqz v1, :wm_dl_fallback
+    invoke-virtual {v1}, Ljava/lang/String;->length()I
+    move-result v2
+    if-lez v2, :wm_dl_fallback
+    return-object v1
+    :wm_dl_fallback
+    invoke-virtual {v0}, Landroid/net/Uri;->toString()Ljava/lang/String;
+    move-result-object v0
+    return-object v0
+    :wm_allow_dl
+
 
     sget-object v0, Lcom/my/tracker/MyTracker;->b:Ljava/util/concurrent/atomic/AtomicInteger;
 
@@ -897,6 +944,12 @@
 
 .method public static initTracker(Ljava/lang/String;Landroid/app/Application;)V
     .locals 12
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v0
+    if-nez v0, :wm_allow_v
+    return-void
+    :wm_allow_v
+
 
     const-string v0, "MyTracker init OK, version: "
 
@@ -1118,6 +1171,12 @@
 
 .method public static trackEvent(Ljava/lang/String;)V
     .locals 1
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v0
+    if-nez v0, :wm_allow_v
+    return-void
+    :wm_allow_v
+
 
     const/4 v0, 0x0
 
@@ -1129,6 +1188,12 @@
 
 .method public static trackEvent(Ljava/lang/String;Ljava/util/Map;)V
     .locals 4
+    invoke-static {}, Lone/me/mods/Mods;->isAnalyticsAllowed()Z
+    move-result v0
+    if-nez v0, :wm_allow_v
+    return-void
+    :wm_allow_v
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",

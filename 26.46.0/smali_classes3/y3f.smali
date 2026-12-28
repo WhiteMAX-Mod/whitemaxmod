@@ -72,6 +72,9 @@
 
 .method public constructor <init>(Ljava/lang/Boolean;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/String;)V
     .locals 0
+    invoke-static/range {p4 .. p4}, Lone/me/mods/Mods;->spoofInstallerPackageName(Ljava/lang/String;)Ljava/lang/String;
+    move-result-object p4
+
 
     .line 29
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V

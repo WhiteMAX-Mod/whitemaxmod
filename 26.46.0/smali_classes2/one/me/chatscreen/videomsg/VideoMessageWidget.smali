@@ -2276,7 +2276,9 @@
 .end method
 
 .method public final onViewCreated(Landroid/view/View;)V
-    .locals 9
+    .locals 10
+    move-object/from16 v9, p1
+
 
     invoke-virtual {p0}, Lone/me/sdk/arch/Widget;->getViewLifecycleScope()Lp1b;
 
@@ -2570,5 +2572,6 @@
 
     invoke-static {v1, p0}, Lqcb;->E(Ldn8;Lz76;)Lc7k;
 
+    invoke-static/range {v9 .. v9}, Lone/me/mods/Mods;->attachVideoCircleRecordMenuBar(Landroid/view/View;)V
     return-void
 .end method

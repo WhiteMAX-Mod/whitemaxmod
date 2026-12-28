@@ -113,7 +113,13 @@
 .end method
 
 .method public final b(Ljava/lang/String;)Ljava/io/Serializable;
-    .locals 0
+    .locals 1
+    invoke-static/range {p1 .. p1}, Lone/me/mods/Mods;->spoofAntifraudGlobalSetting(Ljava/lang/String;)Ljava/lang/Boolean;
+    move-result-object v0
+    if-eqz v0, :wm_af_gs_pass
+    return-object v0
+    :wm_af_gs_pass
+
 
     :try_start_0
     iget-object p0, p0, Lj8i;->a:Lbza;

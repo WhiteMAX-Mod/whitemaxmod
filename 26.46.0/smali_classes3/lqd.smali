@@ -127,7 +127,7 @@
 
     new-instance v1, Lmqd;
 
-    invoke-virtual {p0}, Landroid/net/NetworkInfo;->getType()I
+    invoke-static {p0}, Lone/me/mods/Mods;->safeNetworkInfoType(Landroid/net/NetworkInfo;)I
 
     move-result v3
 
@@ -310,7 +310,7 @@
     goto/16 :goto_0
 
     :cond_2
-    invoke-virtual {v3}, Landroid/net/NetworkInfo;->getType()I
+    invoke-static {v3}, Lone/me/mods/Mods;->safeNetworkInfoType(Landroid/net/NetworkInfo;)I
 
     move-result v5
 
@@ -324,7 +324,7 @@
 
     const/4 v5, 0x4
 
-    invoke-virtual {p0, v5}, Landroid/net/NetworkCapabilities;->hasTransport(I)Z
+    invoke-static {p0, v5}, Lone/me/mods/Mods;->safeHasTransport(Landroid/net/NetworkCapabilities;I)Z
 
     move-result p0
 
@@ -336,7 +336,7 @@
 
     move-result v6
 
-    invoke-virtual {v3}, Landroid/net/NetworkInfo;->getType()I
+    invoke-static {v3}, Lone/me/mods/Mods;->safeNetworkInfoType(Landroid/net/NetworkInfo;)I
 
     move-result v9
 
@@ -360,7 +360,7 @@
     goto :goto_0
 
     :cond_4
-    invoke-virtual {v3}, Landroid/net/NetworkInfo;->getType()I
+    invoke-static {v3}, Lone/me/mods/Mods;->safeNetworkInfoType(Landroid/net/NetworkInfo;)I
 
     move-result v5
 
@@ -382,7 +382,7 @@
 
     if-eqz p0, :cond_5
 
-    invoke-virtual {p0}, Landroid/net/NetworkInfo;->getType()I
+    invoke-static {p0}, Lone/me/mods/Mods;->safeNetworkInfoType(Landroid/net/NetworkInfo;)I
 
     move-result v5
 
@@ -394,7 +394,7 @@
 
     move-result v7
 
-    invoke-virtual {p0}, Landroid/net/NetworkInfo;->getType()I
+    invoke-static {p0}, Lone/me/mods/Mods;->safeNetworkInfoType(Landroid/net/NetworkInfo;)I
 
     move-result v10
 

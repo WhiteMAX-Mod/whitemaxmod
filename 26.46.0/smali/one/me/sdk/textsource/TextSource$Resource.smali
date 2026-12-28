@@ -1,4 +1,4 @@
-.class final Lone/me/sdk/textsource/TextSource$Resource;
+.class public final Lone/me/sdk/textsource/TextSource$Resource;
 .super Lone/me/sdk/textsource/TextSource;
 .source "SourceFile"
 

@@ -123,7 +123,10 @@
 
 # virtual methods
 .method public final a(Lpy0;)Landroid/graphics/drawable/Drawable;
-    .locals 0
+    .locals 3
+    move-object/from16 v0, p0
+    move-object/from16 v1, p1
+
 
     iget-object p0, p0, Lvy0;->f:Ljava/util/concurrent/ConcurrentHashMap;
 
@@ -133,7 +136,10 @@
 
     check-cast p0, Landroid/graphics/drawable/Drawable;
 
-    return-object p0
+    move-object/from16 v2, p0
+    invoke-static/range {v0 .. v2}, Lone/me/mods/ModThemeManager;->overrideChatBackground(Ljava/lang/Object;Ljava/lang/Object;Landroid/graphics/drawable/Drawable;)Landroid/graphics/drawable/Drawable;
+    move-result-object v2
+    return-object v2
 .end method
 
 .method public final b()V
